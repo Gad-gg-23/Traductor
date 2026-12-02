@@ -308,6 +308,17 @@ function formatMeta(data, elapsedMs) {
   return escapeHtml(parts.join(" · "));
 }
 
+function idiomsHtml(list) {
+  if (!Array.isArray(list) || list.length === 0) return "";
+  const items = list
+    .map(
+      (m) =>
+        `<li><strong>«${escapeHtml(m.expresion)}»</strong> → «${escapeHtml(m.sentido)}»</li>`,
+    )
+    .join("");
+  return `<div class="idiom-note" role="note"><p><strong>Modismo detectado.</strong> Se tradujo lo que significa, no palabra por palabra:</p><ul>${items}</ul></div>`;
+}
+
 function renderResult(data, elapsedMs) {
   resultEmpty.hidden = true;
   resultContent.hidden = false;
@@ -322,6 +333,7 @@ function renderResult(data, elapsedMs) {
         </div>
       </div>
       <p class="translation-output">${escapeHtml(data.traduccion)}</p>
+      ${idiomsHtml(data.modismos)}
       ${isUntranslated(sourceText.value, data.traduccion) && data.origen !== data.destino ? `<div class="step-warning" role="alert"><strong>Sin traducir.</strong> La salida es igual a la entrada: el modelo no tradujo este texto.</div>` : ""}
       <div class="result-meta">
         <span>M2M100 afinado</span>
@@ -353,6 +365,7 @@ function renderResult(data, elapsedMs) {
           <button class="copy-button" id="copyFinalBtn" type="button">Copiar regreso</button>
         </div>
       </div>
+      ${idiomsHtml(data.modismos)}
       ${stepsHtml(data.pasos)}
       <div class="result-meta">
         <span>4 saltos completados</span>
@@ -380,6 +393,7 @@ function renderResult(data, elapsedMs) {
         <button class="copy-button" id="copyRoutesBtn" type="button">Copiar todo</button>
       </div>
     </div>
+    ${idiomsHtml(data.modismos)}
     <div class="chains-list">
       ${data.cadenas
         .map((chain, index) => {
@@ -487,7 +501,11 @@ async function loadModel() {
 async function refreshStatus() {
   try {
     const response = await fetch("/api/status", { cache: "no-store" });
-    if (response.ok) setModelStatus((await response.json()).modelo);
+    if (!response.ok) return;
+    const info = (await response.json()).modelo;
+    setModelStatus(info);
+    // El servidor precarga el modelo en segundo plano: seguir el avance.
+    if (info?.estado === "cargando") setTimeout(refreshStatus, 1500);
   } catch {
     setModelStatus({ estado: "error" });
   }

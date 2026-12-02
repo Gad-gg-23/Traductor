@@ -147,7 +147,19 @@ RUTA_MODISMOS = RUTA_DATOS / "modismos" / "modismos.tsv"
 # Set SEPARADO, nunca usado en el afinamiento: sirve para medir si el modelo
 # generaliza a modismos que nunca vio, no solo si memorizó los de arriba.
 RUTA_MODISMOS_HELDOUT = RUTA_DATOS / "modismos" / "modismos_heldout.tsv"
-REPETICIONES_MODISMOS = 30  # perilla a ajustar; ver docstring en modismos.py
+# Perilla a ajustar (ver docstring en modismos.py). Con 12 oraciones se
+# usaban 30 repeticiones (4,320 ejemplos, ~2% del afinamiento). Con 112
+# oraciones, 30 repeticiones serían ~40,000 ejemplos (~18%): demasiado peso
+# para 112 frases y riesgo de degradar la traducción general. Con 8 son
+# 112 x 12 direcciones x 8 = 10,752 ejemplos (~5.6% de 180,000): cada frase
+# se ve 8 veces por época, suficiente para aprenderla sin desplazar el resto.
+REPETICIONES_MODISMOS = 8
+# Glosario de INFERENCIA (glosario_modismos.py): modismos que el modelo no
+# aprendió se sustituyen por su sentido antes de traducir ("estoy hecho
+# polvo" -> "estoy muy cansado"), para que la ida y vuelta conserve el
+# significado. Se puede desactivar con --sin-glosario.
+RUTA_GLOSARIO_MODISMOS = RUTA_DATOS / "modismos" / "glosario.json"
+USAR_GLOSARIO_MODISMOS = True
 
 # =========================================================
 # EVALUACIÓN (evaluar.py)

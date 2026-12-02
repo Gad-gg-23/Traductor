@@ -1,0 +1,1494 @@
+{
+  "version": 1,
+  "descripcion": "Glosario de modismos para inferencia: cada regla detecta un modismo (con sus conjugaciones y concordancias) y lo sustituye por su SENTIDO en el mismo idioma antes de traducir. Así el modelo traduce lo que la frase quiere decir y no las palabras sueltas. 'patron' es una expresión regular de Python (sin distinguir mayúsculas; los límites de palabra se agregan solos). En 'reemplazo', {nombre} inserta lo que capturó el grupo (?P<nombre>...) y, si existe 'mapas.nombre', lo convierte con esa tabla. 'casos' son pares [entrada, salida esperada] que las pruebas verifican. Los modismos que ya están en modismos.tsv (pan comido, dar en el clavo, llover a cántaros, montaña de un grano de arena, dos pájaros de un tiro, séptimo cielo) NO van aquí: el modelo afinado ya los traduce por su equivalente real.",
+  "reglas": [
+    {
+      "id": "es_hecho_polvo",
+      "idioma": "es",
+      "significado": "estar muy cansado",
+      "patron": "hech(?P<g>o|a|os|as) (?:polvo|papilla|trizas|una piltrafa)",
+      "reemplazo": "muy cansad{g}",
+      "casos": [
+        [
+          "Estoy hecho polvo.",
+          "Estoy muy cansado."
+        ],
+        [
+          "Después del partido estoy hecho polvo.",
+          "Después del partido estoy muy cansado."
+        ],
+        [
+          "Mi madre llegó hecha polvo del trabajo.",
+          "Mi madre llegó muy cansada del trabajo."
+        ]
+      ]
+    },
+    {
+      "id": "es_ojo_de_la_cara",
+      "idioma": "es",
+      "significado": "costar muchísimo dinero",
+      "patron": "(?:un ojo de la cara|un riñón y parte del otro|un riñón|un dineral)",
+      "reemplazo": "muchísimo dinero",
+      "casos": [
+        [
+          "Ese viaje me costó un ojo de la cara.",
+          "Ese viaje me costó muchísimo dinero."
+        ],
+        [
+          "La casa vale un riñón.",
+          "La casa vale muchísimo dinero."
+        ]
+      ]
+    },
+    {
+      "id": "es_tomar_el_pelo",
+      "idioma": "es",
+      "significado": "engañar a alguien en broma",
+      "patron": "tom(?P<s>aremos|arías|arían|amos|aste|aron|abas|aban|emos|ando|arás|arán|aría|aba|ado|aré|ará|ar|as|an|es|en|o|a|é|ó|e) el pelo",
+      "reemplazo": "engañ{s}",
+      "casos": [
+        [
+          "No me tomes el pelo.",
+          "No me engañes."
+        ],
+        [
+          "Me estás tomando el pelo.",
+          "Me estás engañando."
+        ]
+      ]
+    },
+    {
+      "id": "es_tomame_el_pelo",
+      "idioma": "es",
+      "significado": "hacerle una broma a alguien (imperativo)",
+      "patron": "tóm(?P<t>ame|anos|ale|ales) el pelo",
+      "reemplazo": "{t}",
+      "casos": [
+        [
+          "¡Tómale el pelo a tu hermano!",
+          "¡Hazle una broma a tu hermano!"
+        ]
+      ],
+      "mapas": {
+        "t": {
+          "ame": "hazme una broma",
+          "anos": "haznos una broma",
+          "ale": "hazle una broma",
+          "ales": "hazles una broma"
+        }
+      }
+    },
+    {
+      "id": "es_meter_la_pata",
+      "idioma": "es",
+      "significado": "cometer un error",
+      "patron": "met(?P<s>er|o|es|e|emos|éis|en|í|iste|ió|imos|isteis|ieron|ía|ías|íamos|íais|ían|a|as|amos|áis|an|iendo|ido|eré|erás|erá|eremos|eréis|erán|ería|erías|eríamos|erían|iera|ieras|iéramos|ieran) la pata",
+      "reemplazo": "comet{s} un error",
+      "casos": [
+        [
+          "Metí la pata en la reunión.",
+          "Cometí un error en la reunión."
+        ],
+        [
+          "No quiero meter la pata otra vez.",
+          "No quiero cometer un error otra vez."
+        ]
+      ]
+    },
+    {
+      "id": "es_en_las_nubes",
+      "idioma": "es",
+      "significado": "estar distraído",
+      "patron": "(?P<v>est(?:ar|oy|ás|á|amos|áis|án|aba|abas|ábamos|aban|uve|uviste|uvo|uvimos|uvieron|é|és|én|ado|ando|aré|ará|arás|aremos|arán)) (?P<a>siempre |todo el día |muy )?en (?:las nubes|la luna|babia|otro planeta)",
+      "reemplazo": "{v} {a}pensando en otra cosa",
+      "casos": [
+        [
+          "Mi hermana siempre está en las nubes.",
+          "Mi hermana siempre está pensando en otra cosa."
+        ],
+        [
+          "Perdón, estaba en la luna.",
+          "Perdón, estaba pensando en otra cosa."
+        ]
+      ]
+    },
+    {
+      "id": "es_ponerse_las_pilas",
+      "idioma": "es",
+      "significado": "esforzarse, trabajar más duro",
+      "patron": "(?P<v>nos pondremos|nos pongamos|nos ponemos|nos pusimos|se pusieron|te pusiste|te pondrás|se pondrán|te pongas|se pongan|me pondré|se pondrá|pónganse|ponernos|me pongo|te pones|se ponen|me ponga|se ponga|póngase|ponerse|ponerte|ponerme|se pone|me puse|se puso|poneos|ponte|pónte)(?: (?:ya|bien))? las pilas",
+      "reemplazo": "{v} más duro",
+      "mapas": {
+        "v": {
+          "ponte": "trabaja",
+          "pónte": "trabaja",
+          "póngase": "trabaje",
+          "pónganse": "trabajen",
+          "poneos": "trabajad",
+          "ponerse": "trabajar",
+          "ponerte": "trabajar",
+          "ponerme": "trabajar",
+          "ponernos": "trabajar",
+          "me pongo": "trabajo",
+          "te pones": "trabajas",
+          "se pone": "trabaja",
+          "nos ponemos": "trabajamos",
+          "se ponen": "trabajan",
+          "me puse": "trabajé",
+          "te pusiste": "trabajaste",
+          "se puso": "trabajó",
+          "nos pusimos": "trabajamos",
+          "se pusieron": "trabajaron",
+          "me ponga": "trabaje",
+          "te pongas": "trabajes",
+          "se ponga": "trabaje",
+          "nos pongamos": "trabajemos",
+          "se pongan": "trabajen",
+          "me pondré": "trabajaré",
+          "te pondrás": "trabajarás",
+          "se pondrá": "trabajará",
+          "nos pondremos": "trabajaremos",
+          "se pondrán": "trabajarán"
+        }
+      },
+      "casos": [
+        [
+          "Ponte las pilas o vas a reprobar.",
+          "Trabaja más duro o no vas a pasar."
+        ],
+        [
+          "Este semestre me puse las pilas.",
+          "Este semestre trabajé más duro."
+        ],
+        [
+          "Pon las pilas en el control remoto.",
+          "Pon las pilas en el control remoto."
+        ]
+      ]
+    },
+    {
+      "id": "es_como_una_cabra",
+      "idioma": "es",
+      "significado": "estar loco (el sentido se escribe en masculino: la regla no puede saber el género)",
+      "patron": "(?P<v>est(?:ar|oy|ás|á|amos|án|aba|abas|aban|uvo|é|és|én)) (?:como una cabra|como una regadera|chiflad[oa]s?|zafad[oa]s?)",
+      "reemplazo": "{v} completamente loco",
+      "casos": [
+        [
+          "Mi jefe está como una cabra.",
+          "Mi jefe está completamente loco."
+        ]
+      ]
+    },
+    {
+      "id": "es_tirar_la_toalla",
+      "idioma": "es",
+      "significado": "rendirse",
+      "patron": "(?:tir|arroj)(?P<s>aremos|amos|aste|aron|abas|aban|emos|ando|arás|arán|aría|aba|ado|aré|ará|ar|as|an|es|en|o|a|é|ó|e) la toalla",
+      "reemplazo": "renunci{s}",
+      "casos": [
+        [
+          "No tires la toalla todavía.",
+          "No renuncies todavía."
+        ],
+        [
+          "Al final tiró la toalla.",
+          "Al final renunció."
+        ],
+        [
+          "No quiero tirar la toalla.",
+          "No quiero renunciar."
+        ]
+      ]
+    },
+    {
+      "id": "es_echar_una_mano",
+      "idioma": "es",
+      "significado": "ayudar",
+      "patron": "ech(?P<s>ar|arme|arte|arle|arnos|arles|o|as|a|amos|áis|an|é|aste|ó|aron|aba|abas|aban|e|es|emos|en|ando|ado|aré|arás|ará|aremos|arán|aría|arías|arían) (?:la|una) mano",
+      "reemplazo": "ayud{s}",
+      "casos": [
+        [
+          "Mi vecino me echó una mano.",
+          "Mi vecino me ayudó."
+        ],
+        [
+          "¿Me puedes echar una mano?",
+          "¿Me puedes ayudar?"
+        ]
+      ]
+    },
+    {
+      "id": "es_echame_una_mano",
+      "idioma": "es",
+      "significado": "ayudar (imperativo)",
+      "patron": "éch(?P<t>ame|ale|anos|ales|enme|eme|ele|enos) (?:la|una) mano",
+      "reemplazo": "ayúd{t}",
+      "casos": [
+        [
+          "Échame una mano con la mudanza.",
+          "Ayúdame con la mudanza."
+        ]
+      ]
+    },
+    {
+      "id": "es_hasta_las_narices_de",
+      "idioma": "es",
+      "significado": "estar harto de algo",
+      "patron": "(?P<v>estuvieron|estábamos|estuvimos|estamos|estabas|estaban|estaba|estuve|estuvo|estoy|estás|están|está) hasta (?:las narices|la coronilla|el gorro|el copete|el moño|la madre|el cuello|el tope) de",
+      "reemplazo": "no {v}",
+      "mapas": {
+        "v": {
+          "estoy": "soporto",
+          "estás": "soportas",
+          "está": "soporta",
+          "estamos": "soportamos",
+          "están": "soportan",
+          "estaba": "soportaba",
+          "estabas": "soportabas",
+          "estábamos": "soportábamos",
+          "estaban": "soportaban",
+          "estuve": "soporté",
+          "estuvo": "soportó",
+          "estuvimos": "soportamos",
+          "estuvieron": "soportaron"
+        }
+      },
+      "casos": [
+        [
+          "Estoy hasta las narices de este ruido.",
+          "No soporto este ruido."
+        ],
+        [
+          "Ya estoy hasta la madre de tanto tráfico.",
+          "Ya no soporto tanto tráfico."
+        ]
+      ]
+    },
+    {
+      "id": "es_hasta_las_narices",
+      "idioma": "es",
+      "significado": "estar harto",
+      "patron": "(?P<v>estuvieron|estábamos|estuvimos|estamos|estabas|estaban|estaba|estuve|estuvo|estoy|estás|están|está) hasta (?:las narices|la coronilla|el gorro|el copete|el moño|la madre|el cuello|el tope)",
+      "reemplazo": "no {v} más la situación",
+      "mapas": {
+        "v": {
+          "estoy": "soporto",
+          "estás": "soportas",
+          "está": "soporta",
+          "estamos": "soportamos",
+          "están": "soportan",
+          "estaba": "soportaba",
+          "estabas": "soportabas",
+          "estábamos": "soportábamos",
+          "estaban": "soportaban",
+          "estuve": "soporté",
+          "estuvo": "soportó",
+          "estuvimos": "soportamos",
+          "estuvieron": "soportaron"
+        }
+      },
+      "casos": [
+        [
+          "¡Ya estoy hasta la coronilla!",
+          "¡Ya no soporto más la situación!"
+        ]
+      ]
+    },
+    {
+      "id": "es_sin_pelos_en_la_lengua",
+      "idioma": "es",
+      "significado": "hablar con total franqueza",
+      "patron": "sin pelos en la lengua",
+      "reemplazo": "con total franqueza",
+      "casos": [
+        [
+          "Mi abuela siempre dice las cosas sin pelos en la lengua.",
+          "Mi abuela siempre dice las cosas con total franqueza."
+        ]
+      ]
+    },
+    {
+      "id": "es_no_tener_pelos_en_la_lengua",
+      "idioma": "es",
+      "significado": "hablar con total franqueza",
+      "patron": "no (?P<v>tengo|tienes|tiene|tenemos|tienen|tenía|tenías|teníamos|tenían|tuvo|tuvieron|tener|tengas) pelos en la lengua",
+      "reemplazo": "{v} mucha franqueza al hablar",
+      "casos": [
+        [
+          "Mi abuela no tiene pelos en la lengua.",
+          "Mi abuela tiene mucha franqueza al hablar."
+        ]
+      ]
+    },
+    {
+      "id": "es_mala_leche",
+      "idioma": "es",
+      "significado": "estar de mal humor",
+      "patron": "de mala (?:leche|uva|gana)",
+      "reemplazo": "de mal humor",
+      "casos": [
+        [
+          "Hoy mi papá está de mala leche.",
+          "Hoy mi papá está de mal humor."
+        ]
+      ]
+    },
+    {
+      "id": "es_que_mala_pata_tuvimos",
+      "idioma": "es",
+      "significado": "tener muy mala suerte",
+      "patron": "qué mala pata (?P<r>tuvimos|tuve|tuviste|tuvo|tuvieron|tenemos|tengo|tienes|tiene|tienen)",
+      "reemplazo": "{r} muy mala fortuna",
+      "casos": [
+        [
+          "¡Qué mala pata tuvimos con el clima!",
+          "¡Tuvimos muy mala fortuna con el clima!"
+        ]
+      ]
+    },
+    {
+      "id": "es_que_mala_pata",
+      "idioma": "es",
+      "significado": "qué mala suerte",
+      "patron": "qué mala pata",
+      "reemplazo": "qué desgracia",
+      "casos": [
+        [
+          "¡Qué mala pata!",
+          "¡Qué desgracia!"
+        ]
+      ]
+    },
+    {
+      "id": "es_mala_pata",
+      "idioma": "es",
+      "significado": "mala suerte (se usa 'mala fortuna': el modelo confunde 'mala suerte' con 'suerte' entre alemán y rumano)",
+      "patron": "mala pata",
+      "reemplazo": "muy mala fortuna",
+      "casos": [
+        [
+          "Tengo mala pata con los exámenes.",
+          "Tengo muy mala fortuna con los exámenes."
+        ]
+      ]
+    },
+    {
+      "id": "es_gota_que_colma",
+      "idioma": "es",
+      "significado": "lo último que ya no se pudo tolerar",
+      "patron": "la (?:gota|última gota) que (?:colm|derram|rebas)(?:a|ó|aba|ará) el vaso",
+      "reemplazo": "lo último que se podía tolerar",
+      "casos": [
+        [
+          "Eso fue la gota que colmó el vaso.",
+          "Eso fue lo último que se podía tolerar."
+        ]
+      ]
+    },
+    {
+      "id": "es_dormir_como_un_tronco",
+      "idioma": "es",
+      "significado": "dormir profundamente",
+      "patron": "(?P<v>(?:dorm|durm)(?:ir|o|ió|í|imos|ieron|ía|ías|ían|iendo|ido|es|e|en|ió)) como (?:un tronco|un lirón|una piedra|un bebé)",
+      "reemplazo": "{v} profundamente",
+      "casos": [
+        [
+          "Anoche dormí como un tronco.",
+          "Anoche dormí profundamente."
+        ]
+      ]
+    },
+    {
+      "id": "es_una_y_carne",
+      "idioma": "es",
+      "significado": "ser inseparables",
+      "patron": "(?:uña y carne|uña y mugre)",
+      "reemplazo": "inseparables",
+      "casos": [
+        [
+          "Ellas dos son uña y carne.",
+          "Ellas dos son inseparables."
+        ]
+      ]
+    },
+    {
+      "id": "es_sin_blanca",
+      "idioma": "es",
+      "significado": "sin dinero",
+      "patron": "sin (?:blanca|un duro|un peso|un quinto|un centavo|un clavo)",
+      "reemplazo": "sin dinero",
+      "casos": [
+        [
+          "Este mes me quedé sin blanca.",
+          "Este mes me quedé sin dinero."
+        ]
+      ]
+    },
+    {
+      "id": "es_ponerse_rojo_como_tomate",
+      "idioma": "es",
+      "significado": "sentirse muy avergonzado",
+      "patron": "(?P<v>nos pusimos|se pusieron|te pusiste|me pongo|te pones|se ponen|se puso|me puse|se pone) roj(?P<g>o|a|os|as) como (?:un tomate|un jitomate|una grana)",
+      "reemplazo": "{v} muy {g}",
+      "mapas": {
+        "v": {
+          "se puso": "se sintió",
+          "me puse": "me sentí",
+          "te pusiste": "te sentiste",
+          "nos pusimos": "nos sentimos",
+          "se pusieron": "se sintieron",
+          "se pone": "se siente",
+          "me pongo": "me siento",
+          "te pones": "te sientes",
+          "se ponen": "se sienten"
+        },
+        "g": {
+          "o": "avergonzado",
+          "a": "avergonzada",
+          "os": "avergonzados",
+          "as": "avergonzadas"
+        }
+      },
+      "casos": [
+        [
+          "Se puso rojo como un tomate.",
+          "Se sintió muy avergonzado."
+        ]
+      ]
+    },
+    {
+      "id": "es_rojo_como_tomate",
+      "idioma": "es",
+      "significado": "muy avergonzado",
+      "patron": "roj(?P<g>o|a|os|as) como (?:un tomate|un jitomate|una grana)",
+      "reemplazo": "muy {g}",
+      "casos": [
+        [
+          "Estaba roja como un tomate.",
+          "Estaba muy avergonzada."
+        ]
+      ],
+      "mapas": {
+        "g": {
+          "o": "avergonzado",
+          "a": "avergonzada",
+          "os": "avergonzados",
+          "as": "avergonzadas"
+        }
+      }
+    },
+    {
+      "id": "es_ir_al_grano",
+      "idioma": "es",
+      "significado": "hablar directamente de lo importante",
+      "patron": "(?P<v>vayamos|fuiste|fueron|vamos|vayan|vaya|ibas|iban|voy|vas|van|fue|fui|iba|ve|id|ir|va) al grano",
+      "reemplazo": "{v} directamente lo importante",
+      "casos": [
+        [
+          "Por favor, ve al grano.",
+          "Por favor, di directamente lo importante."
+        ]
+      ],
+      "mapas": {
+        "v": {
+          "ve": "di",
+          "vamos": "digamos",
+          "vayamos": "digamos",
+          "vaya": "diga",
+          "vayan": "digan",
+          "id": "decid",
+          "ir": "decir",
+          "voy": "digo",
+          "vas": "dices",
+          "va": "dice",
+          "van": "dicen",
+          "fue": "dijo",
+          "fui": "dije",
+          "fuiste": "dijiste",
+          "fueron": "dijeron",
+          "iba": "decía",
+          "ibas": "decías",
+          "iban": "decían"
+        }
+      }
+    },
+    {
+      "id": "es_irse_por_las_ramas",
+      "idioma": "es",
+      "significado": "desviarse del tema",
+      "patron": "(?P<v>irse|irte|irme|vete|váyase|(?:me|te|se|nos) (?:voy|vas|va|vamos|van|vaya|vayas|vayan|fui|fuiste|fue|fuimos|fueron|iba|ibas|iban))(?: (?P<a>siempre|mucho))? por las ramas",
+      "reemplazo": "{v} del tema",
+      "casos": [
+        [
+          "No te vayas por las ramas.",
+          "No te vayas del tema."
+        ]
+      ]
+    },
+    {
+      "id": "es_gato_por_liebre",
+      "idioma": "es",
+      "significado": "engañar vendiendo algo falso o de menor calidad",
+      "patron": "(?P<v>dieron|daban|darán|daba|dará|dan|dio|dar|den|das|da|dé|di) gato por liebre",
+      "reemplazo": "{v} productos falsos",
+      "casos": [
+        [
+          "En esa tienda te dan gato por liebre.",
+          "En esa tienda te venden productos falsos."
+        ]
+      ],
+      "mapas": {
+        "v": {
+          "da": "vende",
+          "dan": "venden",
+          "dio": "vendió",
+          "dieron": "vendieron",
+          "daba": "vendía",
+          "daban": "vendían",
+          "dar": "vender",
+          "dé": "venda",
+          "den": "vendan",
+          "dará": "venderá",
+          "darán": "venderán",
+          "das": "vendes",
+          "di": "vendí"
+        }
+      }
+    },
+    {
+      "id": "es_importar_un_pepino",
+      "idioma": "es",
+      "significado": "no importar nada",
+      "patron": "(?:(?P<c>me|te|le|nos|les) )?(?P<v>importa|importan|importaba|importaban|importó|importaron) (?:un pepino|un comino|un bledo|un rábano|un pimiento|un cacahuate|un carajo)",
+      "reemplazo": "no {c} {v} nada",
+      "casos": [
+        [
+          "Me importa un pepino lo que digan.",
+          "No me importa nada lo que digan."
+        ]
+      ]
+    },
+    {
+      "id": "es_me_vale",
+      "idioma": "es",
+      "significado": "no importar nada (México)",
+      "patron": "(?P<c>me|te|le|nos|les) (?P<s>vale|valen|valió|valía) (?:madre|madres|gorro|queso|sombrilla|un cacahuate|un comino|un pepino)",
+      "reemplazo": "no {c} import{s} nada",
+      "mapas": {
+        "s": {
+          "vale": "a",
+          "valen": "an",
+          "valió": "ó",
+          "valía": "aba"
+        }
+      },
+      "casos": [
+        [
+          "Me vale madre lo que piensen.",
+          "No me importa nada lo que piensen."
+        ]
+      ]
+    },
+    {
+      "id": "es_quedarse_de_piedra",
+      "idioma": "es",
+      "significado": "quedarse muy sorprendido",
+      "patron": "(?P<v>qued(?:ar|arse|arme|o|as|a|amos|an|é|aste|ó|aron|aba|aban|e|en)) (?:de piedra|helad[oa]s?|boquiabiert[oa]s?|con la boca abierta)",
+      "reemplazo": "{v} sin palabras por la sorpresa",
+      "casos": [
+        [
+          "Cuando lo vi me quedé de piedra.",
+          "Cuando lo vi me quedé sin palabras por la sorpresa."
+        ]
+      ]
+    },
+    {
+      "id": "es_de_bajon",
+      "idioma": "es",
+      "significado": "estar desanimado",
+      "patron": "(?:de bajón|de capa caída|con el ánimo por los suelos)",
+      "reemplazo": "muy triste",
+      "casos": [
+        [
+          "Desde que perdió el trabajo está de bajón.",
+          "Desde que perdió el trabajo está muy triste."
+        ]
+      ]
+    },
+    {
+      "id": "es_tres_pies_al_gato",
+      "idioma": "es",
+      "significado": "buscar problemas donde no los hay",
+      "patron": "(?:los |el )?(?:tres|cinco) pies al gato",
+      "reemplazo": "problemas donde no los hay",
+      "casos": [
+        [
+          "No le busques tres pies al gato.",
+          "No le busques problemas donde no los hay."
+        ]
+      ]
+    },
+    {
+      "id": "es_tirar_la_casa",
+      "idioma": "es",
+      "significado": "gastar muchísimo dinero",
+      "patron": "(?:tir|ech)(?P<s>ar|o|as|a|amos|an|é|aste|ó|aron|aba|aban|e|es|en|ando|ado|aremos|arán|ará) la casa por la ventana",
+      "reemplazo": "gast{s} muchísimo dinero",
+      "casos": [
+        [
+          "En la boda tiraron la casa por la ventana.",
+          "En la boda gastaron muchísimo dinero."
+        ]
+      ]
+    },
+    {
+      "id": "es_pez_en_el_agua",
+      "idioma": "es",
+      "significado": "sentirse muy cómodo",
+      "patron": "como (?:un )?pez en el agua",
+      "reemplazo": "muy a gusto",
+      "casos": [
+        [
+          "En la cocina se siente como pez en el agua.",
+          "En la cocina se siente muy a gusto."
+        ]
+      ]
+    },
+    {
+      "id": "es_no_pegar_ojo",
+      "idioma": "es",
+      "significado": "no poder dormir",
+      "patron": "no (?:(?P<h>he|has|ha|hemos|han) )?(?P<v>pegué|pegaste|pegó|pegamos|pegaron|pego|pegas|pega|pegan|pegar|pegado|pegaba|pegaban) (?:el |un |ni un )?ojo(?: en toda la noche)?",
+      "reemplazo": "no {h} {v} nada",
+      "mapas": {
+        "v": {
+          "pegué": "dormí",
+          "pegaste": "dormiste",
+          "pegó": "durmió",
+          "pegamos": "dormimos",
+          "pegaron": "durmieron",
+          "pego": "duermo",
+          "pegas": "duermes",
+          "pega": "duerme",
+          "pegan": "duermen",
+          "pegar": "dormir",
+          "pegado": "dormido",
+          "pegaba": "dormía",
+          "pegaban": "dormían"
+        }
+      },
+      "casos": [
+        [
+          "Anoche no pegué ojo.",
+          "Anoche no dormí nada."
+        ],
+        [
+          "No he pegado ojo en toda la noche.",
+          "No he dormido nada."
+        ]
+      ]
+    },
+    {
+      "id": "es_echar_la_hueva",
+      "idioma": "es",
+      "significado": "descansar sin hacer nada (México)",
+      "patron": "ech(?P<s>ar|o|as|a|amos|an|é|aste|ó|aron|aba|aban|ando|ado|aré|ará) (?:la )?hueva",
+      "reemplazo": "descans{s} sin hacer nada",
+      "casos": [
+        [
+          "El domingo estuve echando la hueva.",
+          "El domingo estuve descansando sin hacer nada."
+        ]
+      ]
+    },
+    {
+      "id": "es_padre_chido",
+      "idioma": "es",
+      "significado": "muy bueno, genial (México)",
+      "patron": "(?:bien |muy |súper |super )(?:padre|padres|chido|chida|chidos|chidas)|padrísim[oa]s?",
+      "reemplazo": "muy bien",
+      "casos": [
+        [
+          "El concierto estuvo bien padre.",
+          "El concierto estuvo muy bien."
+        ],
+        [
+          "La fiesta estuvo padrísima.",
+          "La fiesta estuvo muy bien."
+        ],
+        [
+          "Habló con mi padre.",
+          "Habló con mi padre."
+        ]
+      ]
+    },
+    {
+      "id": "es_que_padre",
+      "idioma": "es",
+      "significado": "qué bien (México)",
+      "patron": "qué (?:padre|chido|padrísimo)",
+      "reemplazo": "qué bien",
+      "casos": [
+        [
+          "¡Qué chido!",
+          "¡Qué bien!"
+        ]
+      ]
+    },
+    {
+      "id": "es_no_hay_pedo",
+      "idioma": "es",
+      "significado": "no hay problema (México)",
+      "patron": "no hay (?:pedo|bronca|clavo|tos)",
+      "reemplazo": "no hay problema",
+      "casos": [
+        [
+          "Tranquilo, no hay pedo.",
+          "Tranquilo, no hay problema."
+        ]
+      ]
+    },
+    {
+      "id": "es_otra_cosa_mariposa",
+      "idioma": "es",
+      "significado": "cambiar de tema",
+      "patron": "a otra cosa,? mariposa",
+      "reemplazo": "pasemos a otro tema",
+      "casos": [
+        [
+          "Bueno, a otra cosa, mariposa.",
+          "Bueno, pasemos a otro tema."
+        ]
+      ]
+    },
+    {
+      "id": "es_no_hay_mal",
+      "idioma": "es",
+      "significado": "de algo malo puede salir algo bueno",
+      "patron": "no hay mal que por bien no venga",
+      "reemplazo": "algo bueno puede salir de algo malo",
+      "casos": [
+        [
+          "No hay mal que por bien no venga.",
+          "Algo bueno puede salir de algo malo."
+        ]
+      ]
+    },
+    {
+      "id": "es_reprobar_perifrasis",
+      "idioma": "es",
+      "significado": "no aprobar (México)",
+      "patron": "(?P<a>voy a|vas a|va a|vamos a|van a|puedo|puedes|puede|pueden|quiero|quieres|quiere) reprobar",
+      "reemplazo": "no {a} pasar",
+      "casos": [
+        [
+          "Si no estudias vas a reprobar el examen.",
+          "Si no estudias no vas a pasar el examen."
+        ]
+      ]
+    },
+    {
+      "id": "es_reprobar",
+      "idioma": "es",
+      "significado": "no aprobar un examen o materia (México)",
+      "patron": "(?:reprob(?P<s>aremos|aste|amos|aron|abas|aban|ados|adas|arás|arán|aba|ado|ada|aré|ará|ar|é|ó)|(?P<p>repruebo|repruebas|reprueba|reprueban|repruebe|repruebes|reprueben))",
+      "reemplazo": "no pas{s}{p}",
+      "casos": [
+        [
+          "Reprobé el examen de cálculo.",
+          "No pasé el examen de cálculo."
+        ]
+      ],
+      "mapas": {
+        "p": {
+          "repruebo": "o",
+          "repruebas": "as",
+          "reprueba": "a",
+          "reprueban": "an",
+          "repruebe": "e",
+          "repruebes": "es",
+          "reprueben": "en"
+        }
+      }
+    },
+    {
+      "id": "en_wiped_out",
+      "idioma": "en",
+      "significado": "very tired (incluye 'exhausted' en personas, que el modelo traducía como 'exhaustivo')",
+      "patron": "(?P<v>(?:I|you|he|she|we|they)(?:'m|'re|'s| am| are| is| was| were| feel| felt| look| looked| feel so| am so)) (?:totally |completely |absolutely |so |really )?(?:wiped out|worn out|exhausted|knackered|dead tired|bushed|beat|pooped|shattered)",
+      "reemplazo": "{v} very tired",
+      "casos": [
+        [
+          "I'm totally wiped out.",
+          "I'm very tired."
+        ],
+        [
+          "I'm exhausted.",
+          "I'm very tired."
+        ],
+        [
+          "She was worn out after the trip.",
+          "She was very tired after the trip."
+        ],
+        [
+          "The carpet is worn out.",
+          "The carpet is worn out."
+        ],
+        [
+          "Our resources are exhausted.",
+          "Our resources are exhausted."
+        ]
+      ]
+    },
+    {
+      "id": "en_arm_and_leg",
+      "idioma": "en",
+      "significado": "a lot of money",
+      "patron": "an arm and a leg",
+      "reemplazo": "a huge amount of money",
+      "casos": [
+        [
+          "That new car cost him an arm and a leg.",
+          "That new car cost him a huge amount of money."
+        ]
+      ]
+    },
+    {
+      "id": "en_break_a_leg_inicio",
+      "idioma": "en",
+      "significado": "good luck (as a wish)",
+      "patron": "(?:^|(?<=[.!?] ))break a leg",
+      "reemplazo": "I wish you good luck",
+      "casos": [
+        [
+          "Break a leg tonight!",
+          "I wish you good luck tonight!"
+        ]
+      ]
+    },
+    {
+      "id": "en_break_a_leg",
+      "idioma": "en",
+      "significado": "good luck",
+      "patron": "(?P<t>to )?break a leg",
+      "reemplazo": "good luck",
+      "casos": [
+        [
+          "Everyone wished her to break a leg.",
+          "Everyone wished her good luck."
+        ]
+      ]
+    },
+    {
+      "id": "en_under_the_weather",
+      "idioma": "en",
+      "significado": "slightly sick",
+      "patron": "under the weather",
+      "reemplazo": "a bit sick",
+      "casos": [
+        [
+          "I'm feeling under the weather today.",
+          "I'm feeling a bit sick today."
+        ]
+      ]
+    },
+    {
+      "id": "en_spill_the_beans",
+      "idioma": "en",
+      "significado": "reveal a secret",
+      "patron": "(?P<v>spill|spills|spilled|spilt|spilling) the beans",
+      "reemplazo": "{v} the secret",
+      "mapas": {
+        "v": {
+          "spill": "reveal",
+          "spills": "reveals",
+          "spilled": "revealed",
+          "spilt": "revealed",
+          "spilling": "revealing"
+        }
+      },
+      "casos": [
+        [
+          "Who spilled the beans about the party?",
+          "Who revealed the secret about the party?"
+        ]
+      ]
+    },
+    {
+      "id": "en_let_the_cat_out",
+      "idioma": "en",
+      "significado": "reveal a secret",
+      "patron": "(?P<v>let|lets|letting) the cat out of the bag",
+      "reemplazo": "{v} the secret",
+      "mapas": {
+        "v": {
+          "let": "revealed",
+          "lets": "reveals",
+          "letting": "revealing"
+        }
+      },
+      "casos": [
+        [
+          "My brother let the cat out of the bag.",
+          "My brother revealed the secret."
+        ]
+      ]
+    },
+    {
+      "id": "en_youre_pulling_my_leg",
+      "idioma": "en",
+      "significado": "you are not serious, you are joking",
+      "patron": "(?P<s>you're|you are|you were|he's|he is|she's|she is|they're|they are) (?:just )?pulling (?:my|our) leg",
+      "reemplazo": "{s} not serious",
+      "casos": [
+        [
+          "You're pulling my leg!",
+          "You're not serious!"
+        ]
+      ]
+    },
+    {
+      "id": "en_pulling_my_leg",
+      "idioma": "en",
+      "significado": "joking with someone",
+      "patron": "(?P<v>pull|pulls|pulled|pulling) (?P<p>my|your|his|her|our|their) leg",
+      "reemplazo": "{v}",
+      "mapas": {
+        "v": {
+          "pull": "joke",
+          "pulls": "jokes",
+          "pulled": "joked",
+          "pulling": "joking"
+        }
+      },
+      "casos": [
+        [
+          "Stop pulling my leg.",
+          "Stop joking."
+        ]
+      ]
+    },
+    {
+      "id": "en_blue_moon",
+      "idioma": "en",
+      "significado": "very rarely",
+      "patron": "once in a blue moon",
+      "reemplazo": "almost never",
+      "casos": [
+        [
+          "We see each other once in a blue moon.",
+          "We see each other almost never."
+        ]
+      ]
+    },
+    {
+      "id": "en_last_straw",
+      "idioma": "en",
+      "significado": "the last problem that cannot be tolerated",
+      "patron": "the (?:last|final) straw",
+      "reemplazo": "the last thing anyone could tolerate",
+      "casos": [
+        [
+          "That was the last straw.",
+          "That was the last thing anyone could tolerate."
+        ]
+      ]
+    },
+    {
+      "id": "en_beat_around_the_bush",
+      "idioma": "en",
+      "significado": "avoid the main topic",
+      "patron": "(?P<v>beat|beats|beating) (?:around|about) the bush",
+      "reemplazo": "{v}",
+      "mapas": {
+        "v": {
+          "beat": "talk indirectly",
+          "beats": "talks indirectly",
+          "beating": "talking indirectly"
+        }
+      },
+      "casos": [
+        [
+          "Stop beating around the bush.",
+          "Stop talking indirectly."
+        ]
+      ]
+    },
+    {
+      "id": "en_call_it_a_day",
+      "idioma": "en",
+      "significado": "stop working for today",
+      "patron": "(?P<v>call|calls|called|calling) it a day",
+      "reemplazo": "{v} working for today",
+      "mapas": {
+        "v": {
+          "call": "stop",
+          "calls": "stops",
+          "called": "stopped",
+          "calling": "stopping"
+        }
+      },
+      "casos": [
+        [
+          "Let's call it a day.",
+          "Let's stop working for today."
+        ]
+      ]
+    },
+    {
+      "id": "en_head_over_heels",
+      "idioma": "en",
+      "significado": "completely in love",
+      "patron": "head over heels(?: in love)?",
+      "reemplazo": "completely in love",
+      "casos": [
+        [
+          "He is head over heels in love with her.",
+          "He is completely in love with her."
+        ]
+      ]
+    },
+    {
+      "id": "en_bite_the_bullet",
+      "idioma": "en",
+      "significado": "accept something difficult",
+      "patron": "(?P<v>bite|bites|bit|biting) the bullet",
+      "reemplazo": "{v} the difficult situation",
+      "mapas": {
+        "v": {
+          "bite": "accept",
+          "bites": "accepts",
+          "bit": "accepted",
+          "biting": "accepting"
+        }
+      },
+      "casos": [
+        [
+          "I had to bite the bullet and pay.",
+          "I had to accept the difficult situation and pay."
+        ]
+      ]
+    },
+    {
+      "id": "de_fix_und_fertig",
+      "idioma": "de",
+      "significado": "sehr müde",
+      "patron": "(?:völlig |total |echt |ganz )?(?:fix und fertig|fix und foxi|hundemüde|todmüde)",
+      "reemplazo": "sehr müde",
+      "casos": [
+        [
+          "Ich bin fix und fertig.",
+          "Ich bin sehr müde."
+        ]
+      ]
+    },
+    {
+      "id": "de_kaputt_erledigt",
+      "idioma": "de",
+      "significado": "sehr müde (Person)",
+      "patron": "(?P<v>ich bin|bin ich|ich war|war ich|ich fühle mich|du bist|bist du|er ist|sie ist|wir sind|sind wir) (?:völlig |total |echt |ganz )?(?:kaputt|erledigt|platt|k\\.o\\.|groggy)",
+      "reemplazo": "{v} sehr müde",
+      "casos": [
+        [
+          "Nach der Arbeit bin ich total kaputt.",
+          "Nach der Arbeit bin ich sehr müde."
+        ],
+        [
+          "Das Auto ist kaputt.",
+          "Das Auto ist kaputt."
+        ]
+      ]
+    },
+    {
+      "id": "de_heidengeld",
+      "idioma": "de",
+      "significado": "sehr viel Geld",
+      "patron": "(?:ein Heidengeld|ein Vermögen|eine Stange Geld|ein Schweinegeld)",
+      "reemplazo": "sehr viel Geld",
+      "casos": [
+        [
+          "Das Auto hat ihn ein Heidengeld gekostet.",
+          "Das Auto hat ihn sehr viel Geld gekostet."
+        ]
+      ]
+    },
+    {
+      "id": "de_fettnaepfchen_perfekt",
+      "idioma": "de",
+      "significado": "einen peinlichen Fehler machen",
+      "patron": "(?P<s>bin|bist|ist|sind|seid)(?P<m>(?: [\\wäöüÄÖÜß]+){0,4}?) (?:voll |mal wieder |wieder )?ins Fettnäpfchen getreten",
+      "reemplazo": "{s}{m} einen dummen Fehler gemacht",
+      "mapas": {
+        "s": {
+          "bin": "habe",
+          "bist": "hast",
+          "ist": "hat",
+          "sind": "haben",
+          "seid": "habt"
+        }
+      },
+      "casos": [
+        [
+          "Ich bin bei dem Treffen ins Fettnäpfchen getreten.",
+          "Ich habe bei dem Treffen einen dummen Fehler gemacht."
+        ],
+        [
+          "Ich bin ins Fettnäpfchen getreten.",
+          "Ich habe einen dummen Fehler gemacht."
+        ]
+      ]
+    },
+    {
+      "id": "de_fettnaepfchen_nebensatz",
+      "idioma": "de",
+      "significado": "einen dummen Fehler machen (Nebensatz)",
+      "patron": "ins Fettnäpfchen getreten (?P<s>bin|bist|ist|sind|seid)",
+      "reemplazo": "einen dummen Fehler gemacht {s}",
+      "mapas": {
+        "s": {
+          "bin": "habe",
+          "bist": "hast",
+          "ist": "hat",
+          "sind": "haben",
+          "seid": "habt"
+        }
+      },
+      "casos": [
+        [
+          "Er weiß, dass er ins Fettnäpfchen getreten ist.",
+          "Er weiß, dass er einen dummen Fehler gemacht hat."
+        ]
+      ]
+    },
+    {
+      "id": "de_fettnaepfchen",
+      "idioma": "de",
+      "significado": "einen peinlichen Fehler machen",
+      "patron": "ins Fettnäpfchen (?P<v>treten|tritt|trat|traten)",
+      "reemplazo": "einen dummen Fehler {v}",
+      "mapas": {
+        "v": {
+          "treten": "machen",
+          "tritt": "macht",
+          "trat": "machte",
+          "traten": "machten"
+        }
+      },
+      "casos": [
+        [
+          "Er will nicht ins Fettnäpfchen treten.",
+          "Er will nicht einen dummen Fehler machen."
+        ]
+      ]
+    },
+    {
+      "id": "de_daumen_druecken",
+      "idioma": "de",
+      "significado": "Glück wünschen",
+      "patron": "(?P<v>drücke|drücken|drückt|drückst) (?P<o>dir|euch|Ihnen|ihm|ihr|uns) (?:fest )?die Daumen",
+      "reemplazo": "{v} {o} viel Glück",
+      "mapas": {
+        "v": {
+          "drücke": "wünsche",
+          "drücken": "wünschen",
+          "drückt": "wünscht",
+          "drückst": "wünschst"
+        }
+      },
+      "casos": [
+        [
+          "Ich drücke dir die Daumen.",
+          "Ich wünsche dir viel Glück."
+        ]
+      ]
+    },
+    {
+      "id": "de_hals_und_beinbruch_inicio",
+      "idioma": "de",
+      "significado": "viel Glück (als Wunsch)",
+      "patron": "(?:^|(?<=[.!?] ))Hals- und Beinbruch",
+      "reemplazo": "Ich wünsche dir viel Glück",
+      "casos": [
+        [
+          "Hals- und Beinbruch für die Prüfung!",
+          "Ich wünsche dir viel Glück für die Prüfung!"
+        ]
+      ]
+    },
+    {
+      "id": "de_hals_und_beinbruch",
+      "idioma": "de",
+      "significado": "viel Glück",
+      "patron": "Hals- und Beinbruch",
+      "reemplazo": "viel Glück",
+      "casos": [
+        [
+          "Wir wünschen dir Hals- und Beinbruch.",
+          "Wir wünschen dir viel Glück."
+        ]
+      ]
+    },
+    {
+      "id": "de_nase_voll",
+      "idioma": "de",
+      "significado": "von etwas genervt sein",
+      "patron": "(?P<s>hatten|haben|hatte|habe|hast|habt|hat) (?P<x>(?:ich|du|er|sie|wir|ihr|es) )?die Nase (?:gestrichen |so was von |echt )?voll",
+      "reemplazo": "{s} {x}sehr genervt",
+      "casos": [
+        [
+          "Ich habe die Nase voll von diesem Lärm.",
+          "Ich bin sehr genervt von diesem Lärm."
+        ]
+      ],
+      "mapas": {
+        "s": {
+          "habe": "bin",
+          "hast": "bist",
+          "hat": "ist",
+          "haben": "sind",
+          "habt": "seid",
+          "hatte": "war",
+          "hatten": "waren"
+        }
+      }
+    },
+    {
+      "id": "de_nur_bahnhof",
+      "idioma": "de",
+      "significado": "gar nichts verstehen",
+      "patron": "(?P<v>verstehe|verstehst|versteht|verstehen|verstand|verstanden) (?:immer )?nur Bahnhof",
+      "reemplazo": "{v} gar nichts",
+      "casos": [
+        [
+          "Ich verstehe nur Bahnhof.",
+          "Ich verstehe gar nichts."
+        ]
+      ]
+    },
+    {
+      "id": "de_schwein_gehabt",
+      "idioma": "de",
+      "significado": "Glück gehabt",
+      "patron": "Schwein (?P<v>gehabt|haben)",
+      "reemplazo": "Glück {v}",
+      "casos": [
+        [
+          "Da hast du aber Schwein gehabt!",
+          "Da hast du aber Glück gehabt!"
+        ]
+      ]
+    },
+    {
+      "id": "de_ins_gras_beissen",
+      "idioma": "de",
+      "significado": "sterben",
+      "patron": "(?P<v>hat|haben|habe|hast|habt) ins Gras gebissen",
+      "reemplazo": "{v} gestorben",
+      "mapas": {
+        "v": {
+          "hat": "ist",
+          "haben": "sind",
+          "habe": "bin",
+          "hast": "bist",
+          "habt": "seid"
+        }
+      },
+      "casos": [
+        [
+          "Der alte Hund hat ins Gras gebissen.",
+          "Der alte Hund ist gestorben."
+        ]
+      ]
+    },
+    {
+      "id": "de_holzweg",
+      "idioma": "de",
+      "significado": "sich irren",
+      "patron": "auf dem Holzweg",
+      "reemplazo": "im Irrtum",
+      "casos": [
+        [
+          "Da bist du auf dem Holzweg.",
+          "Da bist du im Irrtum."
+        ]
+      ]
+    },
+    {
+      "id": "ro_frant_de_oboseala",
+      "idioma": "ro",
+      "significado": "foarte obosit",
+      "patron": "(?P<g>frânt|frântă|frânți|frânte|mort|moartă|morți|moarte|rupt|ruptă|rupți|rupte) de oboseală",
+      "reemplazo": "foarte {g}",
+      "mapas": {
+        "g": {
+          "frânt": "obosit",
+          "frântă": "obosită",
+          "frânți": "obosiți",
+          "frânte": "obosite",
+          "mort": "obosit",
+          "moartă": "obosită",
+          "morți": "obosiți",
+          "moarte": "obosite",
+          "rupt": "obosit",
+          "ruptă": "obosită",
+          "rupți": "obosiți",
+          "rupte": "obosite"
+        }
+      },
+      "casos": [
+        [
+          "Sunt frânt de oboseală.",
+          "Sunt foarte obosit."
+        ]
+      ]
+    },
+    {
+      "id": "ro_ochii_din_cap",
+      "idioma": "ro",
+      "significado": "foarte mulți bani",
+      "patron": "(?:ochii din cap|o avere|o groază de bani)",
+      "reemplazo": "foarte mulți bani",
+      "casos": [
+        [
+          "Mașina aceea nouă l-a costat ochii din cap.",
+          "Mașina aceea nouă l-a costat foarte mulți bani."
+        ]
+      ]
+    },
+    {
+      "id": "ro_tras_pe_sfoara",
+      "idioma": "ro",
+      "significado": "a minți, a înșela",
+      "patron": "(?P<v>tras|trage|trag|tragi|tragem|trageți|trăgea) pe sfoară",
+      "reemplazo": "{v}",
+      "mapas": {
+        "v": {
+          "tras": "mințit",
+          "trage": "minte",
+          "trag": "mint",
+          "tragi": "minți",
+          "tragem": "mințim",
+          "trageți": "mințiți",
+          "trăgea": "mințea"
+        }
+      },
+      "casos": [
+        [
+          "M-a tras pe sfoară.",
+          "M-a mințit."
+        ]
+      ]
+    },
+    {
+      "id": "ro_bata_in_balta",
+      "idioma": "ro",
+      "significado": "a face o greșeală",
+      "patron": "(?P<v>dat|dau|dai|dă|dăm|dați|dea) cu bâta în baltă",
+      "reemplazo": "{v} o greșeală",
+      "mapas": {
+        "v": {
+          "dat": "făcut",
+          "dau": "fac",
+          "dai": "faci",
+          "dă": "face",
+          "dăm": "facem",
+          "dați": "faceți",
+          "dea": "facă"
+        }
+      },
+      "casos": [
+        [
+          "Am dat cu bâta în baltă la ședință.",
+          "Am făcut o greșeală la ședință."
+        ]
+      ]
+    },
+    {
+      "id": "ro_capul_in_nori",
+      "idioma": "ro",
+      "significado": "a fi distras",
+      "patron": "(?P<v>sunteți|suntem|este|ești|sunt|eram|erai|erau|era|e) (?P<a>mereu |tot timpul |iar |din nou )?cu (?:capul în nori|gândul la stele|mintea în altă parte)",
+      "reemplazo": "{v} {a}la altceva",
+      "casos": [
+        [
+          "Sora mea e mereu cu capul în nori.",
+          "Sora mea se gândește mereu la altceva."
+        ]
+      ],
+      "mapas": {
+        "v": {
+          "e": "se gândește",
+          "este": "se gândește",
+          "ești": "te gândești",
+          "sunt": "mă gândesc",
+          "suntem": "ne gândim",
+          "sunteți": "vă gândiți",
+          "era": "se gândea",
+          "eram": "mă gândeam",
+          "erai": "te gândeai",
+          "erau": "se gândeau"
+        }
+      }
+    },
+    {
+      "id": "ro_pe_nume",
+      "idioma": "ro",
+      "significado": "a vorbi foarte direct",
+      "patron": "lucrurile pe nume|lucrurilor pe nume",
+      "reemplazo": "totul foarte sincer",
+      "casos": [
+        [
+          "Bunica mea spune mereu lucrurile pe nume.",
+          "Bunica mea spune mereu totul foarte sincer."
+        ]
+      ]
+    },
+    {
+      "id": "ro_frunza_la_caini",
+      "idioma": "ro",
+      "significado": "a pierde vremea fără să facă nimic",
+      "patron": "(?P<v>taie|tai|tăiem|tăiați|tăia|tăiat|tăiau) frunză la câini",
+      "reemplazo": "{v} vremea fără să facă nimic",
+      "mapas": {
+        "v": {
+          "taie": "pierde",
+          "tai": "pierzi",
+          "tăiem": "pierdem",
+          "tăiați": "pierdeți",
+          "tăia": "pierdea",
+          "tăiat": "pierdut",
+          "tăiau": "pierdeau"
+        }
+      },
+      "casos": [
+        [
+          "Toată ziua taie frunză la câini.",
+          "Toată ziua pierde vremea fără să facă nimic."
+        ]
+      ]
+    },
+    {
+      "id": "ro_stangul_in_dreptul",
+      "idioma": "ro",
+      "significado": "a face o greșeală din neatenție",
+      "patron": "(?P<v>și-a|mi-am|ți-ai|ne-am|v-ați|și-au) dat cu stângul în dreptul",
+      "reemplazo": "{v} făcut o greșeală",
+      "mapas": {
+        "v": {
+          "și-a": "a",
+          "mi-am": "am",
+          "ți-ai": "ai",
+          "ne-am": "am",
+          "v-ați": "ați",
+          "și-au": "au"
+        }
+      },
+      "casos": [
+        [
+          "Și-a dat cu stângul în dreptul.",
+          "A făcut o greșeală."
+        ]
+      ]
+    }
+  ]
+}

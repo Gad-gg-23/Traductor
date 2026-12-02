@@ -64,6 +64,11 @@ def construir_parser() -> argparse.ArgumentParser:
         help="rapida prioriza latencia; maxima explora más candidatos.",
     )
     parser.add_argument(
+        "--sin-glosario",
+        action="store_true",
+        help="No sustituye los modismos del glosario por su sentido (solo el modelo).",
+    )
+    parser.add_argument(
         "--permitir-modelo-base",
         action="store_true",
         help="Autoriza explícitamente usar M2M100 sin afinar si falla el modelo del equipo.",
@@ -86,7 +91,9 @@ def main(argv=None) -> int:
     parser = construir_parser()
     args = parser.parse_args(argv)
     _validar_argumentos(parser, args)
-    motor = MotorTraduccion(args.permitir_modelo_base, args.dispositivo)
+    motor = MotorTraduccion(
+        args.permitir_modelo_base, args.dispositivo, usar_glosario=not args.sin_glosario
+    )
 
     try:
         if args.info_modelo and not args.texto:
@@ -122,6 +129,10 @@ def main(argv=None) -> int:
                 "perfil": args.perfil,
                 "modelo": motor.informacion.como_dict(),
             }
+        if args.texto and args.origen:
+            resultado["modismos"] = [
+                d.como_dict() for d in motor.detectar_modismos(args.texto, args.origen)
+            ]
     except ErrorTraductor as error:
         if args.json:
             print(json.dumps({"error": str(error)}, ensure_ascii=False))
@@ -131,7 +142,14 @@ def main(argv=None) -> int:
 
     if args.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
-    elif resultado.get("modo") == "directa":
+        return 0
+    for modismo in resultado.get("modismos", []):
+        # A stderr para no mezclarlo con la traducción que otro programa lea.
+        print(
+            f"Modismo detectado: «{modismo['expresion']}» se tradujo por su sentido «{modismo['sentido']}».",
+            file=sys.stderr,
+        )
+    if resultado.get("modo") == "directa":
         print(resultado["traduccion"])
     elif resultado.get("modo") == "cadena":
         imprimir_cadena(resultado["pasos"])

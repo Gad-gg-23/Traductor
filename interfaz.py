@@ -37,6 +37,10 @@ def procesar_traduccion(motor: MotorTraduccion, datos: dict) -> dict:
     texto = datos.get("texto", "")
     origen = datos.get("origen", "")
     perfil = datos.get("perfil", config.PERFIL_GENERACION_PREDETERMINADO)
+    detectar = getattr(motor, "detectar_modismos", None)
+    modismos = (
+        [d.como_dict() for d in detectar(texto, origen)] if callable(detectar) and isinstance(texto, str) else []
+    )
 
     if modo == "directa":
         destino = datos.get("destino", "")
@@ -47,6 +51,7 @@ def procesar_traduccion(motor: MotorTraduccion, datos: dict) -> dict:
             "origen": origen,
             "destino": destino,
             "traduccion": traduccion,
+            "modismos": modismos,
             "perfil": perfil,
             "modelo": motor.informacion.como_dict(),
         }
@@ -59,6 +64,7 @@ def procesar_traduccion(motor: MotorTraduccion, datos: dict) -> dict:
             "origen": origen,
             "orden": orden,
             "pasos": motor.traducir_cadena(texto, origen, orden, perfil),
+            "modismos": modismos,
             "perfil": perfil,
             "modelo": motor.informacion.como_dict(),
         }
@@ -67,6 +73,7 @@ def procesar_traduccion(motor: MotorTraduccion, datos: dict) -> dict:
             "modo": modo,
             "origen": origen,
             "cadenas": motor.traducir_todas_las_cadenas(texto, origen, perfil),
+            "modismos": modismos,
             "perfil": perfil,
             "modelo": motor.informacion.como_dict(),
         }
@@ -82,6 +89,10 @@ def crear_manejador(motor: MotorTraduccion):
             self.connection.settimeout(30)
 
         def log_message(self, formato, *args):
+            # La página consulta /api/status cada 1.5 s mientras el modelo
+            # carga; registrar cada consulta tapa el avance de la descarga.
+            if urlparse(getattr(self, "path", "")).path == "/api/status":
+                return
             LOGGER.info("%s - %s", self.address_string(), formato % args)
 
         def _cabeceras_seguridad(self):
@@ -177,14 +188,35 @@ class ServidorTraductor(ThreadingHTTPServer):
     allow_reuse_address = True
 
 
+def precargar_en_segundo_plano(motor: MotorTraduccion) -> None:
+    try:
+        motor.calentar()
+        info = motor.informacion
+        LOGGER.info("Modelo listo en segundo plano: %s en %s", info.fuente, info.dispositivo)
+    except ErrorTraductor as error:
+        LOGGER.warning("No se pudo precargar el modelo: %s", error)
+    except Exception:
+        LOGGER.exception("Fallo inesperado al precargar el modelo")
+
+
 def construir_parser():
     parser = argparse.ArgumentParser(description="Abre la interfaz gráfica local del traductor.")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--puerto", type=int, default=7860)
     parser.add_argument("--no-abrir", action="store_true", help="No abre el navegador automáticamente.")
     parser.add_argument("--precargar", action="store_true", help="Carga el modelo antes de abrir la interfaz.")
+    parser.add_argument(
+        "--sin-precarga",
+        action="store_true",
+        help="No carga el modelo en segundo plano al iniciar; se carga con la primera traducción.",
+    )
     parser.add_argument("--permitir-red", action="store_true", help="Permite escuchar fuera de localhost.")
     parser.add_argument("--permitir-modelo-base", action="store_true")
+    parser.add_argument(
+        "--sin-glosario",
+        action="store_true",
+        help="No sustituye los modismos del glosario por su sentido (solo el modelo).",
+    )
     parser.add_argument("--dispositivo", choices=["auto", "cpu", "cuda", "mps"], default="auto")
     return parser
 
@@ -201,7 +233,11 @@ def main(argv=None) -> int:
 
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(message)s")
     LOGGER.setLevel(logging.INFO)
-    motor = MotorTraduccion(args.permitir_modelo_base, args.dispositivo)
+    motor = MotorTraduccion(args.permitir_modelo_base, args.dispositivo, usar_glosario=not args.sin_glosario)
+    if not args.precargar and not args.sin_precarga:
+        # Mientras la persona abre la página y escribe, el modelo ya se carga
+        # y se calienta; una traducción que llegue antes simplemente espera.
+        threading.Thread(target=precargar_en_segundo_plano, args=(motor,), daemon=True).start()
     if args.precargar:
         try:
             info = motor.cargar()

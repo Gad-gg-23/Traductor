@@ -79,22 +79,45 @@ modelo.
 
 ### Modismos (afinamiento dirigido)
 
-`data/modismos/modismos.tsv` agrega 12 oraciones (6 modismos × 2 variantes) con
-su equivalente real -no literal- en los 4 idiomas, repetidas durante el
-afinamiento. Resultado:
+**Revisión `45c9f9e` (publicada).** `data/modismos/modismos.tsv` tenía 12
+oraciones (6 modismos × 2 variantes) con su equivalente real -no literal- en
+los 4 idiomas, repetidas 30 veces durante el afinamiento. Resultado:
 
 - **Modismos entrenados:** BLEU subió de ~19–30 a ~99–100 frente al modelo
-  anterior. Es memorización esperada (se repitieron 30x), no evidencia de
-  generalización por sí sola.
+  anterior. Es memorización esperada, pero también generaliza a frases nuevas
+  con esos mismos modismos (p. ej. "El examen final fue pan comido" ->
+  "piece of cake" / "Kinderspiel" / "floare la ureche").
 - **Modismos held-out** (2 modismos nunca vistos en el afinamiento, evaluados
   en las 12 direcciones): la generalización es **parcial**. Cuando la frase de
-  origen es semánticamente transparente el modelo produce un equivalente real
-  razonable (p. ej. alemán "ein Vermögen kosten" → español "costó una
-  fortuna"), pero en la mayoría de direcciones todavía traduce el modismo
-  palabra por palabra (p. ej. "un ojo de la cara" → inglés literal "one eye on
-  his face" en vez de "an arm and a leg"). Con solo 12 ejemplos de
-  entrenamiento no se debe esperar generalización robusta a modismos
-  completamente nuevos; eso requeriría un conjunto mucho más grande.
+  origen es semánticamente transparente, el modelo produce un equivalente real
+  razonable (p. ej. alemán "ein Vermögen kosten" -> español "costó una
+  fortuna"). Pero en la mayoría de direcciones todavía traduce el modismo
+  palabra por palabra (p. ej. "un ojo de la cara" -> inglés literal "one eye on
+  his face" en vez de "an arm and a leg").
+
+**Próximo afinamiento (pendiente de entrenar).** El conjunto creció a 112
+oraciones (57 modismos) con 8 repeticiones (~5.6 % del afinamiento), y el
+held-out a 7 modismos. `salidas/modismos_directos_antes.csv` ya contiene la
+línea base de `45c9f9e` sobre esas 112 oraciones (BLEU 24–33 por dirección,
+porque los 100 renglones nuevos se traducen literal). Los equivalentes en
+alemán y rumano los redactó el equipo con apoyo de IA. Conviene que una
+persona nativa los revise antes de entrenar.
+
+### Glosario de inferencia
+
+Además del afinamiento, el sistema aplica `data/modismos/glosario.json` (81
+reglas en los 4 idiomas) antes de cada traducción. Cada modismo conocido se
+sustituye por su sentido literal, para que el modelo traduzca el significado.
+Esto no cambia los pesos del modelo, y las métricas BLEU/chrF de TED2020 no se
+alteran: las pruebas verifican que ninguna regla toca las oraciones de
+validación y prueba.
+
+En `evaluar-modismos`, sin glosario prácticamente todas las reglas perdían el
+sentido en la ida y vuelta. Con glosario, la gran mayoría lo conserva. Por
+ejemplo, "Estoy hecho polvo" regresaba como "Son polvo" y ahora regresa como
+"Estoy muy cansada". Los fallos residuales vienen del propio modelo en algún
+salto intermedio (por ejemplo, "Stop pulling my leg" o "reprobar", que se
+confunde con "approve").
 
 ## Limitaciones
 

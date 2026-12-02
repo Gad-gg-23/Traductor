@@ -65,11 +65,19 @@ def evaluar_cadenas(df_prueba, motor):
         for origen in config.IDIOMAS
         for orden in itertools.permutations(i for i in config.IDIOMAS if i != origen)
     ]
+    # Las 6 permutaciones de un mismo idioma de inicio comparten prefijos
+    # (es->en, es->en->ro, ...). Cada prefijo se traduce una sola vez:
+    # 84 lotes en vez de 96, con exactamente las mismas entradas y salidas.
+    prefijos: dict[tuple[str, ...], list[str]] = {}
     for origen, orden in tqdm(combinaciones, desc="  cadenas"):
         originales = list(muestra[origen])
         actuales, idioma_actual = originales, origen
+        recorrido: tuple[str, ...] = (origen,)
         for siguiente in list(orden) + [origen]:
-            actuales = traducir_lote(actuales, idioma_actual, siguiente, motor)
+            recorrido += (siguiente,)
+            if recorrido not in prefijos:
+                prefijos[recorrido] = traducir_lote(actuales, idioma_actual, siguiente, motor)
+            actuales = prefijos[recorrido]
             idioma_actual = siguiente
         bleu, chrf = bleu_chrf(actuales, originales)
         exactas = 100 * sum(a.casefold().strip() == b.casefold().strip() for a, b in zip(actuales, originales)) / len(originales)

@@ -1,73 +1,1345 @@
 origen,destino,entrada,referencia,hipotesis
-de,en,"Wir konnten nicht raus, weil es in Strömen regnete.",We couldn't go out because it was raining cats and dogs.,We couldn't get out because it was in rain.
-de,en,Gestern hat es den ganzen Tag in Strömen geregnet.,Yesterday it poured all day long.,"Yesterday, it was raining all day."
-de,en,Die Prüfung war ein Kinderspiel.,The exam was a piece of cake.,The test was a kind of play.
-de,en,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,"For her, cooking for twenty people is a piece of cake.","For her, cooking for twenty people is a child's game."
-de,en,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,With your analysis you hit the nail on the head.,"With your analysis, you hit the nail on your head."
-de,en,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,The teacher's comment hit the nail on the head.,The teacher's comment hit the neck on his head.
-de,en,Mach doch aus einer Mücke keinen Elefanten.,Don't make a mountain out of a molehill.,Don't make an elephant out of a mouse.
-de,en,Er macht aus jeder Mücke einen Elefanten.,He makes a mountain out of every molehill.,He makes an elephant out of every mouse.
-de,en,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,With the visit we kill two birds with one stone.,"With this visit, we shot two flies with one flip."
-de,en,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Cycling kills two birds with one stone: exercise and protecting the environment.,"Whoever rides a wheel, he plays two flies with one slide: sport and environmental protection."
-de,en,Seit der Hochzeit schwebt sie im siebten Himmel.,Since the wedding she has been on cloud nine.,"Since the wedding, she's floating in the seventh sky."
-de,en,"Als er den Job bekam, war er im siebten Himmel.","When he got the job, he was on cloud nine.","When he got the job, he was in the seventh sky."
-de,es,"Wir konnten nicht raus, weil es in Strömen regnete.",No pudimos salir porque llovía a cántaros.,No podíamos salir porque estaba lluviando.
-de,es,Gestern hat es den ganzen Tag in Strömen geregnet.,Ayer llovió a cántaros todo el día.,"Ayer, llueve todo el día."
-de,es,Die Prüfung war ein Kinderspiel.,El examen fue pan comido.,La prueba era un juego infantil.
-de,es,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,"Para ella, cocinar para veinte personas es pan comido.","Para ella, cocinar es un juego infantil para veinte personas."
-de,es,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Con tu análisis diste en el clavo.,"Con tu análisis, te has golpeado la uva en la cabeza."
-de,es,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,El comentario del profesor dio en el clavo.,El comentario del maestro ha golpeado la cabeza.
-de,es,Mach doch aus einer Mücke keinen Elefanten.,No hagas una montaña de un grano de arena.,No hagas elefantes de una mosca.
-de,es,Er macht aus jeder Mücke einen Elefanten.,Hace una montaña de un grano de arena con cualquier cosa.,Él hace de cada mosquito un elefante.
-de,es,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Con la visita matamos dos pájaros de un tiro.,"Con la visita, tiramos dos aviones con una sola palanca."
-de,es,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Los que viajan en bicicleta se lanzan a dos aves con una sola cola: el deporte y la protección del medio ambiente.
-de,es,Seit der Hochzeit schwebt sie im siebten Himmel.,Desde la boda está en el séptimo cielo.,"Desde su matrimonio, se encuentra en el séptimo cielo."
-de,es,"Als er den Job bekam, war er im siebten Himmel.","Cuando consiguió el trabajo, estaba en el séptimo cielo.","Cuando obtuvo el trabajo, estaba en el séptimo cielo."
-en,de,We couldn't go out because it was raining cats and dogs.,"Wir konnten nicht raus, weil es in Strömen regnete.","Wir konnten nicht draußen gehen, weil es Katzen und Hunde regnete."
-en,de,Yesterday it poured all day long.,Gestern hat es den ganzen Tag in Strömen geregnet.,Gestern hat es den ganzen Tag lang geschossen.
-en,de,The exam was a piece of cake.,Die Prüfung war ein Kinderspiel.,Die Prüfung war ein Stück Kuchen.
-en,de,"For her, cooking for twenty people is a piece of cake.",Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,Für sie ist Koch für 20 Leute ein Stück Kuchen.
-en,de,With your analysis you hit the nail on the head.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Mit Ihrer Analyse klopfen Sie die Nagel auf den Kopf.
-en,de,The teacher's comment hit the nail on the head.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,Der Kommentar des Lehrers schlug die Nagel auf den Kopf.
-en,de,Don't make a mountain out of a molehill.,Mach doch aus einer Mücke keinen Elefanten.,Machen Sie kein Berg aus einem Molekül.
-en,de,He makes a mountain out of every molehill.,Er macht aus jeder Mücke einen Elefanten.,Er baut eine Berge aus jedem Molekül.
-en,de,With the visit we kill two birds with one stone.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Mit dem Besuch töten wir zwei Vögel mit einem Stein.
-en,de,Cycling kills two birds with one stone: exercise and protecting the environment.,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Radfahren tötet zwei Vögel mit einem Stein: Übung und Umweltschutz.
-en,de,Since the wedding she has been on cloud nine.,Seit der Hochzeit schwebt sie im siebten Himmel.,Seit ihrer Hochzeit ist sie auf Wolken neun.
-en,de,"When he got the job, he was on cloud nine.","Als er den Job bekam, war er im siebten Himmel.","Als er die Arbeit erhielt, war er auf neun Wolken."
-en,es,We couldn't go out because it was raining cats and dogs.,No pudimos salir porque llovía a cántaros.,No podíamos salir porque estaba lluviando gatos y perros.
-en,es,Yesterday it poured all day long.,Ayer llovió a cántaros todo el día.,Ayer se desvanecía todo el día.
-en,es,The exam was a piece of cake.,El examen fue pan comido.,El examen fue un pedazo de pastel.
-en,es,"For her, cooking for twenty people is a piece of cake.","Para ella, cocinar para veinte personas es pan comido.","Para ella, cocinar para veinte personas es una pieza de torta."
-en,es,With your analysis you hit the nail on the head.,Con tu análisis diste en el clavo.,Con su análisis golpeas la uña en la cabeza.
-en,es,The teacher's comment hit the nail on the head.,El comentario del profesor dio en el clavo.,El comentario del maestro golpeó la uva en la cabeza.
-en,es,Don't make a mountain out of a molehill.,No hagas una montaña de un grano de arena.,No hagan una montaña de molécula.
-en,es,He makes a mountain out of every molehill.,Hace una montaña de un grano de arena con cualquier cosa.,Él hace una montaña de cada molécula.
-en,es,With the visit we kill two birds with one stone.,Con la visita matamos dos pájaros de un tiro.,Con la visita matamos a dos pájaros con una piedra.
-en,es,Cycling kills two birds with one stone: exercise and protecting the environment.,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,El ciclismo mata a dos pájaros con una piedra: ejercicio y proteger el medio ambiente.
-en,es,Since the wedding she has been on cloud nine.,Desde la boda está en el séptimo cielo.,Desde su boda ha estado en la nube nueve.
-en,es,"When he got the job, he was on cloud nine.","Cuando consiguió el trabajo, estaba en el séptimo cielo.","Cuando obtuvo el trabajo, estaba en la nube de nueve."
-es,de,No pudimos salir porque llovía a cántaros.,"Wir konnten nicht raus, weil es in Strömen regnete.","Wir konnten nicht draußen rausgehen, weil es Regen gab."
-es,de,Ayer llovió a cántaros todo el día.,Gestern hat es den ganzen Tag in Strömen geregnet.,Gestern regnete es den ganzen Tag lang.
-es,de,El examen fue pan comido.,Die Prüfung war ein Kinderspiel.,Die Prüfung war Brot gegessen.
-es,de,"Para ella, cocinar para veinte personas es pan comido.",Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,Für sie ist das Kochen für 20 Personen ein gegessenes Brot.
-es,de,Con tu análisis diste en el clavo.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Mit Ihrer Analyse steckt man auf dem Klavier.
-es,de,El comentario del profesor dio en el clavo.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,Die Anmerkung des Lehrers war auf dem Klavier.
-es,de,No hagas una montaña de un grano de arena.,Mach doch aus einer Mücke keinen Elefanten.,Machen Sie nicht eine Berge aus einem Sandboden.
-es,de,Hace una montaña de un grano de arena con cualquier cosa.,Er macht aus jeder Mücke einen Elefanten.,Es macht einen Berg aus einem Sandboden mit allem.
-es,de,Con la visita matamos dos pájaros de un tiro.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Bei der Besucher töteten wir zwei Vögel mit einem Schuss.
-es,de,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Fahrradfahren tötet zwei Vögel durch einen Schuss: Bewegung und Umweltschutz.
-es,de,Desde la boda está en el séptimo cielo.,Seit der Hochzeit schwebt sie im siebten Himmel.,Seit der Hochzeit ist er im siebten Himmel.
-es,de,"Cuando consiguió el trabajo, estaba en el séptimo cielo.","Als er den Job bekam, war er im siebten Himmel.","Als er die Arbeit erreichte, war er im siebten Himmel."
-es,en,No pudimos salir porque llovía a cántaros.,We couldn't go out because it was raining cats and dogs.,We couldn't come out because it was rainfalling.
-es,en,Ayer llovió a cántaros todo el día.,Yesterday it poured all day long.,"Yesterday, it rained the whole day."
-es,en,El examen fue pan comido.,The exam was a piece of cake.,The test was bread-feed.
-es,en,"Para ella, cocinar para veinte personas es pan comido.","For her, cooking for twenty people is a piece of cake.","For her, cooking for twenty people is eated bread."
-es,en,Con tu análisis diste en el clavo.,With your analysis you hit the nail on the head.,"And with your analysis, you're on the slide."
-es,en,El comentario del profesor dio en el clavo.,The teacher's comment hit the nail on the head.,The teacher's comment was put in the keyword.
-es,en,No hagas una montaña de un grano de arena.,Don't make a mountain out of a molehill.,Don't make a mountain of a grain of sand.
-es,en,Hace una montaña de un grano de arena con cualquier cosa.,He makes a mountain out of every molehill.,It makes a mountain of a grain of sand with anything.
-es,en,Con la visita matamos dos pájaros de un tiro.,With the visit we kill two birds with one stone.,"With this visit, we killed two birds in one shot."
-es,en,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Cycling kills two birds with one stone: exercise and protecting the environment.,Cycling kills two birds in one shot: exercise and environmental care.
-es,en,Desde la boda está en el séptimo cielo.,Since the wedding she has been on cloud nine.,It's from the wedding in the seventh sky.
-es,en,"Cuando consiguió el trabajo, estaba en el séptimo cielo.","When he got the job, he was on cloud nine.","When he got the job, he was in the seventh sky."
+de,en,"Wir konnten nicht raus, weil es in Strömen regnete.",We couldn't go out because it was raining cats and dogs.,We couldn't go out because it was raining cats and dogs.
+de,en,Gestern hat es den ganzen Tag in Strömen geregnet.,Yesterday it poured all day long.,Yesterday it poured all day long.
+de,en,Die Prüfung war ein Kinderspiel.,The exam was a piece of cake.,The exam was a piece of cake.
+de,en,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,"For her, cooking for twenty people is a piece of cake.","For her, cooking for twenty people is a piece of cake."
+de,en,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,With your analysis you hit the nail on the head.,With your analysis you hit the nail on the head.
+de,en,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,The teacher's comment hit the nail on the head.,The teacher's comment hit the nail on the head.
+de,en,Mach doch aus einer Mücke keinen Elefanten.,Don't make a mountain out of a molehill.,Don't make a mountain out of a molehill.
+de,en,Er macht aus jeder Mücke einen Elefanten.,He makes a mountain out of every molehill.,He makes a mountain out of every molehill.
+de,en,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,With the visit we kill two birds with one stone.,With the visit we kill two birds with one stone.
+de,en,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Cycling kills two birds with one stone: exercise and protecting the environment.,Cycling kills two birds with one stone: exercise and protecting the environment.
+de,en,Seit der Hochzeit schwebt sie im siebten Himmel.,Since the wedding she has been on cloud nine.,Since the wedding she has been on cloud nine.
+de,en,"Als er den Job bekam, war er im siebten Himmel.","When he got the job, he was on cloud nine.","When he got the job, he was on cloud nine."
+de,en,Nach dem Umzug bin ich fix und fertig.,After the move I'm completely wiped out.,"After moving, I'm fixed and finished."
+de,en,Sie kam fix und fertig von der Arbeit nach Hause.,She came home from work completely worn out.,"She got home, fixed and finished working."
+de,en,Bei dem Abendessen bin ich voll ins Fettnäpfchen getreten.,I really put my foot in it at the dinner.,"At dinner, I got into the fat snack."
+de,en,"Er tritt immer ins Fettnäpfchen, wenn er über Politik spricht.",He always puts his foot in it when he talks about politics.,He's always getting into the fat node when he talks about politics.
+de,en,Du nimmst mich doch auf den Arm!,You're pulling my leg!,You take me on your arm.
+de,en,"Hör auf, deinen Bruder auf den Arm zu nehmen.",Stop pulling your brother's leg.,Stop taking your brother on your arm.
+de,en,"Wirf noch nicht das Handtuch, du schaffst das.","Don't throw in the towel yet, you can do it.","Don't wear the handheld yet, you can do that."
+de,en,Nach drei Versuchen hat er das Handtuch geworfen.,After three attempts he threw in the towel.,"After three trials, he threw the handheld out."
+de,en,Kannst du mir beim Umzug unter die Arme greifen?,Can you give me a hand with the move?,Can you hit me when I move under my arms?
+de,en,Meine Nachbarn haben mir unter die Arme gegriffen.,My neighbors gave me a hand.,My neighbours hit me under the arms.
+de,en,Mein Bruder ist mit dem Kopf immer in den Wolken.,My brother always has his head in the clouds.,My brother is always in the clouds with his head.
+de,en,"Entschuldigung, ich war gerade mit den Gedanken woanders.","Sorry, I was miles away.","Sorry, I've just been with the thoughts elsewhere."
+de,en,"Reiß dich am Riemen, sonst fällst du durch die Prüfung.",Pull your socks up or you'll fail the exam.,"Ride on the riemen, otherwise you will fall through the exam."
+de,en,Dieses Semester habe ich mich endlich am Riemen gerissen.,This semester I finally got my act together.,"This semester, I finally got on the grid."
+de,en,Ich bin in Mathe durchgefallen.,I failed math.,I've gone through math.
+de,en,"Wenn du nicht lernst, fällst du durch.","If you don't study, you'll fail.","If you don't learn, you fall through."
+de,en,Unser Nachbar hat doch einen Vogel.,Our neighbor is completely nuts.,Our neighbor has a bird.
+de,en,"Du hast wohl einen Vogel, bei diesem Wetter schwimmen zu gehen!",You must be nuts to go swimming in this weather!,You probably have a bird to swim in this weather.
+de,en,Ich habe die Nase voll von diesem Lärm.,I'm fed up with this noise.,I have my nose full of that noise.
+de,en,Die Leute haben die Nase voll von den Staus.,People are fed up with the traffic jams.,The people have their nose full of stools.
+de,en,Heute hat mein Chef ganz schlechte Laune.,My boss is in a foul mood today.,"Today, my boss is in a very bad mood."
+de,en,"Sprich ihn jetzt nicht an, er ist schlecht gelaunt.","Don't talk to him now, he's in a foul mood.","Don't talk to him now, he's bad."
+de,en,"Das war der Tropfen, der das Fass zum Überlaufen brachte.",That was the last straw.,That was the drop that made the passage overflow.
+de,en,"Seine Verspätung war der Tropfen, der das Fass zum Überlaufen brachte.",His being late was the last straw.,His delay was the drop that led the way to overflow.
+de,en,Letzte Nacht habe ich wie ein Murmeltier geschlafen.,Last night I slept like a log.,"Last night, I slept like a murmeller."
+de,en,Nach dem Ausflug schlafen die Kinder wie Murmeltiere.,After the trip the children are sleeping like logs.,"After the excursion, the kids were sleeping like murmels."
+de,en,Die beiden sind ein Herz und eine Seele.,Those two are thick as thieves.,The two are a heart and a soul.
+de,en,Seit der Schule sind wir ein Herz und eine Seele.,We have been thick as thieves since school.,"Since school, we have been a heart and a soul."
+de,en,Am Ende des Monats bin ich immer pleite.,At the end of the month I'm always broke.,"At the end of the month, I'm always divorced."
+de,en,Nach dem Urlaub waren wir völlig pleite.,After the vacation we were completely broke.,"After the holidays, we were completely divorced."
+de,en,"Als er sie sah, wurde er rot wie eine Tomate.","When he saw her, he turned as red as a beetroot.","When he saw them, he became red like a tomato."
+de,en,"Sie wurde rot wie eine Tomate, als alle sie ansahen.",She turned as red as a beetroot when everyone looked at her.,She became red like a tomato when everybody looked at her.
+de,en,Komm bitte zur Sache.,Please get to the point.,Please come to the matter.
+de,en,"Wir haben wenig Zeit, also kommen wir gleich zur Sache.","We don't have much time, so let's get straight to the point.","We have little time, so let's get to the matter right now."
+de,en,Red nicht um den heißen Brei herum.,Don't beat around the bush.,Don't talk around the hot bridge.
+de,en,Der Politiker redete die ganze Zeit um den heißen Brei herum.,The politician beat around the bush the whole time.,The politician spoke all the time about the hot bries.
+de,en,In diesem Laden wird man übers Ohr gehauen.,In that shop they rip you off.,"In this store, you're overhearing."
+de,en,Der Verkäufer hat mich übers Ohr gehauen.,The seller ripped me off.,The seller got me over the ear.
+de,en,"Was die Leute sagen, ist mir Wurst.",I couldn't care less what people say.,What people are saying is my root.
+de,en,Ihm ist das Ergebnis völlig Wurst.,He couldn't care less about the result.,The result is completely wasted.
+de,en,"Als ich die Nachricht hörte, war ich wie vom Donner gerührt.","When I heard the news, I was dumbstruck.","When I heard the message, I was touched as if it were a donor."
+de,en,"Alle waren wie vom Donner gerührt, als er kündigte.",Everyone was dumbstruck when he quit.,They were all touched by the Donner when he announced.
+de,en,"Seit sie ihre Arbeit verloren hat, ist sie niedergeschlagen.","Since she lost her job, she's been down in the dumps.","Since she lost her job, she has been shattered."
+de,en,Nach der Niederlage war die ganze Mannschaft niedergeschlagen.,After the defeat the whole team was down in the dumps.,"After the defeat, the whole team was defeated."
+de,en,Such doch nicht immer das Haar in der Suppe.,Stop nitpicking all the time.,Don't always look at the hair in the soup.
+de,en,Mein Chef sucht immer das Haar in der Suppe.,My boss is always nitpicking.,My boss is always looking for the hair in the soup.
+de,en,Bei der Hochzeit haben sie keine Kosten gescheut.,They spared no expense on the wedding.,At the wedding they did not make any cost.
+de,en,Zu seinem Geburtstag haben wir keine Kosten gescheut.,For his birthday we spared no expense.,We did not make any cost on his birthday.
+de,en,In der Küche ist sie in ihrem Element.,In the kitchen she is in her element.,"In the kitchen, it's in its element."
+de,en,Auf der Bühne ist er ganz in seinem Element.,On stage he is completely in his element.,"On the stage, he's completely in his element."
+de,en,Ich habe die ganze Nacht kein Auge zugetan.,I didn't sleep a wink all night.,I didn't look at it all night.
+de,en,Vor der Prüfung konnte sie kein Auge zutun.,Before the exam she couldn't sleep a wink.,"Before the exam, she couldn't use her eye."
+de,en,Wir hatten mit dem Wetter wirklich Pech.,We had really rotten luck with the weather.,We were really lucky about the weather.
+de,en,"So ein Pech, der Zug ist schon weg!","What rotten luck, the train has already left!","Such a fortune, the train is gone!"
+de,en,Jedes Unglück hat auch sein Gutes.,Every cloud has a silver lining.,Every accident has its own good.
+de,en,"Ich habe die Stelle verloren, aber jedes Unglück hat auch sein Gutes.","I lost the job, but every cloud has a silver lining.","I lost the job, but every accident has its good."
+de,en,"Ein Witz kann helfen, das Eis zu brechen.",A joke can help break the ice.,A joke can help break the ice.
+de,en,"Niemand sprach, bis sie endlich das Eis brach.",Nobody spoke until she finally broke the ice.,Nobody spoke until she finally broke the ice.
+de,en,Hals- und Beinbruch für deinen Auftritt heute Abend!,Break a leg at your show tonight!,Halo and leg bite for your performance tonight!
+de,en,Morgen ist die Prüfung? Hals- und Beinbruch!,The exam is tomorrow? Break a leg!,Tomorrow is the exam?
+de,en,Ich bin heute nicht ganz auf dem Damm.,I'm feeling a bit under the weather today.,I'm not at the damm today.
+de,en,Seit gestern ist meine Tochter nicht auf dem Damm.,My daughter has been under the weather since yesterday.,"Yesterday, my daughter hasn't been on the cage."
+de,en,Mein Bruder hat sich verplappert und die Überraschung verraten.,My brother spilled the beans about the surprise.,And my brother went off and gave the surprise.
+de,en,Wer hat sich verplappert?,Who spilled the beans?,Who has broken up?
+de,en,Wir sehen uns nur alle Jubeljahre.,We only see each other once in a blue moon.,We're just seeing each other all the anniversaries.
+de,en,Er ruft nur alle Jubeljahre an.,He calls once in a blue moon.,He's just calling all the anniversaries.
+de,en,"Es ist spät, lass uns Feierabend machen.","It's late, let's call it a day.","It's late, let's make a holiday."
+de,en,Nach zehn Stunden Arbeit haben wir Feierabend gemacht.,After ten hours of work we called it a day.,"After 10 hours of work, we did a holiday night."
+de,en,Er ist bis über beide Ohren in sie verliebt.,He is head over heels in love with her.,He's in love with her up to both ears.
+de,en,Seit dem Sommer ist sie bis über beide Ohren verliebt.,Since the summer she has been head over heels in love.,Since the summer she has been in love with both ears.
+de,en,Ich musste in den sauren Apfel beißen und die Strafe zahlen.,I had to bite the bullet and pay the fine.,I had to bite in the acidic apple and pay the penalty.
+de,en,Manchmal muss man einfach in den sauren Apfel beißen.,Sometimes you just have to bite the bullet.,Sometimes you just have to bite in the acidic apple.
+de,en,Bei diesem Vortrag habe ich nur Bahnhof verstanden.,That lecture was all Greek to me.,I only understood the train station in this talk.
+de,en,Physik? Da verstehe ich nur Bahnhof.,Physics? It's all Greek to me.,Physics? I can only understand the station.
+de,en,Da hast du aber Schwein gehabt!,You really lucked out there!,But you had a pig!
+de,en,"Wir hatten Schwein, dass der Bus noch da war.",We lucked out that the bus was still there.,We had pigs that the bus was still there.
+de,en,Der alte Hund hat letzte Woche ins Gras gebissen.,The old dog kicked the bucket last week.,The old dog was bite in the grass last week.
+de,en,Im Film beißt der Bösewicht am Ende ins Gras.,In the movie the villain kicks the bucket at the end.,"In the film, the bad body finally bats the grass."
+de,en,Da bist du auf dem Holzweg.,You're barking up the wrong tree.,You're on the wooden road.
+de,en,Die Polizei war lange auf dem Holzweg.,The police were barking up the wrong tree for a long time.,The police had been on the wooden track for a long time.
+de,en,Ich drücke dir für morgen die Daumen.,I'll keep my fingers crossed for you tomorrow.,I'm going to press you the fingers for tomorrow.
+de,en,"Wir drücken die Daumen, dass es nicht regnet.",We're keeping our fingers crossed that it doesn't rain.,We press the fingers that it doesn't rain.
+de,en,Der Verkäufer hat uns hinters Licht geführt.,The salesman pulled the wool over our eyes.,The seller brought us back the light.
+de,en,Lass dich nicht hinters Licht führen.,Don't let them pull the wool over your eyes.,Don't lead yourself back to the light.
+de,en,Am Sonntag habe ich nur Däumchen gedreht.,On Sunday I just twiddled my thumbs.,"On Sunday, I just turned roofs."
+de,en,"Statt zu arbeiten, dreht er den ganzen Tag Däumchen.","Instead of working, he twiddles his thumbs all day.","Instead of working, he's turning rocks all day long."
+de,en,Besser den Spatz in der Hand als die Taube auf dem Dach.,A bird in the hand is worth two in the bush.,It's better the spott in the hand than the dude on the roof.
+de,en,Nimm das Angebot an: besser den Spatz in der Hand als die Taube auf dem Dach.,Take the offer: a bird in the hand is worth two in the bush.,Take the offer: better the spider in your hand than the dumb on the roof.
+de,en,Einem geschenkten Gaul schaut man nicht ins Maul.,Don't look a gift horse in the mouth.,You don't look in the mouth of a gifted Gaul.
+de,en,"Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.","The phone is old, but you shouldn't look a gift horse in the mouth.","The phone is old, but you don't look in the mouth of a gifted Gaul."
+de,en,Mit diesem Kommentar hast du nur Öl ins Feuer gegossen.,With that comment you just added fuel to the fire.,"With this comment, you just poured oil into the fire."
+de,en,Gieß bitte kein Öl ins Feuer.,Please don't add fuel to the fire.,Don't put oil in the fire.
+de,en,Ich stehe zwischen Hammer und Amboss.,I'm caught between a rock and a hard place.,I stand between Hammer and Amboss.
+de,en,Die Regierung steht zwischen Hammer und Amboss.,The government is between a rock and a hard place.,The government stands between Hammer and Amboss.
+de,en,"Wenn man vom Teufel spricht, da kommt er ja!","Speak of the devil, here he comes!","When you talk about the devil, it's coming."
+de,en,"Wenn man vom Teufel spricht: Hallo, Ana!","Speak of the devil: hi, Ana!","When you talk about the devil, ""Hello, Ana!"""
+de,en,"Was ich nicht weiß, macht mich nicht heiß.","What the eye doesn't see, the heart doesn't grieve over.",What I don't know doesn't make me hot.
+de,en,"Geschehen ist geschehen, jetzt schauen wir nach vorn.","There's no use crying over spilt milk, let's look ahead.","Things have happened, now let's look forward."
+de,en,In dieser Firma hält sie die Fäden in der Hand.,In this company she calls the shots.,"In this company, she holds the folds in hand."
+de,en,Wer hält hier eigentlich die Fäden in der Hand?,Who actually calls the shots here?,Who actually holds the folds in the hand?
+de,es,"Wir konnten nicht raus, weil es in Strömen regnete.",No pudimos salir porque llovía a cántaros.,No pudimos salir porque llovía a cántaros.
+de,es,Gestern hat es den ganzen Tag in Strömen geregnet.,Ayer llovió a cántaros todo el día.,Ayer llovió a cántaros todo el día.
+de,es,Die Prüfung war ein Kinderspiel.,El examen fue pan comido.,El examen fue pan comido.
+de,es,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,"Para ella, cocinar para veinte personas es pan comido.","Para ella, cocinar para veinte personas es pan comido."
+de,es,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Con tu análisis diste en el clavo.,Con tu análisis diste en el clavo.
+de,es,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,El comentario del profesor dio en el clavo.,El comentario del profesor dio en el clavo.
+de,es,Mach doch aus einer Mücke keinen Elefanten.,No hagas una montaña de un grano de arena.,No hagas una montaña de un grano de arena
+de,es,Er macht aus jeder Mücke einen Elefanten.,Hace una montaña de un grano de arena con cualquier cosa.,Hace una montaña de un grano de arena con cualquier cosa.
+de,es,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Con la visita matamos dos pájaros de un tiro.,Con la visita matamos dos pájaros de un tiro.
+de,es,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.
+de,es,Seit der Hochzeit schwebt sie im siebten Himmel.,Desde la boda está en el séptimo cielo.,Desde la boda está en el séptimo cielo.
+de,es,"Als er den Job bekam, war er im siebten Himmel.","Cuando consiguió el trabajo, estaba en el séptimo cielo.","Cuando consiguió el trabajo, estaba en el séptimo cielo."
+de,es,Nach dem Umzug bin ich fix und fertig.,Después de la mudanza estoy hecho polvo.,"Después de mi desplazamiento, estoy bien y terminado."
+de,es,Sie kam fix und fertig von der Arbeit nach Hause.,Llegó a casa del trabajo hecha polvo.,Ella regresó a casa de forma correcta y acabada del trabajo.
+de,es,Bei dem Abendessen bin ich voll ins Fettnäpfchen getreten.,En la cena metí la pata hasta el fondo.,"Durante la cena, me puse en la manzana de grasa."
+de,es,"Er tritt immer ins Fettnäpfchen, wenn er über Politik spricht.",Siempre mete la pata cuando habla de política.,Siempre entra en la caja de grasa cuando habla de política.
+de,es,Du nimmst mich doch auf den Arm!,¡Me estás tomando el pelo!,¡Me tomas en el brazo!
+de,es,"Hör auf, deinen Bruder auf den Arm zu nehmen.",Deja de tomarle el pelo a tu hermano.,No dejes de llevar al brazo.
+de,es,"Wirf noch nicht das Handtuch, du schaffst das.","No tires la toalla todavía, tú puedes.","No hagas el manto, lo puedes hacer."
+de,es,Nach drei Versuchen hat er das Handtuch geworfen.,Después de tres intentos tiró la toalla.,"Después de tres intentos, dio la manzana."
+de,es,Kannst du mir beim Umzug unter die Arme greifen?,¿Me echas una mano con la mudanza?,¿Podrías atacarme mientras me mueve debajo de mis brazos?
+de,es,Meine Nachbarn haben mir unter die Arme gegriffen.,Mis vecinos me echaron una mano.,Mis vecinos me golpearon bajo los brazos.
+de,es,Mein Bruder ist mit dem Kopf immer in den Wolken.,Mi hermano siempre está en las nubes.,Mi hermano está siempre en las nubes con la cabeza.
+de,es,"Entschuldigung, ich war gerade mit den Gedanken woanders.","Perdón, estaba en la luna.","Lo siento, estaba en otro lugar con mis pensamientos."
+de,es,"Reiß dich am Riemen, sonst fällst du durch die Prüfung.",Ponte las pilas o vas a reprobar el examen.,"Vuelve a la rama, de lo contrario, pasará por el examen."
+de,es,Dieses Semester habe ich mich endlich am Riemen gerissen.,Este semestre por fin me puse las pilas.,"Este semestre, finalmente, me puse en el rincón."
+de,es,Ich bin in Mathe durchgefallen.,Reprobé matemáticas.,He llegado a la matemática.
+de,es,"Wenn du nicht lernst, fällst du durch.","Si no estudias, vas a reprobar.","Si no aprendes, estás perdiendo."
+de,es,Unser Nachbar hat doch einen Vogel.,Nuestro vecino está como una cabra.,Nuestro vecino tiene un pájaro.
+de,es,"Du hast wohl einen Vogel, bei diesem Wetter schwimmen zu gehen!",¡Estás como una cabra si vas a nadar con este tiempo!,¡Tienes un pájaro para nadar en este tiempo!
+de,es,Ich habe die Nase voll von diesem Lärm.,Estoy hasta las narices de este ruido.,Tengo la nariz llena de ese ruido.
+de,es,Die Leute haben die Nase voll von den Staus.,La gente está hasta la madre del tráfico.,La gente tiene la nariz llena de estúpidos.
+de,es,Heute hat mein Chef ganz schlechte Laune.,Hoy mi jefe está de mala leche.,"Hoy, mi jefe está muy mal."
+de,es,"Sprich ihn jetzt nicht an, er ist schlecht gelaunt.","No le hables ahora, que está de mala leche.","No lo hable ahora, está mal."
+de,es,"Das war der Tropfen, der das Fass zum Überlaufen brachte.",Eso fue la gota que colmó el vaso.,Esa fue la gota que hizo que la vía se volviera a funcionar.
+de,es,"Seine Verspätung war der Tropfen, der das Fass zum Überlaufen brachte.",Su retraso fue la gota que derramó el vaso.,Su retraso fue la gota que hizo que la vía se volviera a funcionar.
+de,es,Letzte Nacht habe ich wie ein Murmeltier geschlafen.,Anoche dormí como un tronco.,La noche pasada dormí como un murmelo.
+de,es,Nach dem Ausflug schlafen die Kinder wie Murmeltiere.,Después de la excursión los niños duermen como troncos.,"Después de la excursión, los niños dormían como murmellos."
+de,es,Die beiden sind ein Herz und eine Seele.,Esas dos son uña y carne.,Los dos son un corazón y una alma.
+de,es,Seit der Schule sind wir ein Herz und eine Seele.,Desde la escuela somos uña y carne.,Desde la escuela somos un corazón y una alma.
+de,es,Am Ende des Monats bin ich immer pleite.,A fin de mes siempre estoy sin blanca.,A finales de mes siempre estoy divorciado.
+de,es,Nach dem Urlaub waren wir völlig pleite.,Después de las vacaciones nos quedamos sin un peso.,"Después de las vacaciones, estábamos completamente divorciados."
+de,es,"Als er sie sah, wurde er rot wie eine Tomate.","Cuando la vio, se puso rojo como un tomate.","Cuando los vio, se volvió rojo como un tomate."
+de,es,"Sie wurde rot wie eine Tomate, als alle sie ansahen.",Se puso roja como un tomate cuando todos la miraron.,Se volvió roja como un tomate cuando todos los miraban.
+de,es,Komm bitte zur Sache.,"Por favor, ve al grano.","Por favor, ven a la cuestión."
+de,es,"Wir haben wenig Zeit, also kommen wir gleich zur Sache.","Tenemos poco tiempo, así que vamos al grano.","Tenemos poco tiempo, así que vamos a abordar la cuestión de inmediato."
+de,es,Red nicht um den heißen Brei herum.,No te vayas por las ramas.,"No hable alrededor de la ""congrecha""."
+de,es,Der Politiker redete die ganze Zeit um den heißen Brei herum.,El político se fue por las ramas todo el tiempo.,El político estaba hablando todo el tiempo sobre el frío caliente.
+de,es,In diesem Laden wird man übers Ohr gehauen.,En esa tienda te dan gato por liebre.,"En esta tienda, uno se va a escuchar."
+de,es,Der Verkäufer hat mich übers Ohr gehauen.,El vendedor me dio gato por liebre.,El vendedor me ha escuchado.
+de,es,"Was die Leute sagen, ist mir Wurst.",Me importa un pepino lo que diga la gente.,Lo que la gente dice es mi rabia.
+de,es,Ihm ist das Ergebnis völlig Wurst.,A él el resultado le importa un comino.,El resultado es totalmente desnudo.
+de,es,"Als ich die Nachricht hörte, war ich wie vom Donner gerührt.","Cuando oí la noticia, me quedé de piedra.","Cuando escuché la noticia, me tocó como un grano de arena."
+de,es,"Alle waren wie vom Donner gerührt, als er kündigte.",Todos se quedaron de piedra cuando renunció.,Todo el mundo estaba tocado como el donante cuando anunció su anuncio.
+de,es,"Seit sie ihre Arbeit verloren hat, ist sie niedergeschlagen.",Desde que perdió el trabajo está de bajón.,"Desde que ha perdido su trabajo, ha sido derrocada."
+de,es,Nach der Niederlage war die ganze Mannschaft niedergeschlagen.,Después de la derrota todo el equipo estaba de capa caída.,"Después de la derrota, todo el equipo fue derrotado."
+de,es,Such doch nicht immer das Haar in der Suppe.,No le busques tres pies al gato.,No busques siempre el pelo en la sopa.
+de,es,Mein Chef sucht immer das Haar in der Suppe.,Mi jefe siempre le busca tres pies al gato.,Mi jefe siempre está buscando el pelo en la sopa.
+de,es,Bei der Hochzeit haben sie keine Kosten gescheut.,En la boda tiraron la casa por la ventana.,En la boda no se les ha producido ningún coste.
+de,es,Zu seinem Geburtstag haben wir keine Kosten gescheut.,Para su cumpleaños tiramos la casa por la ventana.,"En su cumpleaños, no se nos ha hecho ningún coste."
+de,es,In der Küche ist sie in ihrem Element.,En la cocina está como pez en el agua.,En la cocina está en su elemento.
+de,es,Auf der Bühne ist er ganz in seinem Element.,En el escenario se siente como pez en el agua.,En el escenario está totalmente en su elemento.
+de,es,Ich habe die ganze Nacht kein Auge zugetan.,No pegué ojo en toda la noche.,No he mirado el ojo toda la noche.
+de,es,Vor der Prüfung konnte sie kein Auge zutun.,Antes del examen no pudo pegar ojo.,"Antes del examen, no podía usar el ojo."
+de,es,Wir hatten mit dem Wetter wirklich Pech.,Tuvimos muy mala pata con el clima.,Teníamos mucha suerte con el tiempo.
+de,es,"So ein Pech, der Zug ist schon weg!","¡Qué mala pata, el tren ya se fue!","¡Es una suerte, el tren ya está ahí!"
+de,es,Jedes Unglück hat auch sein Gutes.,No hay mal que por bien no venga.,Todo desastre tiene su bien.
+de,es,"Ich habe die Stelle verloren, aber jedes Unglück hat auch sein Gutes.","Perdí el trabajo, pero no hay mal que por bien no venga.","He perdido el trabajo, pero cualquier accidente tiene su bien."
+de,es,"Ein Witz kann helfen, das Eis zu brechen.",Un chiste puede ayudar a romper el hielo.,Una broma puede ayudar a romper el hielo.
+de,es,"Niemand sprach, bis sie endlich das Eis brach.",Nadie hablaba hasta que ella por fin rompió el hielo.,Nadie habló hasta que finalmente se rompió el hielo.
+de,es,Hals- und Beinbruch für deinen Auftritt heute Abend!,¡Mucha suerte en tu función de esta noche!,¡Golfo y pata para tu actuación esta noche!
+de,es,Morgen ist die Prüfung? Hals- und Beinbruch!,¿Mañana es el examen? ¡Mucha suerte!,¿Mañana es el examen? ¡Golfo y muerto de pierna!
+de,es,Ich bin heute nicht ganz auf dem Damm.,Hoy estoy un poco pachucho.,Hoy no estoy totalmente en la basura.
+de,es,Seit gestern ist meine Tochter nicht auf dem Damm.,Mi hija está pachucha desde ayer.,"Desde ayer, mi hija no está en la cuna."
+de,es,Mein Bruder hat sich verplappert und die Überraschung verraten.,Mi hermano se fue de la lengua y contó la sorpresa.,Mi hermano se desmoronó y trajo la sorpresa.
+de,es,Wer hat sich verplappert?,¿Quién se fue de la lengua?,¿Quién se ha desmantelado?
+de,es,Wir sehen uns nur alle Jubeljahre.,Solo nos vemos de Pascuas a Ramos.,Sólo nos vemos todos los años.
+de,es,Er ruft nur alle Jubeljahre an.,Llama de Pascuas a Ramos.,Solo llama todos los años.
+de,es,"Es ist spät, lass uns Feierabend machen.","Es tarde, dejémoslo por hoy.","Es tarde, dejémonos pasar una noche de fiesta."
+de,es,Nach zehn Stunden Arbeit haben wir Feierabend gemacht.,Después de diez horas de trabajo lo dejamos por hoy.,"Después de 10 horas de trabajo, celebramos una fiesta."
+de,es,Er ist bis über beide Ohren in sie verliebt.,Está perdidamente enamorado de ella.,Está enamorado de ella hasta los dos oídos.
+de,es,Seit dem Sommer ist sie bis über beide Ohren verliebt.,Desde el verano está perdidamente enamorada.,"Desde el verano, está enamorada por todos los oídos."
+de,es,Ich musste in den sauren Apfel beißen und die Strafe zahlen.,Tuve que hacer de tripas corazón y pagar la multa.,Tuve que morir en la manzana ácida y pagar la pena.
+de,es,Manchmal muss man einfach in den sauren Apfel beißen.,A veces hay que hacer de tripas corazón.,Algunas veces hay que solo morderse en la manzana azucarera.
+de,es,Bei diesem Vortrag habe ich nur Bahnhof verstanden.,Esa conferencia me sonó a chino.,En esta charla solo entendí estación de tren.
+de,es,Physik? Da verstehe ich nur Bahnhof.,¿Física? Para mí eso es chino.,¿Física? Solo entiendo estación de tren.
+de,es,Da hast du aber Schwein gehabt!,¡Qué suerte tuviste!,¡Pero tu vas a tener cerdos!
+de,es,"Wir hatten Schwein, dass der Bus noch da war.",Tuvimos suerte de que el autobús siguiera ahí.,Teníamos cerdos que el autobús todavía estaba ahí.
+de,es,Der alte Hund hat letzte Woche ins Gras gebissen.,El perro viejo estiró la pata la semana pasada.,El viejo perro bañó en el grano la semana pasada.
+de,es,Im Film beißt der Bösewicht am Ende ins Gras.,En la película el villano estira la pata al final.,"En la película, el malvado en última instancia mata a la hierba."
+de,es,Da bist du auf dem Holzweg.,Ahí vas por mal camino.,Aquí estás en la carretera de madera.
+de,es,Die Polizei war lange auf dem Holzweg.,La policía fue mucho tiempo por mal camino.,La policía ha estado en el camino de madera durante mucho tiempo.
+de,es,Ich drücke dir für morgen die Daumen.,Mañana cruzo los dedos por ti.,Presionaré los dedos para mañana.
+de,es,"Wir drücken die Daumen, dass es nicht regnet.",Cruzamos los dedos para que no llueva.,Presionamos el dedo para que no llueva.
+de,es,Der Verkäufer hat uns hinters Licht geführt.,El vendedor nos vio la cara.,El vendedor nos llevó la luz atrás.
+de,es,Lass dich nicht hinters Licht führen.,No dejes que te vean la cara.,No se guíe atrás la luz.
+de,es,Am Sonntag habe ich nur Däumchen gedreht.,El domingo estuve echando la hueva.,"El domingo, solo me moví a los tejos."
+de,es,"Statt zu arbeiten, dreht er den ganzen Tag Däumchen.","En vez de trabajar, se rasca la barriga todo el día.","En lugar de trabajar, se vuelve a girar todo el día."
+de,es,Besser den Spatz in der Hand als die Taube auf dem Dach.,Más vale pájaro en mano que ciento volando.,Mejor la espada en la mano que la muñeca en el techo.
+de,es,Nimm das Angebot an: besser den Spatz in der Hand als die Taube auf dem Dach.,Acepta la oferta: más vale pájaro en mano que ciento volando.,Aprovechemos la oferta: mejor que la espada en la mano que el muñeco en el techo.
+de,es,Einem geschenkten Gaul schaut man nicht ins Maul.,A caballo regalado no se le mira el diente.,No se puede mirar a un gaulo que se le da.
+de,es,"Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.","El celular es viejo, pero a caballo regalado no se le mira el diente.","El teléfono es viejo, pero a un galo donado no se puede mirar a la boca."
+de,es,Mit diesem Kommentar hast du nur Öl ins Feuer gegossen.,Con ese comentario solo echaste leña al fuego.,Con este comentario solo diste petróleo en el fuego.
+de,es,Gieß bitte kein Öl ins Feuer.,"Por favor, no eches leña al fuego.","Por favor, no arrojes petróleo al fuego."
+de,es,Ich stehe zwischen Hammer und Amboss.,Estoy entre la espada y la pared.,Estoy entre Hammer y Amboss.
+de,es,Die Regierung steht zwischen Hammer und Amboss.,El gobierno está entre la espada y la pared.,El Gobierno está entre Hammer y Amboss.
+de,es,"Wenn man vom Teufel spricht, da kommt er ja!","Hablando del rey de Roma, por la puerta se asoma.","Cuando hablamos del diablo, entonces viene."
+de,es,"Wenn man vom Teufel spricht: Hallo, Ana!","Hablando del rey de Roma: ¡hola, Ana!",Cuando hablamos del demonio: ¡Hola Ana!
+de,es,"Was ich nicht weiß, macht mich nicht heiß.","Ojos que no ven, corazón que no siente.",Lo que no sé no me hace caliente.
+de,es,"Geschehen ist geschehen, jetzt schauen wir nach vorn.","A lo hecho, pecho; ahora miremos hacia adelante.","Lo que ha ocurrido, ahora vamos a mirar hacia adelante."
+de,es,In dieser Firma hält sie die Fäden in der Hand.,En esta empresa ella tiene la sartén por el mango.,"En esta empresa, mantiene las barras en la mano."
+de,es,Wer hält hier eigentlich die Fäden in der Hand?,¿Quién tiene aquí la sartén por el mango?,¿Quién tiene en realidad las cadenas en la mano?
+de,ro,"Wir konnten nicht raus, weil es in Strömen regnete.",Nu am putut ieși afară pentru că ploua cu găleata.,Nu am putut ieși afară pentru că ploua cu găleata.
+de,ro,Gestern hat es den ganzen Tag in Strömen geregnet.,Ieri a plouat cu găleata toată ziua.,Ieri a plouat cu găleata toată ziua.
+de,ro,Die Prüfung war ein Kinderspiel.,Examenul a fost floare la ureche.,Examenul a fost floare la ureche.
+de,ro,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,"Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche.","Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche."
+de,ro,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Cu analiza ta ai nimerit cuiul în cap.,Cu analiza ta ai nimerit cuiul în cap.
+de,ro,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,Comentariul profesorului a nimerit cuiul în cap.,Comentariul profesorului a nimerit cuiul în cap.
+de,ro,Mach doch aus einer Mücke keinen Elefanten.,Nu face din țânțar armăsar.,Nu face din țânțar armăsar.
+de,ro,Er macht aus jeder Mücke einen Elefanten.,El face din țânțar armăsar din orice.,El face din țânțar armăsar din orice.
+de,ro,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Cu vizita împușcăm doi iepuri dintr-un foc.,Cu vizita împușcăm doi iepuri dintr-un foc.
+de,ro,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.",Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.
+de,ro,Seit der Hochzeit schwebt sie im siebten Himmel.,"De la nuntă, ea este în al nouălea cer.","De la nuntă, ea este în al nouălea cer."
+de,ro,"Als er den Job bekam, war er im siebten Himmel.","Când a primit slujba, era în al nouălea cer.","Când a primit slujba, era în al nouălea cer."
+de,ro,Nach dem Umzug bin ich fix und fertig.,După mutare sunt frânt de oboseală.,"După ce m-am mutat, am terminat."
+de,ro,Sie kam fix und fertig von der Arbeit nach Hause.,A venit acasă de la serviciu frântă de oboseală.,"S-a întors acasă, gata de lucru."
+de,ro,Bei dem Abendessen bin ich voll ins Fettnäpfchen getreten.,La cină am dat cu bâta în baltă.,"La cină, m-am înfășurat pe grăsimi."
+de,ro,"Er tritt immer ins Fettnäpfchen, wenn er über Politik spricht.",Întotdeauna dă cu bâta în baltă când vorbește despre politică.,Întotdeauna intră într-un cuib de grăsime când vorbește despre politică.
+de,ro,Du nimmst mich doch auf den Arm!,Mă iei peste picior!,Îmi iei mâna pe mână.
+de,ro,"Hör auf, deinen Bruder auf den Arm zu nehmen.",Nu-l mai lua peste picior pe fratele tău.,Nu-ți mai ține fratele pe mână.
+de,ro,"Wirf noch nicht das Handtuch, du schaffst das.","Nu te da bătut încă, poți reuși.","Nu purtați încă prosoapele, puteți face asta."
+de,ro,Nach drei Versuchen hat er das Handtuch geworfen.,După trei încercări s-a dat bătut.,"După trei încercări, a aruncat prosoapele."
+de,ro,Kannst du mir beim Umzug unter die Arme greifen?,Îmi dai o mână de ajutor la mutare?,Mă poți ataca când mă mișc sub brațe?
+de,ro,Meine Nachbarn haben mir unter die Arme gegriffen.,Vecinii mei mi-au dat o mână de ajutor.,Vecinii mei m-au bătut sub brațe.
+de,ro,Mein Bruder ist mit dem Kopf immer in den Wolken.,Fratele meu e mereu cu capul în nori.,Fratele meu este mereu în nori cu capul.
+de,ro,"Entschuldigung, ich war gerade mit den Gedanken woanders.","Scuze, eram cu gândul în altă parte.","Îmi pare rău, am fost cu gândurile în altă parte."
+de,ro,"Reiß dich am Riemen, sonst fällst du durch die Prüfung.","Pune-te serios pe treabă, altfel pici examenul.","Râsete-te pe umăr, în caz contrar vei trece prin examen."
+de,ro,Dieses Semester habe ich mich endlich am Riemen gerissen.,"Semestrul acesta m-am pus, în sfârșit, serios pe treabă.","În acest semestru, în sfârșit, m-am întors la graniță."
+de,ro,Ich bin in Mathe durchgefallen.,Am picat la matematică.,Am trecut prin matematică.
+de,ro,"Wenn du nicht lernst, fällst du durch.","Dacă nu înveți, o să pici.","Dacă nu învățați, treceți prin."
+de,ro,Unser Nachbar hat doch einen Vogel.,Vecinului nostru îi lipsește o doagă.,Un vecin are un iepure.
+de,ro,"Du hast wohl einen Vogel, bei diesem Wetter schwimmen zu gehen!",Îți lipsește o doagă dacă mergi să înoți pe vremea asta!,Probabil ai un iepure care să înoate în vremea aceea.
+de,ro,Ich habe die Nase voll von diesem Lärm.,Mi-a ajuns până în gât zgomotul ăsta.,Am nasul plin de acel zgomot.
+de,ro,Die Leute haben die Nase voll von den Staus.,Oamenilor le-au ajuns până în gât ambuteiajele.,Oamenii au nasul plin de stânga.
+de,ro,Heute hat mein Chef ganz schlechte Laune.,Azi șeful meu e cu capsa pusă.,Șeful meu se simte foarte rău astăzi.
+de,ro,"Sprich ihn jetzt nicht an, er ist schlecht gelaunt.","Nu-i vorbi acum, e cu capsa pusă.","Nu-l împingeți acum, este slab."
+de,ro,"Das war der Tropfen, der das Fass zum Überlaufen brachte.",Asta a fost picătura care a umplut paharul.,Asta a fost picăturile care au dus la trecerea.
+de,ro,"Seine Verspätung war der Tropfen, der das Fass zum Überlaufen brachte.",Întârzierea lui a fost picătura care a umplut paharul.,întârzierea sa a fost picăturile care au dus la trecerea la drum.
+de,ro,Letzte Nacht habe ich wie ein Murmeltier geschlafen.,Azi-noapte am dormit buștean.,Noaptea trecută am dormit ca un murmelitor.
+de,ro,Nach dem Ausflug schlafen die Kinder wie Murmeltiere.,"După excursie, copiii dorm buștean.","După excursie, copiii dormau ca niște mușcături."
+de,ro,Die beiden sind ein Herz und eine Seele.,Cele două sunt prietene la cataramă.,Amândouă sunt o inimă şi o sufletă.
+de,ro,Seit der Schule sind wir ein Herz und eine Seele.,Suntem prieteni la cataramă de la școală.,"De la școală, am fost o inimă și o sufletă."
+de,ro,Am Ende des Monats bin ich immer pleite.,La sfârșitul lunii sunt mereu lefter.,"La sfârşitul lunii, sunt întotdeauna divorţată."
+de,ro,Nach dem Urlaub waren wir völlig pleite.,După vacanță am rămas complet lefteri.,"După vacanță, am fost complet dispăruți."
+de,ro,"Als er sie sah, wurde er rot wie eine Tomate.","Când a văzut-o, s-a înroșit ca racul.","Când a văzut-o, a devenit roşu ca un roşu."
+de,ro,"Sie wurde rot wie eine Tomate, als alle sie ansahen.",S-a înroșit ca racul când toți s-au uitat la ea.,A devenit roșie ca un roșu când toată lumea a privit-o.
+de,ro,Komm bitte zur Sache.,"Te rog, treci la subiect.",Vă rog să veniţi la discuţie.
+de,ro,"Wir haben wenig Zeit, also kommen wir gleich zur Sache.","Avem puțin timp, așa că să trecem direct la subiect.","Nu avem prea mult timp, așa că vom ajunge la subiect imediat."
+de,ro,Red nicht um den heißen Brei herum.,Nu mai vorbi pe ocolite.,Nu vorbiți în jurul unui brad fierbinte.
+de,ro,Der Politiker redete die ganze Zeit um den heißen Brei herum.,Politicianul a vorbit pe ocolite tot timpul.,Politicul a vorbit tot timpul despre „bătrânul fierbinte”.
+de,ro,In diesem Laden wird man übers Ohr gehauen.,În magazinul ăla te trag în piept.,"În acest magazin, ești supra-orist."
+de,ro,Der Verkäufer hat mich übers Ohr gehauen.,Vânzătorul m-a tras în piept.,Vânzătorul m-a uitat.
+de,ro,"Was die Leute sagen, ist mir Wurst.",Puțin îmi pasă ce spun oamenii.,Ceea ce spun oamenii e rușine pentru mine.
+de,ro,Ihm ist das Ergebnis völlig Wurst.,Lui puțin îi pasă de rezultat.,Rezultatul este complet rău.
+de,ro,"Als ich die Nachricht hörte, war ich wie vom Donner gerührt.","Când am auzit vestea, am rămas mască.","Când am auzit mesajul, am fost atinsă de un donator."
+de,ro,"Alle waren wie vom Donner gerührt, als er kündigte.",Toată lumea a rămas mască atunci când și-a dat demisia.,Toți au fost atingeți de donator când a demisionat.
+de,ro,"Seit sie ihre Arbeit verloren hat, ist sie niedergeschlagen.","De când și-a pierdut slujba, are moralul la pământ.","De când și-a pierdut slujba, ea a fost lovită."
+de,ro,Nach der Niederlage war die ganze Mannschaft niedergeschlagen.,"După înfrângere, toată echipa avea moralul la pământ.","După înfrângere, întreaga echipă a fost lovită."
+de,ro,Such doch nicht immer das Haar in der Suppe.,Nu mai căuta nod în papură.,Nu căutați întotdeauna părul în supă.
+de,ro,Mein Chef sucht immer das Haar in der Suppe.,Șeful meu caută mereu nod în papură.,Șeful meu căuta mereu părul în supă.
+de,ro,Bei der Hochzeit haben sie keine Kosten gescheut.,La nuntă au cheltuit cu mâna largă.,La nuntă nu au avut niciun cost.
+de,ro,Zu seinem Geburtstag haben wir keine Kosten gescheut.,De ziua lui am cheltuit cu mâna largă.,"La ziua sa de naștere, nu am făcut nicio cheltuială."
+de,ro,In der Küche ist sie in ihrem Element.,În bucătărie se simte ca peștele în apă.,"În bucătărie, ea este în elementul ei."
+de,ro,Auf der Bühne ist er ganz in seinem Element.,Pe scenă se simte ca peștele în apă.,"Pe scenă, el este complet în elementul său."
+de,ro,Ich habe die ganze Nacht kein Auge zugetan.,N-am închis un ochi toată noaptea.,Nu am privit ochii toată noaptea.
+de,ro,Vor der Prüfung konnte sie kein Auge zutun.,Înainte de examen n-a putut închide un ochi.,"Înainte de examen, nu avea ochi."
+de,ro,Wir hatten mit dem Wetter wirklich Pech.,Am avut mare ghinion cu vremea.,Am fost foarte norocoși cu vremea.
+de,ro,"So ein Pech, der Zug ist schon weg!","Ce ghinion, trenul a plecat deja!","O noroc, trenul a dispărut."
+de,ro,Jedes Unglück hat auch sein Gutes.,Nu există rău fără bine.,Fiecare dezastru are şi binele său.
+de,ro,"Ich habe die Stelle verloren, aber jedes Unglück hat auch sein Gutes.","Mi-am pierdut slujba, dar nu există rău fără bine.","Am pierdut locul de muncă, dar orice dezastru are şi binele său."
+de,ro,"Ein Witz kann helfen, das Eis zu brechen.",O glumă poate ajuta la spargerea gheții.,O glumă poate ajuta la ruperea gheții.
+de,ro,"Niemand sprach, bis sie endlich das Eis brach.","Nimeni nu vorbea până când ea a spart, în sfârșit, gheața.",Nimeni nu a vorbit până când a rupt gheaţa.
+de,ro,Hals- und Beinbruch für deinen Auftritt heute Abend!,Baftă la spectacolul tău din seara asta!,Gâtul şi gâtul pentru spectacolul tău în această seară!
+de,ro,Morgen ist die Prüfung? Hals- und Beinbruch!,Mâine e examenul? Baftă!,Mâine e examenul? Gâtul și gâtul!
+de,ro,Ich bin heute nicht ganz auf dem Damm.,Azi nu prea sunt în apele mele.,Astăzi nu mă aflu deloc pe umăr.
+de,ro,Seit gestern ist meine Tochter nicht auf dem Damm.,Fiica mea nu e în apele ei de ieri.,"De ieri, fiica mea nu a fost în cârlig."
+de,ro,Mein Bruder hat sich verplappert und die Überraschung verraten.,Fratele meu a scăpat porumbelul despre surpriză.,Fratele meu s-a prăbușit și a trădat surprinderea.
+de,ro,Wer hat sich verplappert?,Cine a scăpat porumbelul?,Cine s-a prăbușit?
+de,ro,Wir sehen uns nur alle Jubeljahre.,Ne vedem doar o dată la Paști.,Ne uităm doar la toate aniversările.
+de,ro,Er ruft nur alle Jubeljahre an.,Sună o dată la Paști.,Solicit doar sărbătorile sale.
+de,ro,"Es ist spät, lass uns Feierabend machen.","E târziu, hai să ne oprim pentru azi.","E prea târziu, să facem o petrecere."
+de,ro,Nach zehn Stunden Arbeit haben wir Feierabend gemacht.,După zece ore de muncă ne-am oprit pentru azi.,"După 10 ore de muncă, am făcut o petrecere de sărbătoare."
+de,ro,Er ist bis über beide Ohren in sie verliebt.,E îndrăgostit lulea de ea.,E îndrăgostit de ea până la ambele urechi.
+de,ro,Seit dem Sommer ist sie bis über beide Ohren verliebt.,De astă-vară e îndrăgostită lulea.,"De vara aceasta, ea este îndrăgostită cu ambele urechi."
+de,ro,Ich musste in den sauren Apfel beißen und die Strafe zahlen.,A trebuit să înghit hapul și să plătesc amenda.,A trebuit să umfl în mere acidice și să plătească pedeapsa.
+de,ro,Manchmal muss man einfach in den sauren Apfel beißen.,Uneori trebuie pur și simplu să înghiți hapul.,Uneori trebuie doar să mănânci un mere acid.
+de,ro,Bei diesem Vortrag habe ich nur Bahnhof verstanden.,Prelegerea aceea a fost chineză curată pentru mine.,"În această conferinţă, am înţeles doar despre staţia de tren."
+de,ro,Physik? Da verstehe ich nur Bahnhof.,Fizică? Pentru mine e chineză curată.,Fizica? Înțeleg doar stația de tren.
+de,ro,Da hast du aber Schwein gehabt!,Ai avut noroc chior!,Dar tu ai avut porc!
+de,ro,"Wir hatten Schwein, dass der Bus noch da war.",Am avut noroc chior că autobuzul mai era acolo.,Aveam porci care spuneau că autobuzul era încă acolo.
+de,ro,Der alte Hund hat letzte Woche ins Gras gebissen.,Câinele bătrân a dat ortul popii săptămâna trecută.,Bătrânul câine a bătut grâul săptămâna trecută.
+de,ro,Im Film beißt der Bösewicht am Ende ins Gras.,"În film, ticălosul dă ortul popii la final.","În film, malul în sfârșit topește grâul."
+de,ro,Da bist du auf dem Holzweg.,Aici ești pe o pistă greșită.,Aici ești pe drumul lemnului.
+de,ro,Die Polizei war lange auf dem Holzweg.,Poliția a fost mult timp pe o pistă greșită.,Poliția a fost pe drumul lemnului de mult timp.
+de,ro,Ich drücke dir für morgen die Daumen.,Îți țin pumnii pentru mâine.,Voi apăsa degetele pentru mâine.
+de,ro,"Wir drücken die Daumen, dass es nicht regnet.",Ținem pumnii să nu plouă.,Apăsăm degetele ca să nu plouă.
+de,ro,Der Verkäufer hat uns hinters Licht geführt.,Vânzătorul ne-a tras pe sfoară.,Vânzătorul ne-a dus la lumină înapoi.
+de,ro,Lass dich nicht hinters Licht führen.,Nu te lăsa tras pe sfoară.,Nu te lăsa să te duci înapoi la lumină.
+de,ro,Am Sonntag habe ich nur Däumchen gedreht.,Duminică am tăiat frunză la câini.,"Săptămâna trecută, doar m-am întors cu găleata."
+de,ro,"Statt zu arbeiten, dreht er den ganzen Tag Däumchen.","În loc să muncească, taie frunză la câini toată ziua.","În loc să muncească, se învârte toată ziua."
+de,ro,Besser den Spatz in der Hand als die Taube auf dem Dach.,Nu da vrabia din mână pe cioara de pe gard.,E mai bine să ai o bucată în mână decât o mușcătură pe acoperiș.
+de,ro,Nimm das Angebot an: besser den Spatz in der Hand als die Taube auf dem Dach.,Acceptă oferta: nu da vrabia din mână pe cioara de pe gard.,Să luăm această ofertă: mai bine să ne dăm spatele în mână decât să ne lăsăm să ne aruncăm pe acoperiș.
+de,ro,Einem geschenkten Gaul schaut man nicht ins Maul.,Calul de dar nu se caută la dinți.,Nu te uiți la un gaul dat.
+de,ro,"Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.","Telefonul e vechi, dar calul de dar nu se caută la dinți.","Telefonul e vechi, dar nu te uiți la un gaul dat."
+de,ro,Mit diesem Kommentar hast du nur Öl ins Feuer gegossen.,Cu comentariul ăla doar ai turnat gaz pe foc.,Cu acest comentariu ai aruncat doar ulei în foc.
+de,ro,Gieß bitte kein Öl ins Feuer.,"Te rog, nu turna gaz pe foc.",Vă rog să nu aruncaţi ulei în foc.
+de,ro,Ich stehe zwischen Hammer und Amboss.,Sunt între ciocan și nicovală.,Stăteam între Hammer și Amboss.
+de,ro,Die Regierung steht zwischen Hammer und Amboss.,Guvernul se află între ciocan și nicovală.,Guvernul se află între Hammer şi Amboss.
+de,ro,"Wenn man vom Teufel spricht, da kommt er ja!",Vorbești de lup și lupul la ușă!,"Dacă vorbim despre diavol, atunci vine."
+de,ro,"Wenn man vom Teufel spricht: Hallo, Ana!","Vorbești de lup și lupul la ușă: bună, Ana!","Când vorbim despre diavol: „Bună ziua, Ana!"
+de,ro,"Was ich nicht weiß, macht mich nicht heiß.",Ce nu știi nu te doare.,Ceea ce nu știu nu mă face să fiu fierbinte.
+de,ro,"Geschehen ist geschehen, jetzt schauen wir nach vorn.","Ce-a fost a fost, acum să privim înainte.","Ce s-a întâmplat, acum să ne uităm înapoi."
+de,ro,In dieser Firma hält sie die Fäden in der Hand.,În firma asta ea are frâiele în mână.,"În această companie, ea ține cu mâna cuțitul."
+de,ro,Wer hält hier eigentlich die Fäden in der Hand?,"Cine are, de fapt, frâiele în mână aici?",Cine ţine cu adevărat în mâinile lor pârgânii?
+en,de,We couldn't go out because it was raining cats and dogs.,"Wir konnten nicht raus, weil es in Strömen regnete.","Wir konnten nicht raus, weil es in Strömen regnete."
+en,de,Yesterday it poured all day long.,Gestern hat es den ganzen Tag in Strömen geregnet.,Gestern hat es den ganzen Tag in Strömen geregnet.
+en,de,The exam was a piece of cake.,Die Prüfung war ein Kinderspiel.,Die Prüfung war ein Kinderspiel.
+en,de,"For her, cooking for twenty people is a piece of cake.",Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.
+en,de,With your analysis you hit the nail on the head.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.
+en,de,The teacher's comment hit the nail on the head.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.
+en,de,Don't make a mountain out of a molehill.,Mach doch aus einer Mücke keinen Elefanten.,Mach doch aus einer Mücke keinen Elefanten.
+en,de,He makes a mountain out of every molehill.,Er macht aus jeder Mücke einen Elefanten.,Er macht aus jeder Mücke einen Elefanten.
+en,de,With the visit we kill two birds with one stone.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.
+en,de,Cycling kills two birds with one stone: exercise and protecting the environment.,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.","Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz."
+en,de,Since the wedding she has been on cloud nine.,Seit der Hochzeit schwebt sie im siebten Himmel.,Seit der Hochzeit schwebt sie im siebten Himmel.
+en,de,"When he got the job, he was on cloud nine.","Als er den Job bekam, war er im siebten Himmel.","Als er den Job bekam, war er im siebten Himmel."
+en,de,After the move I'm completely wiped out.,Nach dem Umzug bin ich fix und fertig.,Nach dem Schritt bin ich völlig ausgeschlossen.
+en,de,She came home from work completely worn out.,Sie kam fix und fertig von der Arbeit nach Hause.,"Sie kam von der Arbeit nach Hause, völlig enttäuscht."
+en,de,I really put my foot in it at the dinner.,Bei dem Abendessen bin ich voll ins Fettnäpfchen getreten.,Ich setzte meinen Fuß in den Abendessen.
+en,de,He always puts his foot in it when he talks about politics.,"Er tritt immer ins Fettnäpfchen, wenn er über Politik spricht.","Er legt immer seinen Fuß in ihn, wenn er über Politik spricht."
+en,de,You're pulling my leg!,Du nimmst mich doch auf den Arm!,Du ziehst mein Bein!
+en,de,Stop pulling your brother's leg.,"Hör auf, deinen Bruder auf den Arm zu nehmen.","Hören Sie auf, das Bein Ihres Bruders zu ziehen."
+en,de,"Don't throw in the towel yet, you can do it.","Wirf noch nicht das Handtuch, du schaffst das.","Schlagen Sie das Handtuch noch nicht, Sie können es tun."
+en,de,After three attempts he threw in the towel.,Nach drei Versuchen hat er das Handtuch geworfen.,Nach drei Versuchen hat er den Handtuch auf den Kopf getroffen.
+en,de,Can you give me a hand with the move?,Kannst du mir beim Umzug unter die Arme greifen?,Können Sie mir eine Hand mit dem Schritt geben?
+en,de,My neighbors gave me a hand.,Meine Nachbarn haben mir unter die Arme gegriffen.,Meine Nachbarn haben mir eine Hand gegeben.
+en,de,My brother always has his head in the clouds.,Mein Bruder ist mit dem Kopf immer in den Wolken.,Mein Bruder hat immer seinen Kopf in den Wolken.
+en,de,"Sorry, I was miles away.","Entschuldigung, ich war gerade mit den Gedanken woanders.","Entschuldigung, ich war Kilometer entfernt."
+en,de,Pull your socks up or you'll fail the exam.,"Reiß dich am Riemen, sonst fällst du durch die Prüfung.",Nehmen Sie Ihre Socken auf oder Sie werden die Prüfung nicht durchlaufen.
+en,de,This semester I finally got my act together.,Dieses Semester habe ich mich endlich am Riemen gerissen.,In diesem Semester habe ich endlich meinen Akt zusammen.
+en,de,I failed math.,Ich bin in Mathe durchgefallen.,Ich versuchte Mathematik.
+en,de,"If you don't study, you'll fail.","Wenn du nicht lernst, fällst du durch.","Wenn man nicht studiert, scheitert man."
+en,de,Our neighbor is completely nuts.,Unser Nachbar hat doch einen Vogel.,Unser Nachbar ist völlig Nuts.
+en,de,You must be nuts to go swimming in this weather!,"Du hast wohl einen Vogel, bei diesem Wetter schwimmen zu gehen!","Man muss Nüsse sein, um in diesem Wetter zu schwimmen!"
+en,de,I'm fed up with this noise.,Ich habe die Nase voll von diesem Lärm.,Ich bin mit diesem Lärm aufgefroren.
+en,de,People are fed up with the traffic jams.,Die Leute haben die Nase voll von den Staus.,Die Menschen werden mit den Verkehrsschüttern gefüttert.
+en,de,My boss is in a foul mood today.,Heute hat mein Chef ganz schlechte Laune.,Mein Boss ist heute in einem verrückten Zustand.
+en,de,"Don't talk to him now, he's in a foul mood.","Sprich ihn jetzt nicht an, er ist schlecht gelaunt.","Sprechen Sie nicht mit ihm jetzt, er ist in einem verrückten Zustand."
+en,de,That was the last straw.,"Das war der Tropfen, der das Fass zum Überlaufen brachte.",Das war der letzte Sturm.
+en,de,His being late was the last straw.,"Seine Verspätung war der Tropfen, der das Fass zum Überlaufen brachte.",Sein Verzögerung war der letzte Sturm.
+en,de,Last night I slept like a log.,Letzte Nacht habe ich wie ein Murmeltier geschlafen.,Gestern Abend schlief ich wie ein Schlamm.
+en,de,After the trip the children are sleeping like logs.,Nach dem Ausflug schlafen die Kinder wie Murmeltiere.,Nach dem Ausflug schlafen die Kinder wie Lücken.
+en,de,Those two are thick as thieves.,Die beiden sind ein Herz und eine Seele.,Diese beiden sind genauso groß wie die Dieben.
+en,de,We have been thick as thieves since school.,Seit der Schule sind wir ein Herz und eine Seele.,Seit der Schule sind wir dicker wie die Dieben.
+en,de,At the end of the month I'm always broke.,Am Ende des Monats bin ich immer pleite.,Am Ende des Monats bin ich immer gebrochen.
+en,de,After the vacation we were completely broke.,Nach dem Urlaub waren wir völlig pleite.,Nach dem Urlaub waren wir völlig gebrochen.
+en,de,"When he saw her, he turned as red as a beetroot.","Als er sie sah, wurde er rot wie eine Tomate.","Als er sie sah, wurde er wie ein Beetrot rot."
+en,de,She turned as red as a beetroot when everyone looked at her.,"Sie wurde rot wie eine Tomate, als alle sie ansahen.","Sie wurde rot wie ein Beetrot, als alle sie sahen."
+en,de,Please get to the point.,Komm bitte zur Sache.,Bitte kommen Sie zu diesem Punkt.
+en,de,"We don't have much time, so let's get straight to the point.","Wir haben wenig Zeit, also kommen wir gleich zur Sache.","Wir haben nicht viel Zeit, also kommen wir direkt zum Punkt."
+en,de,Don't beat around the bush.,Red nicht um den heißen Brei herum.,Kämpfen Sie nicht um den Busch.
+en,de,The politician beat around the bush the whole time.,Der Politiker redete die ganze Zeit um den heißen Brei herum.,Der Politiker hat die ganze Zeit um den Buss gespielt.
+en,de,In that shop they rip you off.,In diesem Laden wird man übers Ohr gehauen.,In diesem Laden schütteln sie dich ab.
+en,de,The seller ripped me off.,Der Verkäufer hat mich übers Ohr gehauen.,Der Verkäufer rief mich ab.
+en,de,I couldn't care less what people say.,"Was die Leute sagen, ist mir Wurst.","Ich konnte mich nicht weniger interessieren, was die Leute sagen."
+en,de,He couldn't care less about the result.,Ihm ist das Ergebnis völlig Wurst.,Er konnte sich nicht weniger um das Ergebnis kümmern.
+en,de,"When I heard the news, I was dumbstruck.","Als ich die Nachricht hörte, war ich wie vom Donner gerührt.","Als ich die Nachrichten hörte, war ich dumm."
+en,de,Everyone was dumbstruck when he quit.,"Alle waren wie vom Donner gerührt, als er kündigte.","Jeder war dummer, als er wegging."
+en,de,"Since she lost her job, she's been down in the dumps.","Seit sie ihre Arbeit verloren hat, ist sie niedergeschlagen.","Seit sie ihren Job verloren hat, schwebt sie in den Dumppen."
+en,de,After the defeat the whole team was down in the dumps.,Nach der Niederlage war die ganze Mannschaft niedergeschlagen.,Nach dem Sieg lag das ganze Team in den Dumppen.
+en,de,Stop nitpicking all the time.,Such doch nicht immer das Haar in der Suppe.,"Hören Sie auf, den ganzen Zeit zu schneiden."
+en,de,My boss is always nitpicking.,Mein Chef sucht immer das Haar in der Suppe.,Mein Boss schlägt immer auf.
+en,de,They spared no expense on the wedding.,Bei der Hochzeit haben sie keine Kosten gescheut.,Sie sparen keine Kosten für die Hochzeit.
+en,de,For his birthday we spared no expense.,Zu seinem Geburtstag haben wir keine Kosten gescheut.,Für sein Geburtstag haben wir keine Kosten gespart.
+en,de,In the kitchen she is in her element.,In der Küche ist sie in ihrem Element.,In der Küche ist sie in ihrem Element.
+en,de,On stage he is completely in his element.,Auf der Bühne ist er ganz in seinem Element.,Auf der Bühne ist er völlig in seinem Element.
+en,de,I didn't sleep a wink all night.,Ich habe die ganze Nacht kein Auge zugetan.,Ich schlief nicht die ganze Nacht lang.
+en,de,Before the exam she couldn't sleep a wink.,Vor der Prüfung konnte sie kein Auge zutun.,Vor der Prüfung konnte sie nicht schlafen.
+en,de,We had really rotten luck with the weather.,Wir hatten mit dem Wetter wirklich Pech.,Wir hatten wirklich viel Glück mit dem Wetter.
+en,de,"What rotten luck, the train has already left!","So ein Pech, der Zug ist schon weg!","Was für ein glücklicher Glück, der Zug ist schon weg!"
+en,de,Every cloud has a silver lining.,Jedes Unglück hat auch sein Gutes.,Jedes Wolke hat einen silbernen Glühbirnen.
+en,de,"I lost the job, but every cloud has a silver lining.","Ich habe die Stelle verloren, aber jedes Unglück hat auch sein Gutes.","Ich habe den Job verloren, aber jeder Wolke hat einen silbernen Lining."
+en,de,A joke can help break the ice.,"Ein Witz kann helfen, das Eis zu brechen.",Ein Witz kann das Eis zerbrechen.
+en,de,Nobody spoke until she finally broke the ice.,"Niemand sprach, bis sie endlich das Eis brach.","Niemand sprach, bis sie schließlich den Eis zerbrochen hatte."
+en,de,Break a leg at your show tonight!,Hals- und Beinbruch für deinen Auftritt heute Abend!,Bruchen Sie ein Bein bei Ihrer Show heute Abend!
+en,de,The exam is tomorrow? Break a leg!,Morgen ist die Prüfung? Hals- und Beinbruch!,Die Prüfung ist morgen?
+en,de,I'm feeling a bit under the weather today.,Ich bin heute nicht ganz auf dem Damm.,Ich fühle mich heute ein wenig unter dem Wetter.
+en,de,My daughter has been under the weather since yesterday.,Seit gestern ist meine Tochter nicht auf dem Damm.,Meine Tochter ist seit gestern unter dem Wetter.
+en,de,My brother spilled the beans about the surprise.,Mein Bruder hat sich verplappert und die Überraschung verraten.,Mein Bruder sprang die Bären über die Überraschung aus.
+en,de,Who spilled the beans?,Wer hat sich verplappert?,Wer hat die Bienen weggegeben?
+en,de,We only see each other once in a blue moon.,Wir sehen uns nur alle Jubeljahre.,Wir sehen uns nur einmal im blauen Mond.
+en,de,He calls once in a blue moon.,Er ruft nur alle Jubeljahre an.,Er rief einmal auf einen blauen Mond.
+en,de,"It's late, let's call it a day.","Es ist spät, lass uns Feierabend machen.","Es ist spät, nennen wir es einen Tag."
+en,de,After ten hours of work we called it a day.,Nach zehn Stunden Arbeit haben wir Feierabend gemacht.,Nach zehn Stunden Arbeit nannten wir es jeden Tag.
+en,de,He is head over heels in love with her.,Er ist bis über beide Ohren in sie verliebt.,Er ist mit ihr verliebt.
+en,de,Since the summer she has been head over heels in love.,Seit dem Sommer ist sie bis über beide Ohren verliebt.,Seit dem Sommer ist sie in der Liebe auf den Kopf gegangen.
+en,de,I had to bite the bullet and pay the fine.,Ich musste in den sauren Apfel beißen und die Strafe zahlen.,Ich musste die Kugel schlagen und die Geldstrafe zahlen.
+en,de,Sometimes you just have to bite the bullet.,Manchmal muss man einfach in den sauren Apfel beißen.,Manchmal muss man einfach die Kugel schlagen.
+en,de,That lecture was all Greek to me.,Bei diesem Vortrag habe ich nur Bahnhof verstanden.,Diese Vorlesung war für mich ganz Griechisch.
+en,de,Physics? It's all Greek to me.,Physik? Da verstehe ich nur Bahnhof.,Physik? Es ist für mich alles Griechisch.
+en,de,You really lucked out there!,Da hast du aber Schwein gehabt!,Du hast wirklich da rausgefallen!
+en,de,We lucked out that the bus was still there.,"Wir hatten Schwein, dass der Bus noch da war.","Wir fanden heraus, dass der Bus noch da war."
+en,de,The old dog kicked the bucket last week.,Der alte Hund hat letzte Woche ins Gras gebissen.,Der alte Hund hat letzte Woche den Nagel auf den Kopf getroffen.
+en,de,In the movie the villain kicks the bucket at the end.,Im Film beißt der Bösewicht am Ende ins Gras.,In dem Film schlägt der Wilde am Ende den Nagel.
+en,de,You're barking up the wrong tree.,Da bist du auf dem Holzweg.,Sie bauen den falschen Baum auf.
+en,de,The police were barking up the wrong tree for a long time.,Die Polizei war lange auf dem Holzweg.,Die Polizei hat das falsche Baum lange aufgebaut.
+en,de,I'll keep my fingers crossed for you tomorrow.,Ich drücke dir für morgen die Daumen.,Ich werde morgen meine Finger für Sie überqueren.
+en,de,We're keeping our fingers crossed that it doesn't rain.,"Wir drücken die Daumen, dass es nicht regnet.","Wir halten unsere Finger überquert, dass es nicht regnet."
+en,de,The salesman pulled the wool over our eyes.,Der Verkäufer hat uns hinters Licht geführt.,Der Verkäufer hat den Wölf über unsere Augen getroffen.
+en,de,Don't let them pull the wool over your eyes.,Lass dich nicht hinters Licht führen.,Lassen Sie sie nicht die Wolle über Ihre Augen ziehen.
+en,de,On Sunday I just twiddled my thumbs.,Am Sonntag habe ich nur Däumchen gedreht.,Am Sonntag habe ich gerade meine Tummen geschnitten.
+en,de,"Instead of working, he twiddles his thumbs all day.","Statt zu arbeiten, dreht er den ganzen Tag Däumchen.","Statt arbeiten, schneidet er den ganzen Tag seine Tummen."
+en,de,A bird in the hand is worth two in the bush.,Besser den Spatz in der Hand als die Taube auf dem Dach.,Ein Fliegen in der Hand verdient zwei in der Schlange.
+en,de,Take the offer: a bird in the hand is worth two in the bush.,Nimm das Angebot an: besser den Spatz in der Hand als die Taube auf dem Dach.,Nehmen Sie das Angebot an: Ein Fliegen in der Hand verdient zwei in der Bühne.
+en,de,Don't look a gift horse in the mouth.,Einem geschenkten Gaul schaut man nicht ins Maul.,Schauen Sie sich kein Geschenkhauer in den Mund an.
+en,de,"The phone is old, but you shouldn't look a gift horse in the mouth.","Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.","Das Telefon ist alt, aber man sollte nicht auf einen Geschenkhauer in den Mund schauen."
+en,de,With that comment you just added fuel to the fire.,Mit diesem Kommentar hast du nur Öl ins Feuer gegossen.,Mit diesem Kommentar hast du nur Kraftstoff zum Feuer hinzugefügt.
+en,de,Please don't add fuel to the fire.,Gieß bitte kein Öl ins Feuer.,Bitte fügen Sie dem Feuer keinen Kraftstoff hinzu.
+en,de,I'm caught between a rock and a hard place.,Ich stehe zwischen Hammer und Amboss.,Ich bin zwischen einer Mücke und einem harten Ort gefangen.
+en,de,The government is between a rock and a hard place.,Die Regierung steht zwischen Hammer und Amboss.,Die Regierung liegt zwischen einer Mücke und einem harten Ort.
+en,de,"Speak of the devil, here he comes!","Wenn man vom Teufel spricht, da kommt er ja!","Sprechen Sie von dem Teufel, hier kommt er!"
+en,de,"Speak of the devil: hi, Ana!","Wenn man vom Teufel spricht: Hallo, Ana!",Sprechen Sie von dem Teufel: Hallo Ana!
+en,de,"What the eye doesn't see, the heart doesn't grieve over.","Was ich nicht weiß, macht mich nicht heiß.","Was das Auge nicht sieht, so leidet das Herz nicht."
+en,de,"There's no use crying over spilt milk, let's look ahead.","Geschehen ist geschehen, jetzt schauen wir nach vorn.","Es gibt keinen Nutzen, über gebrochenes Milch zu weinen, schauen wir uns vor."
+en,de,In this company she calls the shots.,In dieser Firma hält sie die Fäden in der Hand.,In dieser Firma nennt sie die Schüsse.
+en,de,Who actually calls the shots here?,Wer hält hier eigentlich die Fäden in der Hand?,Wer nennt die Bilder hier?
+en,es,We couldn't go out because it was raining cats and dogs.,No pudimos salir porque llovía a cántaros.,No pudimos salir porque llovía a cántaros.
+en,es,Yesterday it poured all day long.,Ayer llovió a cántaros todo el día.,Ayer llovió a cántaros todo el día.
+en,es,The exam was a piece of cake.,El examen fue pan comido.,El examen fue pan comido.
+en,es,"For her, cooking for twenty people is a piece of cake.","Para ella, cocinar para veinte personas es pan comido.","Para ella, cocinar para veinte personas es pan comido."
+en,es,With your analysis you hit the nail on the head.,Con tu análisis diste en el clavo.,Con tu análisis diste en el clavo.
+en,es,The teacher's comment hit the nail on the head.,El comentario del profesor dio en el clavo.,El comentario del profesor dio en el clavo.
+en,es,Don't make a mountain out of a molehill.,No hagas una montaña de un grano de arena.,No hagas una montaña de un grano de arena
+en,es,He makes a mountain out of every molehill.,Hace una montaña de un grano de arena con cualquier cosa.,Hace una montaña de un grano de arena con cualquier cosa.
+en,es,With the visit we kill two birds with one stone.,Con la visita matamos dos pájaros de un tiro.,Con la visita matamos dos pájaros de un tiro.
+en,es,Cycling kills two birds with one stone: exercise and protecting the environment.,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.
+en,es,Since the wedding she has been on cloud nine.,Desde la boda está en el séptimo cielo.,Desde la boda está en el séptimo cielo.
+en,es,"When he got the job, he was on cloud nine.","Cuando consiguió el trabajo, estaba en el séptimo cielo.","Cuando consiguió el trabajo, estaba en el séptimo cielo."
+en,es,After the move I'm completely wiped out.,Después de la mudanza estoy hecho polvo.,"Después del paso, estoy completamente apagado."
+en,es,She came home from work completely worn out.,Llegó a casa del trabajo hecha polvo.,Se volvió a casa del trabajo completamente desgastada.
+en,es,I really put my foot in it at the dinner.,En la cena metí la pata hasta el fondo.,Realmente puse mi pie en él en la cena.
+en,es,He always puts his foot in it when he talks about politics.,Siempre mete la pata cuando habla de política.,Siempre pone su pie en él cuando habla de política.
+en,es,You're pulling my leg!,¡Me estás tomando el pelo!,¡Trases mi pierna!
+en,es,Stop pulling your brother's leg.,Deja de tomarle el pelo a tu hermano.,Dejen de sacar la pierna de su hermano.
+en,es,"Don't throw in the towel yet, you can do it.","No tires la toalla todavía, tú puedes.","No echen en la toalla todavía, lo pueden hacer."
+en,es,After three attempts he threw in the towel.,Después de tres intentos tiró la toalla.,"Después de tres intentos, dio en la manzana."
+en,es,Can you give me a hand with the move?,¿Me echas una mano con la mudanza?,¿Me puede dar una mano con el movimiento?
+en,es,My neighbors gave me a hand.,Mis vecinos me echaron una mano.,Mis vecinos me dieron una mano.
+en,es,My brother always has his head in the clouds.,Mi hermano siempre está en las nubes.,Mi hermano siempre tiene la cabeza en las nubes.
+en,es,"Sorry, I was miles away.","Perdón, estaba en la luna.","Lo siento, estaba a miles de distancia."
+en,es,Pull your socks up or you'll fail the exam.,Ponte las pilas o vas a reprobar el examen.,Pulgar los zapatos o fallarás el examen.
+en,es,This semester I finally got my act together.,Este semestre por fin me puse las pilas.,Este semestre finalmente he conseguido mi actuación juntos.
+en,es,I failed math.,Reprobé matemáticas.,Fui fallecida en las matemáticas.
+en,es,"If you don't study, you'll fail.","Si no estudias, vas a reprobar.","Si no estudiamos, fallamos."
+en,es,Our neighbor is completely nuts.,Nuestro vecino está como una cabra.,Nuestro vecino es completamente nudo.
+en,es,You must be nuts to go swimming in this weather!,¡Estás como una cabra si vas a nadar con este tiempo!,¡Tienes que ser nuts para nadar en este tiempo!
+en,es,I'm fed up with this noise.,Estoy hasta las narices de este ruido.,Estoy alimentada de este ruido.
+en,es,People are fed up with the traffic jams.,La gente está hasta la madre del tráfico.,La gente está alimentada con los agujeros de tráfico.
+en,es,My boss is in a foul mood today.,Hoy mi jefe está de mala leche.,Hoy mi jefe está en un estado de ánimo loco.
+en,es,"Don't talk to him now, he's in a foul mood.","No le hables ahora, que está de mala leche.","No le hable ahora, está en un estado de ánimo loco."
+en,es,That was the last straw.,Eso fue la gota que colmó el vaso.,Esa fue la última fila.
+en,es,His being late was the last straw.,Su retraso fue la gota que derramó el vaso.,Su retraso fue el último paso.
+en,es,Last night I slept like a log.,Anoche dormí como un tronco.,La noche pasada dormí como un lógico.
+en,es,After the trip the children are sleeping like logs.,Después de la excursión los niños duermen como troncos.,"Después del viaje, los niños duermen como lóbulos."
+en,es,Those two are thick as thieves.,Esas dos son uña y carne.,Estos dos son tan gruesos como los ladrones.
+en,es,We have been thick as thieves since school.,Desde la escuela somos uña y carne.,Hemos sido tan gruesos como los ladrones desde la escuela.
+en,es,At the end of the month I'm always broke.,A fin de mes siempre estoy sin blanca.,Al final del mes siempre estoy roto.
+en,es,After the vacation we were completely broke.,Después de las vacaciones nos quedamos sin un peso.,Después de las vacaciones estábamos completamente rotos.
+en,es,"When he saw her, he turned as red as a beetroot.","Cuando la vio, se puso rojo como un tomate.","Cuando la vio, se volvió rojo como una beetrosa."
+en,es,She turned as red as a beetroot when everyone looked at her.,Se puso roja como un tomate cuando todos la miraron.,Se volvió roja como un gato cuando todo el mundo la miraba.
+en,es,Please get to the point.,"Por favor, ve al grano.",Permítanme que se haga referencia.
+en,es,"We don't have much time, so let's get straight to the point.","Tenemos poco tiempo, así que vamos al grano.","No tenemos mucho tiempo, así que vamos al punto."
+en,es,Don't beat around the bush.,No te vayas por las ramas.,No golpeen el bicho.
+en,es,The politician beat around the bush the whole time.,El político se fue por las ramas todo el tiempo.,El político golpeaba el bicho todo el tiempo.
+en,es,In that shop they rip you off.,En esa tienda te dan gato por liebre.,En esa tienda los despiertan.
+en,es,The seller ripped me off.,El vendedor me dio gato por liebre.,El vendedor me sacó de pie.
+en,es,I couldn't care less what people say.,Me importa un pepino lo que diga la gente.,No me importaba menos lo que la gente decía.
+en,es,He couldn't care less about the result.,A él el resultado le importa un comino.,No podía preocuparse menos por el resultado.
+en,es,"When I heard the news, I was dumbstruck.","Cuando oí la noticia, me quedé de piedra.","Cuando escuché la noticia, estaba tonto."
+en,es,Everyone was dumbstruck when he quit.,Todos se quedaron de piedra cuando renunció.,Todo el mundo estaba enojado cuando se retiró.
+en,es,"Since she lost her job, she's been down in the dumps.",Desde que perdió el trabajo está de bajón.,"Desde que ha perdido su trabajo, está en las basura."
+en,es,After the defeat the whole team was down in the dumps.,Después de la derrota todo el equipo estaba de capa caída.,"Después de la derrota, todo el equipo estaba en los golpes."
+en,es,Stop nitpicking all the time.,No le busques tres pies al gato.,Dejen de gritar todo el tiempo.
+en,es,My boss is always nitpicking.,Mi jefe siempre le busca tres pies al gato.,Mi jefe siempre está pidiendo.
+en,es,They spared no expense on the wedding.,En la boda tiraron la casa por la ventana.,No ahorraron gastos en la boda.
+en,es,For his birthday we spared no expense.,Para su cumpleaños tiramos la casa por la ventana.,Para su cumpleaños no ahorraron ningún gasto.
+en,es,In the kitchen she is in her element.,En la cocina está como pez en el agua.,En la cocina está en su elemento.
+en,es,On stage he is completely in his element.,En el escenario se siente como pez en el agua.,En el escenario está totalmente en su elemento.
+en,es,I didn't sleep a wink all night.,No pegué ojo en toda la noche.,No dormía en una cama toda la noche.
+en,es,Before the exam she couldn't sleep a wink.,Antes del examen no pudo pegar ojo.,"Antes del examen, ella no podía dormir con una cuna."
+en,es,We had really rotten luck with the weather.,Tuvimos muy mala pata con el clima.,Teníamos mucha suerte con el tiempo.
+en,es,"What rotten luck, the train has already left!","¡Qué mala pata, el tren ya se fue!","¡Qué suerte, el tren ya ha dejado!"
+en,es,Every cloud has a silver lining.,No hay mal que por bien no venga.,Cada nube tiene una linterna de plata.
+en,es,"I lost the job, but every cloud has a silver lining.","Perdí el trabajo, pero no hay mal que por bien no venga.","Perdí el trabajo, pero cada nube tiene una lente de plata."
+en,es,A joke can help break the ice.,Un chiste puede ayudar a romper el hielo.,Una broma puede ayudar a romper el hielo.
+en,es,Nobody spoke until she finally broke the ice.,Nadie hablaba hasta que ella por fin rompió el hielo.,Nadie habló hasta que finalmente rompió el hielo.
+en,es,Break a leg at your show tonight!,¡Mucha suerte en tu función de esta noche!,¡Brotad una pierna en tu espectáculo esta noche!
+en,es,The exam is tomorrow? Break a leg!,¿Mañana es el examen? ¡Mucha suerte!,¿El examen es mañana? ¡Cortar la pierna!
+en,es,I'm feeling a bit under the weather today.,Hoy estoy un poco pachucho.,Me siento un poco bajo el tiempo hoy.
+en,es,My daughter has been under the weather since yesterday.,Mi hija está pachucha desde ayer.,Mi hija está bajo el clima desde ayer.
+en,es,My brother spilled the beans about the surprise.,Mi hermano se fue de la lengua y contó la sorpresa.,Mi hermano derramó las arañas sobre la sorpresa.
+en,es,Who spilled the beans?,¿Quién se fue de la lengua?,¿Quién derramó las arañas?
+en,es,We only see each other once in a blue moon.,Solo nos vemos de Pascuas a Ramos.,Sólo nos vemos una vez en una luna azul.
+en,es,He calls once in a blue moon.,Llama de Pascuas a Ramos.,Una vez llamó a una luna azul.
+en,es,"It's late, let's call it a day.","Es tarde, dejémoslo por hoy.","Es tarde, llámoslo un día."
+en,es,After ten hours of work we called it a day.,Después de diez horas de trabajo lo dejamos por hoy.,"Después de diez horas de trabajo, lo llamamos día a día."
+en,es,He is head over heels in love with her.,Está perdidamente enamorado de ella.,Él está enamorado de ella.
+en,es,Since the summer she has been head over heels in love.,Desde el verano está perdidamente enamorada.,Desde el verano está encima de los ojos en amor.
+en,es,I had to bite the bullet and pay the fine.,Tuve que hacer de tripas corazón y pagar la multa.,Tuve que golpear la bala y pagar el impuesto.
+en,es,Sometimes you just have to bite the bullet.,A veces hay que hacer de tripas corazón.,A veces solo tienes que golpear la bala.
+en,es,That lecture was all Greek to me.,Esa conferencia me sonó a chino.,Para mí esa conferencia era griega.
+en,es,Physics? It's all Greek to me.,¿Física? Para mí eso es chino.,¿Física? Todo es griego para mí.
+en,es,You really lucked out there!,¡Qué suerte tuviste!,¡Tienes que salir allí!
+en,es,We lucked out that the bus was still there.,Tuvimos suerte de que el autobús siguiera ahí.,Descubrimos que el autobús todavía estaba ahí.
+en,es,The old dog kicked the bucket last week.,El perro viejo estiró la pata la semana pasada.,El viejo perro golpeó el bolsillo la semana pasada.
+en,es,In the movie the villain kicks the bucket at the end.,En la película el villano estira la pata al final.,"En la película, el villain golpea el buque al final."
+en,es,You're barking up the wrong tree.,Ahí vas por mal camino.,Estás montando el árbol equivocado.
+en,es,The police were barking up the wrong tree for a long time.,La policía fue mucho tiempo por mal camino.,La policía estaba montando el árbol equivocado durante mucho tiempo.
+en,es,I'll keep my fingers crossed for you tomorrow.,Mañana cruzo los dedos por ti.,"Mañana, mantendré mis dedos cruzados por Uds."
+en,es,We're keeping our fingers crossed that it doesn't rain.,Cruzamos los dedos para que no llueva.,Estamos manteniendo los dedos cruzados para que no llueva.
+en,es,The salesman pulled the wool over our eyes.,El vendedor nos vio la cara.,El vendedor sacó la ola sobre nuestros ojos.
+en,es,Don't let them pull the wool over your eyes.,No dejes que te vean la cara.,No dejen que arrojan la ola sobre sus ojos.
+en,es,On Sunday I just twiddled my thumbs.,El domingo estuve echando la hueva.,El domingo acabo de girar mis pulgones.
+en,es,"Instead of working, he twiddles his thumbs all day.","En vez de trabajar, se rasca la barriga todo el día.","En lugar de trabajar, él giraba sus tambores todo el día."
+en,es,A bird in the hand is worth two in the bush.,Más vale pájaro en mano que ciento volando.,Un pájaro en la mano vale dos en el bolsillo.
+en,es,Take the offer: a bird in the hand is worth two in the bush.,Acepta la oferta: más vale pájaro en mano que ciento volando.,Tomemos la oferta: un pájaro en la mano vale dos en el bolsillo.
+en,es,Don't look a gift horse in the mouth.,A caballo regalado no se le mira el diente.,No miren un caballo regalo en la boca.
+en,es,"The phone is old, but you shouldn't look a gift horse in the mouth.","El celular es viejo, pero a caballo regalado no se le mira el diente.","El teléfono es viejo, pero no deberías mirar a un caballo regalo en la boca."
+en,es,With that comment you just added fuel to the fire.,Con ese comentario solo echaste leña al fuego.,Con ese comentario simplemente agregaste combustible al fuego.
+en,es,Please don't add fuel to the fire.,"Por favor, no eches leña al fuego.","Por favor, no añaden combustible al fuego."
+en,es,I'm caught between a rock and a hard place.,Estoy entre la espada y la pared.,Estoy atrapado entre una roca y un lugar duro.
+en,es,The government is between a rock and a hard place.,El gobierno está entre la espada y la pared.,El gobierno está entre una piedra y un lugar duro.
+en,es,"Speak of the devil, here he comes!","Hablando del rey de Roma, por la puerta se asoma.","Habla del demonio, aquí viene."
+en,es,"Speak of the devil: hi, Ana!","Hablando del rey de Roma: ¡hola, Ana!",Habla del demonio: ¡Hola Ana!
+en,es,"What the eye doesn't see, the heart doesn't grieve over.","Ojos que no ven, corazón que no siente.","Lo que el ojo no ve, el corazón no se siente doloroso."
+en,es,"There's no use crying over spilt milk, let's look ahead.","A lo hecho, pecho; ahora miremos hacia adelante.","No hay sentido llorar sobre la leche despejada, miremos adelante."
+en,es,In this company she calls the shots.,En esta empresa ella tiene la sartén por el mango.,En esta compañía llama a las fotos.
+en,es,Who actually calls the shots here?,¿Quién tiene aquí la sartén por el mango?,¿Quién llama las fotos aquí?
+en,ro,We couldn't go out because it was raining cats and dogs.,Nu am putut ieși afară pentru că ploua cu găleata.,Nu am putut ieși afară pentru că ploua cu găleata.
+en,ro,Yesterday it poured all day long.,Ieri a plouat cu găleata toată ziua.,Ieri a plouat cu găleata toată ziua.
+en,ro,The exam was a piece of cake.,Examenul a fost floare la ureche.,Examenul a fost floare la ureche.
+en,ro,"For her, cooking for twenty people is a piece of cake.","Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche.","Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche."
+en,ro,With your analysis you hit the nail on the head.,Cu analiza ta ai nimerit cuiul în cap.,Cu analiza ta ai nimerit cuiul în cap.
+en,ro,The teacher's comment hit the nail on the head.,Comentariul profesorului a nimerit cuiul în cap.,Comentariul profesorului a nimerit cuiul în cap.
+en,ro,Don't make a mountain out of a molehill.,Nu face din țânțar armăsar.,Nu face din țânțar armăsar.
+en,ro,He makes a mountain out of every molehill.,El face din țânțar armăsar din orice.,El face din țânțar armăsar din orice.
+en,ro,With the visit we kill two birds with one stone.,Cu vizita împușcăm doi iepuri dintr-un foc.,Cu vizita împușcăm doi iepuri dintr-un foc.
+en,ro,Cycling kills two birds with one stone: exercise and protecting the environment.,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.
+en,ro,Since the wedding she has been on cloud nine.,"De la nuntă, ea este în al nouălea cer.","De la nuntă, ea este în al nouălea cer."
+en,ro,"When he got the job, he was on cloud nine.","Când a primit slujba, era în al nouălea cer.","Când a primit slujba, era în al nouălea cer."
+en,ro,After the move I'm completely wiped out.,După mutare sunt frânt de oboseală.,"După mișcare, sunt complet dispărut."
+en,ro,She came home from work completely worn out.,A venit acasă de la serviciu frântă de oboseală.,S-a întors acasă din muncă complet dezgustată.
+en,ro,I really put my foot in it at the dinner.,La cină am dat cu bâta în baltă.,Chiar îmi pun piciorul în ea la cină.
+en,ro,He always puts his foot in it when he talks about politics.,Întotdeauna dă cu bâta în baltă când vorbește despre politică.,Întotdeauna îşi pune piciorul în ea când vorbeşte despre politică.
+en,ro,You're pulling my leg!,Mă iei peste picior!,Mi-ai ținut piciorul!
+en,ro,Stop pulling your brother's leg.,Nu-l mai lua peste picior pe fratele tău.,Nu mai tragi piciorul fratelui tău.
+en,ro,"Don't throw in the towel yet, you can do it.","Nu te da bătut încă, poți reuși.","Nu arunca încă prosoapele, poți face asta."
+en,ro,After three attempts he threw in the towel.,După trei încercări s-a dat bătut.,"După trei încercări, a aruncat prosoapele."
+en,ro,Can you give me a hand with the move?,Îmi dai o mână de ajutor la mutare?,Îmi poți da o mână cu mișcarea?
+en,ro,My neighbors gave me a hand.,Vecinii mei mi-au dat o mână de ajutor.,Vecinii mei mi-au dat o mână.
+en,ro,My brother always has his head in the clouds.,Fratele meu e mereu cu capul în nori.,Fratele meu are întotdeauna capul în nori.
+en,ro,"Sorry, I was miles away.","Scuze, eram cu gândul în altă parte.","Îmi pare rău, eram la câteva kilometri."
+en,ro,Pull your socks up or you'll fail the exam.,"Pune-te serios pe treabă, altfel pici examenul.",Ridicați-vă cutii sau veți eşua examenul.
+en,ro,This semester I finally got my act together.,"Semestrul acesta m-am pus, în sfârșit, serios pe treabă.","În acest semestru, în cele din urmă mi-am adus actul împreună."
+en,ro,I failed math.,Am picat la matematică.,Am eşuat matematica.
+en,ro,"If you don't study, you'll fail.","Dacă nu înveți, o să pici.","Dacă nu studiem, eșuăm."
+en,ro,Our neighbor is completely nuts.,Vecinului nostru îi lipsește o doagă.,Vecinul nostru este complet nuts.
+en,ro,You must be nuts to go swimming in this weather!,Îți lipsește o doagă dacă mergi să înoți pe vremea asta!,Trebuie să fii nodul pentru a înota în această vreme!
+en,ro,I'm fed up with this noise.,Mi-a ajuns până în gât zgomotul ăsta.,Mă hrănesc cu acest zgomot.
+en,ro,People are fed up with the traffic jams.,Oamenilor le-au ajuns până în gât ambuteiajele.,Oamenii sunt hrăniţi cu gâdile de trafic.
+en,ro,My boss is in a foul mood today.,Azi șeful meu e cu capsa pusă.,Șeful meu se simte astăzi într-o stare proastă.
+en,ro,"Don't talk to him now, he's in a foul mood.","Nu-i vorbi acum, e cu capsa pusă.","Nu-l vorbi acum, este într-o stare proastă."
+en,ro,That was the last straw.,Asta a fost picătura care a umplut paharul.,Asta a fost ultima lovitură.
+en,ro,His being late was the last straw.,Întârzierea lui a fost picătura care a umplut paharul.,A fi târziu a fost ultima lovitură.
+en,ro,Last night I slept like a log.,Azi-noapte am dormit buștean.,În noaptea trecută am dormit ca pe un log.
+en,ro,After the trip the children are sleeping like logs.,"După excursie, copiii dorm buștean.","După călătorie, copiii dorm ca nişte cuşti."
+en,ro,Those two are thick as thieves.,Cele două sunt prietene la cataramă.,Cei doi sunt la fel de gros ca hoții.
+en,ro,We have been thick as thieves since school.,Suntem prieteni la cataramă de la școală.,"De la școală, am fost la fel de gros ca hoții."
+en,ro,At the end of the month I'm always broke.,La sfârșitul lunii sunt mereu lefter.,La sfârșitul lunii sunt întotdeauna rupt.
+en,ro,After the vacation we were completely broke.,După vacanță am rămas complet lefteri.,După vacanță ne-am rupt complet.
+en,ro,"When he saw her, he turned as red as a beetroot.","Când a văzut-o, s-a înroșit ca racul.","Când a văzut-o, a devenit roșu ca un micuț."
+en,ro,She turned as red as a beetroot when everyone looked at her.,S-a înroșit ca racul când toți s-au uitat la ea.,A devenit roșie ca un micuț când toată lumea o privea.
+en,ro,Please get to the point.,"Te rog, treci la subiect.",Vă rog să luaţi în considerare.
+en,ro,"We don't have much time, so let's get straight to the point.","Avem puțin timp, așa că să trecem direct la subiect.","Nu avem prea mult timp, deci să ajungem direct la punct."
+en,ro,Don't beat around the bush.,Nu mai vorbi pe ocolite.,Nu bate în jurul bush-ului.
+en,ro,The politician beat around the bush the whole time.,Politicianul a vorbit pe ocolite tot timpul.,Politicul a bătut întreaga dată.
+en,ro,In that shop they rip you off.,În magazinul ăla te trag în piept.,În acea magazină te împing.
+en,ro,The seller ripped me off.,Vânzătorul m-a tras în piept.,Vânzătorul m-a ridicat.
+en,ro,I couldn't care less what people say.,Puțin îmi pasă ce spun oamenii.,Nu mi-ar fi mai puţin interesat ce spun oamenii.
+en,ro,He couldn't care less about the result.,Lui puțin îi pasă de rezultat.,Nu putea să aibă mai puţină grijă de rezultat.
+en,ro,"When I heard the news, I was dumbstruck.","Când am auzit vestea, am rămas mască.","Când am auzit știrea, eram stupidă."
+en,ro,Everyone was dumbstruck when he quit.,Toată lumea a rămas mască atunci când și-a dat demisia.,Toată lumea a fost furioasă când a plecat.
+en,ro,"Since she lost her job, she's been down in the dumps.","De când și-a pierdut slujba, are moralul la pământ.","De când și-a pierdut slujba, ea este în cămășeală."
+en,ro,After the defeat the whole team was down in the dumps.,"După înfrângere, toată echipa avea moralul la pământ.","După înfrângere, întreaga echipă a fost închisă."
+en,ro,Stop nitpicking all the time.,Nu mai căuta nod în papură.,Nu mai grăbim tot timpul.
+en,ro,My boss is always nitpicking.,Șeful meu caută mereu nod în papură.,Șeful meu întotdeauna cântărește.
+en,ro,They spared no expense on the wedding.,La nuntă au cheltuit cu mâna largă.,Nu au economisit nicio cheltuială la nuntă.
+en,ro,For his birthday we spared no expense.,De ziua lui am cheltuit cu mâna largă.,Pentru ziua sa n-am economisi niciun bani.
+en,ro,In the kitchen she is in her element.,În bucătărie se simte ca peștele în apă.,"În bucătărie, ea este în elementul ei."
+en,ro,On stage he is completely in his element.,Pe scenă se simte ca peștele în apă.,"Pe scenă, el este complet în elementul său."
+en,ro,I didn't sleep a wink all night.,N-am închis un ochi toată noaptea.,Nu dormia o noapte întreagă.
+en,ro,Before the exam she couldn't sleep a wink.,Înainte de examen n-a putut închide un ochi.,"Înainte de examen, ea nu putea să doarmă."
+en,ro,We had really rotten luck with the weather.,Am avut mare ghinion cu vremea.,Am avut noroc cu vremea.
+en,ro,"What rotten luck, the train has already left!","Ce ghinion, trenul a plecat deja!","Ce noroc, trenul a plecat deja!"
+en,ro,Every cloud has a silver lining.,Nu există rău fără bine.,Fiecare nori are o lumină de argint.
+en,ro,"I lost the job, but every cloud has a silver lining.","Mi-am pierdut slujba, dar nu există rău fără bine.","Am pierdut slujba, dar fiecare nori are o lumină de argint."
+en,ro,A joke can help break the ice.,O glumă poate ajuta la spargerea gheții.,O glumă poate ajuta la ruperea gheții.
+en,ro,Nobody spoke until she finally broke the ice.,"Nimeni nu vorbea până când ea a spart, în sfârșit, gheața.",Nimeni nu a vorbit până când a rupt gheața.
+en,ro,Break a leg at your show tonight!,Baftă la spectacolul tău din seara asta!,Râsete o picior în prezentarea ta în această seară!
+en,ro,The exam is tomorrow? Break a leg!,Mâine e examenul? Baftă!,Examenul e mâine?
+en,ro,I'm feeling a bit under the weather today.,Azi nu prea sunt în apele mele.,Mă simt puțin sub vremea de azi.
+en,ro,My daughter has been under the weather since yesterday.,Fiica mea nu e în apele ei de ieri.,Fiica mea a fost afectată de vremea de ieri.
+en,ro,My brother spilled the beans about the surprise.,Fratele meu a scăpat porumbelul despre surpriză.,Fratele meu a aruncat măduva cu privire la surprindere.
+en,ro,Who spilled the beans?,Cine a scăpat porumbelul?,Cine a aruncat găleata?
+en,ro,We only see each other once in a blue moon.,Ne vedem doar o dată la Paști.,Ne vedem unul pe celălalt doar o dată pe o lună albastră.
+en,ro,He calls once in a blue moon.,Sună o dată la Paști.,El sună odată în luna albastră.
+en,ro,"It's late, let's call it a day.","E târziu, hai să ne oprim pentru azi.","E prea târziu, să o numim o zi."
+en,ro,After ten hours of work we called it a day.,După zece ore de muncă ne-am oprit pentru azi.,"După zece ore de muncă, am numit-o o zi."
+en,ro,He is head over heels in love with her.,E îndrăgostit lulea de ea.,Se îndrăgostește de ea.
+en,ro,Since the summer she has been head over heels in love.,De astă-vară e îndrăgostită lulea.,"De vară, ea este capul în cap în dragoste."
+en,ro,I had to bite the bullet and pay the fine.,A trebuit să înghit hapul și să plătesc amenda.,A trebuit să bătesc buleta și să plătim amendamentul.
+en,ro,Sometimes you just have to bite the bullet.,Uneori trebuie pur și simplu să înghiți hapul.,Uneori trebuie doar să bătăiți focul.
+en,ro,That lecture was all Greek to me.,Prelegerea aceea a fost chineză curată pentru mine.,"Pentru mine, acea lectură era greacă."
+en,ro,Physics? It's all Greek to me.,Fizică? Pentru mine e chineză curată.,Fizica? Pentru mine e greacă.
+en,ro,You really lucked out there!,Ai avut noroc chior!,Ați ieșit cu adevărat afară!
+en,ro,We lucked out that the bus was still there.,Am avut noroc chior că autobuzul mai era acolo.,Ne-am dat seama că autobuzul era încă acolo.
+en,ro,The old dog kicked the bucket last week.,Câinele bătrân a dat ortul popii săptămâna trecută.,Bătrânul câine a lovit cu găleata săptămâna trecută.
+en,ro,In the movie the villain kicks the bucket at the end.,"În film, ticălosul dă ortul popii la final.","În film, în final, villainul lovește piciorul."
+en,ro,You're barking up the wrong tree.,Aici ești pe o pistă greșită.,Aruncați copacul greșit.
+en,ro,The police were barking up the wrong tree for a long time.,Poliția a fost mult timp pe o pistă greșită.,Poliția a aruncat copacul greșit de mult timp.
+en,ro,I'll keep my fingers crossed for you tomorrow.,Îți țin pumnii pentru mâine.,Mâine îmi voi ține degetele înapoi pentru tine.
+en,ro,We're keeping our fingers crossed that it doesn't rain.,Ținem pumnii să nu plouă.,Ne păstrăm degetele încrucișate pentru că nu plouă.
+en,ro,The salesman pulled the wool over our eyes.,Vânzătorul ne-a tras pe sfoară.,Vânzătorul ne-a aruncat lupta peste ochi.
+en,ro,Don't let them pull the wool over your eyes.,Nu te lăsa tras pe sfoară.,Nu-i lăsați să-ți arunce găleata deasupra ochilor.
+en,ro,On Sunday I just twiddled my thumbs.,Duminică am tăiat frunză la câini.,Săptămâna trecută mi-am învins bumbacul.
+en,ro,"Instead of working, he twiddles his thumbs all day.","În loc să muncească, taie frunză la câini toată ziua.","În loc să muncească, își învârtă bumbacul toată ziua."
+en,ro,A bird in the hand is worth two in the bush.,Nu da vrabia din mână pe cioara de pe gard.,Un iepure în mână merită doi în buș.
+en,ro,Take the offer: a bird in the hand is worth two in the bush.,Acceptă oferta: nu da vrabia din mână pe cioara de pe gard.,Luați oferta: un iepure în mână merită doi în buș.
+en,ro,Don't look a gift horse in the mouth.,Calul de dar nu se caută la dinți.,Nu uitați la un cal cadou în gură.
+en,ro,"The phone is old, but you shouldn't look a gift horse in the mouth.","Telefonul e vechi, dar calul de dar nu se caută la dinți.","Telefonul e vechi, dar nu ar trebui să privești un cal cadou în gură."
+en,ro,With that comment you just added fuel to the fire.,Cu comentariul ăla doar ai turnat gaz pe foc.,Cu acest comentariu ai adăugat combustibil focului.
+en,ro,Please don't add fuel to the fire.,"Te rog, nu turna gaz pe foc.",Vă rog să nu adăugaţi combustibil focului.
+en,ro,I'm caught between a rock and a hard place.,Sunt între ciocan și nicovală.,Sunt prinsă între o piatră și un loc greu.
+en,ro,The government is between a rock and a hard place.,Guvernul se află între ciocan și nicovală.,Guvernul se află între o piatră și un loc greu.
+en,ro,"Speak of the devil, here he comes!",Vorbești de lup și lupul la ușă!,"Vorbiţi despre diavol, iată-l!"
+en,ro,"Speak of the devil: hi, Ana!","Vorbești de lup și lupul la ușă: bună, Ana!","Vorbirea diavolului: „Hei, Ana!"
+en,ro,"What the eye doesn't see, the heart doesn't grieve over.",Ce nu știi nu te doare.,"Ceea ce ochiul nu vede, inima nu suferă."
+en,ro,"There's no use crying over spilt milk, let's look ahead.","Ce-a fost a fost, acum să privim înainte.","Nu e util să plângi de lapte prăjit, să ne uităm mai departe."
+en,ro,In this company she calls the shots.,În firma asta ea are frâiele în mână.,"În această companie, ea numește fotografiile."
+en,ro,Who actually calls the shots here?,"Cine are, de fapt, frâiele în mână aici?",Cine numesc filmele aici?
+es,de,No pudimos salir porque llovía a cántaros.,"Wir konnten nicht raus, weil es in Strömen regnete.","Wir konnten nicht raus, weil es in Strömen regnete."
+es,de,Ayer llovió a cántaros todo el día.,Gestern hat es den ganzen Tag in Strömen geregnet.,Gestern hat es den ganzen Tag in Strömen geregnet.
+es,de,El examen fue pan comido.,Die Prüfung war ein Kinderspiel.,Die Prüfung war ein Kinderspiel.
+es,de,"Para ella, cocinar para veinte personas es pan comido.",Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.
+es,de,Con tu análisis diste en el clavo.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.
+es,de,El comentario del profesor dio en el clavo.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.
+es,de,No hagas una montaña de un grano de arena.,Mach doch aus einer Mücke keinen Elefanten.,Mach doch aus einer Mücke keinen Elefanten.
+es,de,Hace una montaña de un grano de arena con cualquier cosa.,Er macht aus jeder Mücke einen Elefanten.,Er macht aus jeder Mücke einen Elefanten.
+es,de,Con la visita matamos dos pájaros de un tiro.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.
+es,de,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.","Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz."
+es,de,Desde la boda está en el séptimo cielo.,Seit der Hochzeit schwebt sie im siebten Himmel.,Seit der Hochzeit schwebt sie im siebten Himmel.
+es,de,"Cuando consiguió el trabajo, estaba en el séptimo cielo.","Als er den Job bekam, war er im siebten Himmel.","Als er den Job bekam, war er im siebten Himmel."
+es,de,Después de la mudanza estoy hecho polvo.,Nach dem Umzug bin ich fix und fertig.,Nach dem Wanderungsweg bin ich Staub.
+es,de,Llegó a casa del trabajo hecha polvo.,Sie kam fix und fertig von der Arbeit nach Hause.,"Er kam von der Arbeit nach Hause, aus Staub."
+es,de,En la cena metí la pata hasta el fondo.,Bei dem Abendessen bin ich voll ins Fettnäpfchen getreten.,Während des Mittags habe ich den Fuß zum Boden getroffen.
+es,de,Siempre mete la pata cuando habla de política.,"Er tritt immer ins Fettnäpfchen, wenn er über Politik spricht.","Sie steckt immer auf den Fuß, wenn sie über Politik spricht."
+es,de,¡Me estás tomando el pelo!,Du nimmst mich doch auf den Arm!,Du hast mir das Haar weggenommen!
+es,de,Deja de tomarle el pelo a tu hermano.,"Hör auf, deinen Bruder auf den Arm zu nehmen.","Nehmen Sie auf, Ihrem Bruder das Haar zu nehmen."
+es,de,"No tires la toalla todavía, tú puedes.","Wirf noch nicht das Handtuch, du schaffst das.","Schieben Sie den Handtuch noch nicht, Sie können es."
+es,de,Después de tres intentos tiró la toalla.,Nach drei Versuchen hat er das Handtuch geworfen.,Nach drei Versuchen hat er den Handtuch weggeworfen.
+es,de,¿Me echas una mano con la mudanza?,Kannst du mir beim Umzug unter die Arme greifen?,"Gibt es eine Hand, wenn man sich verlässt?"
+es,de,Mis vecinos me echaron una mano.,Meine Nachbarn haben mir unter die Arme gegriffen.,Meine Nachbarn haben mir eine Hand getroffen.
+es,de,Mi hermano siempre está en las nubes.,Mein Bruder ist mit dem Kopf immer in den Wolken.,Mein Bruder ist immer in den Wolken.
+es,de,"Perdón, estaba en la luna.","Entschuldigung, ich war gerade mit den Gedanken woanders.","Entschuldigung, ich war auf dem Mond."
+es,de,Ponte las pilas o vas a reprobar el examen.,"Reiß dich am Riemen, sonst fällst du durch die Prüfung.","Nehmen Sie die Batterien auf, oder Sie werden die Prüfung wiederholen."
+es,de,Este semestre por fin me puse las pilas.,Dieses Semester habe ich mich endlich am Riemen gerissen.,In diesem Halbjahr habe ich endlich meine Batterien eingesetzt.
+es,de,Reprobé matemáticas.,Ich bin in Mathe durchgefallen.,Ich habe Mathematik wieder erprobiert.
+es,de,"Si no estudias, vas a reprobar.","Wenn du nicht lernst, fällst du durch.","Wenn Sie nicht studieren, werden Sie reproduzieren."
+es,de,Nuestro vecino está como una cabra.,Unser Nachbar hat doch einen Vogel.,Unser Nachbar ist wie ein Schaf.
+es,de,¡Estás como una cabra si vas a nadar con este tiempo!,"Du hast wohl einen Vogel, bei diesem Wetter schwimmen zu gehen!","Du bist wie eine Kuh, wenn du mit dieser Zeit schwimmst!"
+es,de,Estoy hasta las narices de este ruido.,Ich habe die Nase voll von diesem Lärm.,Ich stehe bis zur Nase dieses Geräuschs.
+es,de,La gente está hasta la madre del tráfico.,Die Leute haben die Nase voll von den Staus.,Die Menschen sind die Mutter des Verkehrs.
+es,de,Hoy mi jefe está de mala leche.,Heute hat mein Chef ganz schlechte Laune.,Heute ist mein Chef schlechter Milch.
+es,de,"No le hables ahora, que está de mala leche.","Sprich ihn jetzt nicht an, er ist schlecht gelaunt.","Sprechen Sie ihm jetzt nicht, er ist schlechter Milch."
+es,de,Eso fue la gota que colmó el vaso.,"Das war der Tropfen, der das Fass zum Überlaufen brachte.","Das war der Tropfen, der den Glas füllte."
+es,de,Su retraso fue la gota que derramó el vaso.,"Seine Verspätung war der Tropfen, der das Fass zum Überlaufen brachte.","Ihre Verzögerung war der Tropfen, der den Glas abgelehnt hat."
+es,de,Anoche dormí como un tronco.,Letzte Nacht habe ich wie ein Murmeltier geschlafen.,Gestern schlief ich wie ein Stamm.
+es,de,Después de la excursión los niños duermen como troncos.,Nach dem Ausflug schlafen die Kinder wie Murmeltiere.,Nach der Ausfahrt schlafen die Kinder wie Trümmer.
+es,de,Esas dos son uña y carne.,Die beiden sind ein Herz und eine Seele.,Diese beiden sind Nagel und Fleisch.
+es,de,Desde la escuela somos uña y carne.,Seit der Schule sind wir ein Herz und eine Seele.,Seit der Schule sind wir Nagel und Fleisch.
+es,de,A fin de mes siempre estoy sin blanca.,Am Ende des Monats bin ich immer pleite.,Am Ende des Monats bin ich immer unberührt.
+es,de,Después de las vacaciones nos quedamos sin un peso.,Nach dem Urlaub waren wir völlig pleite.,Nach den Urlauben haben wir keinen Gewicht.
+es,de,"Cuando la vio, se puso rojo como un tomate.","Als er sie sah, wurde er rot wie eine Tomate.","Als er sie sah, wurde sie rot wie Tomaten."
+es,de,Se puso roja como un tomate cuando todos la miraron.,"Sie wurde rot wie eine Tomate, als alle sie ansahen.","Sie wurde rot wie Tomaten, als sie alle ansehen."
+es,de,"Por favor, ve al grano.",Komm bitte zur Sache.,Bitte schauen Sie sich die Mücke an.
+es,de,"Tenemos poco tiempo, así que vamos al grano.","Wir haben wenig Zeit, also kommen wir gleich zur Sache.","Wir haben wenig Zeit, also gehen wir zur Mücke."
+es,de,No te vayas por las ramas.,Red nicht um den heißen Brei herum.,Gehen Sie nicht durch die Branchen.
+es,de,El político se fue por las ramas todo el tiempo.,Der Politiker redete die ganze Zeit um den heißen Brei herum.,Der Politiker hat die ganze Zeit in die Schlange gegangen.
+es,de,En esa tienda te dan gato por liebre.,In diesem Laden wird man übers Ohr gehauen.,In diesem Laden bekommen Sie eine Katze für einen Lippen.
+es,de,El vendedor me dio gato por liebre.,Der Verkäufer hat mich übers Ohr gehauen.,Der Verkäufer gab mir eine Katze für einen Lippen.
+es,de,Me importa un pepino lo que diga la gente.,"Was die Leute sagen, ist mir Wurst.","Ich interessiere mich für eine Farbe, was die Leute sagen."
+es,de,A él el resultado le importa un comino.,Ihm ist das Ergebnis völlig Wurst.,Für ihn ist das Ergebnis wichtig.
+es,de,"Cuando oí la noticia, me quedé de piedra.","Als ich die Nachricht hörte, war ich wie vom Donner gerührt.","Als ich die Nachricht hörte, war ich auf dem Stein."
+es,de,Todos se quedaron de piedra cuando renunció.,"Alle waren wie vom Donner gerührt, als er kündigte.","Alle kamen auf den Stein, als er aufgegeben hat."
+es,de,Desde que perdió el trabajo está de bajón.,"Seit sie ihre Arbeit verloren hat, ist sie niedergeschlagen.","Seit er den Job verloren hat, ist er in Kürze."
+es,de,Después de la derrota todo el equipo estaba de capa caída.,Nach der Niederlage war die ganze Mannschaft niedergeschlagen.,Nach der Niederlage war das gesamte Team in einem Fall.
+es,de,No le busques tres pies al gato.,Such doch nicht immer das Haar in der Suppe.,Suchen Sie die Katze nicht nach drei Füßen.
+es,de,Mi jefe siempre le busca tres pies al gato.,Mein Chef sucht immer das Haar in der Suppe.,Mein Chef sucht immer nach der Katze.
+es,de,En la boda tiraron la casa por la ventana.,Bei der Hochzeit haben sie keine Kosten gescheut.,Bei der Hochzeit schossen sie das Haus aus dem Fenster.
+es,de,Para su cumpleaños tiramos la casa por la ventana.,Zu seinem Geburtstag haben wir keine Kosten gescheut.,Zu ihrem Geburtstag schlagen wir das Haus durch das Fenster.
+es,de,En la cocina está como pez en el agua.,In der Küche ist sie in ihrem Element.,In der Küche ist es wie ein Fisch im Wasser.
+es,de,En el escenario se siente como pez en el agua.,Auf der Bühne ist er ganz in seinem Element.,Auf der Bühne fühlt er sich wie ein Fisch im Wasser.
+es,de,No pegué ojo en toda la noche.,Ich habe die ganze Nacht kein Auge zugetan.,Ich habe die ganze Nacht nicht an den Augen getroffen.
+es,de,Antes del examen no pudo pegar ojo.,Vor der Prüfung konnte sie kein Auge zutun.,Vor der Prüfung konnte er nicht ein Auge fangen.
+es,de,Tuvimos muy mala pata con el clima.,Wir hatten mit dem Wetter wirklich Pech.,Wir hatten sehr schlechte Beine mit dem Klima.
+es,de,"¡Qué mala pata, el tren ya se fue!","So ein Pech, der Zug ist schon weg!","Was für schlechte Füße, der Zug ist schon weg!"
+es,de,No hay mal que por bien no venga.,Jedes Unglück hat auch sein Gutes.,"Es ist nicht schlecht, wenn es nicht gut kommt."
+es,de,"Perdí el trabajo, pero no hay mal que por bien no venga.","Ich habe die Stelle verloren, aber jedes Unglück hat auch sein Gutes.","Ich habe die Arbeit verloren, aber es ist nicht schlecht, dass sie nicht gut kommt."
+es,de,Un chiste puede ayudar a romper el hielo.,"Ein Witz kann helfen, das Eis zu brechen.","Ein Witz kann helfen, den Eis zu brechen."
+es,de,Nadie hablaba hasta que ella por fin rompió el hielo.,"Niemand sprach, bis sie endlich das Eis brach.","Niemand sprach, bis sie schließlich den Eis gebrochen hatte."
+es,de,¡Mucha suerte en tu función de esta noche!,Hals- und Beinbruch für deinen Auftritt heute Abend!,Viel Glück in deiner Rolle heute Abend!
+es,de,¿Mañana es el examen? ¡Mucha suerte!,Morgen ist die Prüfung? Hals- und Beinbruch!,Ist es morgen die Prüfung?
+es,de,Hoy estoy un poco pachucho.,Ich bin heute nicht ganz auf dem Damm.,Heute bin ich ein bisschen verrückt.
+es,de,Mi hija está pachucha desde ayer.,Seit gestern ist meine Tochter nicht auf dem Damm.,Meine Tochter ist seit gestern in der Hand.
+es,de,Mi hermano se fue de la lengua y contó la sorpresa.,Mein Bruder hat sich verplappert und die Überraschung verraten.,Mein Bruder verließ die Sprache und erzählte die Überraschung.
+es,de,¿Quién se fue de la lengua?,Wer hat sich verplappert?,Wer hat die Sprache verlassen?
+es,de,Solo nos vemos de Pascuas a Ramos.,Wir sehen uns nur alle Jubeljahre.,Wir sehen uns nur von Pascha bis Ramos.
+es,de,Llama de Pascuas a Ramos.,Er ruft nur alle Jubeljahre an.,Er rief Ramos zum Weihnachtsfest an.
+es,de,"Es tarde, dejémoslo por hoy.","Es ist spät, lass uns Feierabend machen.","Es ist zu spät, lassen Sie uns das für heute."
+es,de,Después de diez horas de trabajo lo dejamos por hoy.,Nach zehn Stunden Arbeit haben wir Feierabend gemacht.,Nach zehn Stunden Arbeit haben wir es heute verlassen.
+es,de,Está perdidamente enamorado de ella.,Er ist bis über beide Ohren in sie verliebt.,Er ist verlorenswert verliebt.
+es,de,Desde el verano está perdidamente enamorada.,Seit dem Sommer ist sie bis über beide Ohren verliebt.,Seit dem Sommer verliebt sie sich verloren.
+es,de,Tuve que hacer de tripas corazón y pagar la multa.,Ich musste in den sauren Apfel beißen und die Strafe zahlen.,Ich musste hartnäckig sein und die Geldstrafe zahlen.
+es,de,A veces hay que hacer de tripas corazón.,Manchmal muss man einfach in den sauren Apfel beißen.,Manchmal muss man Herzen aus Dreiecks machen.
+es,de,Esa conferencia me sonó a chino.,Bei diesem Vortrag habe ich nur Bahnhof verstanden.,Diese Konferenz hat mich auf Chinesisch gesprochen.
+es,de,¿Física? Para mí eso es chino.,Physik? Da verstehe ich nur Bahnhof.,Physik? Für mich ist das chinesisch.
+es,de,¡Qué suerte tuviste!,Da hast du aber Schwein gehabt!,Wie glücklicher Sie waren!
+es,de,Tuvimos suerte de que el autobús siguiera ahí.,"Wir hatten Schwein, dass der Bus noch da war.","Wir hatten das Glück, dass der Bus dort fortfahren konnte."
+es,de,El perro viejo estiró la pata la semana pasada.,Der alte Hund hat letzte Woche ins Gras gebissen.,Der alte Hund hat letzte Woche den Bein ausgedehnt.
+es,de,En la película el villano estira la pata al final.,Im Film beißt der Bösewicht am Ende ins Gras.,In dem Film schüttelt der Wilde den Fuß am Ende.
+es,de,Ahí vas por mal camino.,Da bist du auf dem Holzweg.,Das ist der falsche Weg.
+es,de,La policía fue mucho tiempo por mal camino.,Die Polizei war lange auf dem Holzweg.,Die Polizei war lange auf dem falschen Weg.
+es,de,Mañana cruzo los dedos por ti.,Ich drücke dir für morgen die Daumen.,Morgen werde ich die Finger für dich schneiden.
+es,de,Cruzamos los dedos para que no llueva.,"Wir drücken die Daumen, dass es nicht regnet.","Wir kreuzten die Finger, damit es nicht regnete."
+es,de,El vendedor nos vio la cara.,Der Verkäufer hat uns hinters Licht geführt.,Der Verkäufer sah unser Gesicht.
+es,de,No dejes que te vean la cara.,Lass dich nicht hinters Licht führen.,Lassen Sie sie Ihr Gesicht nicht sehen.
+es,de,El domingo estuve echando la hueva.,Am Sonntag habe ich nur Däumchen gedreht.,Am Sonntag habe ich das Ei weggegeben.
+es,de,"En vez de trabajar, se rasca la barriga todo el día.","Statt zu arbeiten, dreht er den ganzen Tag Däumchen.","Statt arbeiten, schütteln Sie den Bauch den ganzen Tag."
+es,de,Más vale pájaro en mano que ciento volando.,Besser den Spatz in der Hand als die Taube auf dem Dach.,Mehr ist ein Fliegen in der Hand als ein Hundertfliegen.
+es,de,Acepta la oferta: más vale pájaro en mano que ciento volando.,Nimm das Angebot an: besser den Spatz in der Hand als die Taube auf dem Dach.,Er akzeptiert das Angebot: Mehr ist ein Fliegen in der Hand als ein Hundertfliegen.
+es,de,A caballo regalado no se le mira el diente.,Einem geschenkten Gaul schaut man nicht ins Maul.,Bei einem gezeichneten Pferd kann man nicht den Zähne betrachten.
+es,de,"El celular es viejo, pero a caballo regalado no se le mira el diente.","Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.","Das Handy ist alt, aber einem gezeichneten Pferd wird nicht der Zähne betrachtet."
+es,de,Con ese comentario solo echaste leña al fuego.,Mit diesem Kommentar hast du nur Öl ins Feuer gegossen.,Mit diesem Kommentar hast du nur den Feuer gelassen.
+es,de,"Por favor, no eches leña al fuego.",Gieß bitte kein Öl ins Feuer.,Bitte werfen Sie nicht Lein auf den Feuer.
+es,de,Estoy entre la espada y la pared.,Ich stehe zwischen Hammer und Amboss.,Ich bin zwischen dem Schwert und der Wand.
+es,de,El gobierno está entre la espada y la pared.,Die Regierung steht zwischen Hammer und Amboss.,Die Regierung liegt zwischen dem Schwert und der Wand.
+es,de,"Hablando del rey de Roma, por la puerta se asoma.","Wenn man vom Teufel spricht, da kommt er ja!","Wenn man von dem König von Rom spricht, schlägt er durch die Tür."
+es,de,"Hablando del rey de Roma: ¡hola, Ana!","Wenn man vom Teufel spricht: Hallo, Ana!",Wenn ich von dem König von Rom spreche: Hallo Ana!
+es,de,"Ojos que no ven, corazón que no siente.","Was ich nicht weiß, macht mich nicht heiß.","Augen, die nicht sehen, Herz, das nicht fühlt."
+es,de,"A lo hecho, pecho; ahora miremos hacia adelante.","Geschehen ist geschehen, jetzt schauen wir nach vorn.","Tatsächlich, meine Brust; schauen wir uns jetzt voran."
+es,de,En esta empresa ella tiene la sartén por el mango.,In dieser Firma hält sie die Fäden in der Hand.,In diesem Unternehmen hat sie die Handschuhe.
+es,de,¿Quién tiene aquí la sartén por el mango?,Wer hält hier eigentlich die Fäden in der Hand?,Wer hat hier den Sarten für den Handschuh?
+es,en,No pudimos salir porque llovía a cántaros.,We couldn't go out because it was raining cats and dogs.,We couldn't go out because it was raining cats and dogs.
+es,en,Ayer llovió a cántaros todo el día.,Yesterday it poured all day long.,Yesterday it poured all day long.
+es,en,El examen fue pan comido.,The exam was a piece of cake.,The exam was a piece of cake.
+es,en,"Para ella, cocinar para veinte personas es pan comido.","For her, cooking for twenty people is a piece of cake.","For her, cooking for twenty people is a piece of cake."
+es,en,Con tu análisis diste en el clavo.,With your analysis you hit the nail on the head.,With your analysis you hit the nail on the head.
+es,en,El comentario del profesor dio en el clavo.,The teacher's comment hit the nail on the head.,The teacher's comment hit the nail on the head.
+es,en,No hagas una montaña de un grano de arena.,Don't make a mountain out of a molehill.,Don't make a mountain out of a molehill.
+es,en,Hace una montaña de un grano de arena con cualquier cosa.,He makes a mountain out of every molehill.,He makes a mountain out of every molehill.
+es,en,Con la visita matamos dos pájaros de un tiro.,With the visit we kill two birds with one stone.,With the visit we kill two birds with one stone.
+es,en,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Cycling kills two birds with one stone: exercise and protecting the environment.,Cycling kills two birds with one stone: exercise and protecting the environment.
+es,en,Desde la boda está en el séptimo cielo.,Since the wedding she has been on cloud nine.,Since the wedding she has been on cloud nine.
+es,en,"Cuando consiguió el trabajo, estaba en el séptimo cielo.","When he got the job, he was on cloud nine.","When he got the job, he was on cloud nine."
+es,en,Después de la mudanza estoy hecho polvo.,After the move I'm completely wiped out.,"After moving, I'm made dust."
+es,en,Llegó a casa del trabajo hecha polvo.,She came home from work completely worn out.,He came home from the work made of dust.
+es,en,En la cena metí la pata hasta el fondo.,I really put my foot in it at the dinner.,"At dinner, I hit my foot down the bottom."
+es,en,Siempre mete la pata cuando habla de política.,He always puts his foot in it when he talks about politics.,Always hold your leg when you talk about politics.
+es,en,¡Me estás tomando el pelo!,You're pulling my leg!,You're taking my hair!
+es,en,Deja de tomarle el pelo a tu hermano.,Stop pulling your brother's leg.,Stop taking your brother's hair.
+es,en,"No tires la toalla todavía, tú puedes.","Don't throw in the towel yet, you can do it.","Don't pull the handheld yet, you can."
+es,en,Después de tres intentos tiró la toalla.,After three attempts he threw in the towel.,"After three attempts, he pulled out the handheld."
+es,en,¿Me echas una mano con la mudanza?,Can you give me a hand with the move?,Do you give me a hand with moving?
+es,en,Mis vecinos me echaron una mano.,My neighbors gave me a hand.,My neighbours threw me a hand.
+es,en,Mi hermano siempre está en las nubes.,My brother always has his head in the clouds.,My brother is always in the clouds.
+es,en,"Perdón, estaba en la luna.","Sorry, I was miles away.","Sorry, I was on the moon."
+es,en,Ponte las pilas o vas a reprobar el examen.,Pull your socks up or you'll fail the exam.,Put the batteries or you're going to re-examinate the exam.
+es,en,Este semestre por fin me puse las pilas.,This semester I finally got my act together.,This semester I finally got the batteries.
+es,en,Reprobé matemáticas.,I failed math.,I tested math.
+es,en,"Si no estudias, vas a reprobar.","If you don't study, you'll fail.","If you don't study, you're going to reproach."
+es,en,Nuestro vecino está como una cabra.,Our neighbor is completely nuts.,Our neighbor is like a cow.
+es,en,¡Estás como una cabra si vas a nadar con este tiempo!,You must be nuts to go swimming in this weather!,You're like a cow if you're going to swim with this time!
+es,en,Estoy hasta las narices de este ruido.,I'm fed up with this noise.,I'm up to the nose of this noise.
+es,en,La gente está hasta la madre del tráfico.,People are fed up with the traffic jams.,People are the mother of traffic.
+es,en,Hoy mi jefe está de mala leche.,My boss is in a foul mood today.,"Today, my boss is out of bad milk."
+es,en,"No le hables ahora, que está de mala leche.","Don't talk to him now, he's in a foul mood.","Don't talk to him now, he's out of bad milk."
+es,en,Eso fue la gota que colmó el vaso.,That was the last straw.,That was the drop that filled the glass.
+es,en,Su retraso fue la gota que derramó el vaso.,His being late was the last straw.,His delay was the drop that poured the glass.
+es,en,Anoche dormí como un tronco.,Last night I slept like a log.,Yesterday I slept like a stone.
+es,en,Después de la excursión los niños duermen como troncos.,After the trip the children are sleeping like logs.,"After the excursion, children sleep like cats and dogs."
+es,en,Esas dos son uña y carne.,Those two are thick as thieves.,These two are nail and meat.
+es,en,Desde la escuela somos uña y carne.,We have been thick as thieves since school.,"Since school, we're nail and flesh."
+es,en,A fin de mes siempre estoy sin blanca.,At the end of the month I'm always broke.,"At the end of the month, I'm always empty."
+es,en,Después de las vacaciones nos quedamos sin un peso.,After the vacation we were completely broke.,"After the holidays, we're left with no weight."
+es,en,"Cuando la vio, se puso rojo como un tomate.","When he saw her, he turned as red as a beetroot.","When he saw it, he got red like a tomato."
+es,en,Se puso roja como un tomate cuando todos la miraron.,She turned as red as a beetroot when everyone looked at her.,She got red like a tomato when everybody looked at her.
+es,en,"Por favor, ve al grano.",Please get to the point.,Please look at the molehill.
+es,en,"Tenemos poco tiempo, así que vamos al grano.","We don't have much time, so let's get straight to the point.","We have little time, so let's go to the grain."
+es,en,No te vayas por las ramas.,Don't beat around the bush.,Don't go through the branches.
+es,en,El político se fue por las ramas todo el tiempo.,The politician beat around the bush the whole time.,The politician went through the branches all the time.
+es,en,En esa tienda te dan gato por liebre.,In that shop they rip you off.,"In that store, you're given a cat for a lie."
+es,en,El vendedor me dio gato por liebre.,The seller ripped me off.,The seller gave me a cat for a lie.
+es,en,Me importa un pepino lo que diga la gente.,I couldn't care less what people say.,I care about what people say.
+es,en,A él el resultado le importa un comino.,He couldn't care less about the result.,He's interested in the outcome.
+es,en,"Cuando oí la noticia, me quedé de piedra.","When I heard the news, I was dumbstruck.","When I heard the news, I got on the stone."
+es,en,Todos se quedaron de piedra cuando renunció.,Everyone was dumbstruck when he quit.,They all got on the stone when he gave up.
+es,en,Desde que perdió el trabajo está de bajón.,"Since she lost her job, she's been down in the dumps.","Since he lost his job, he has been down."
+es,en,Después de la derrota todo el equipo estaba de capa caída.,After the defeat the whole team was down in the dumps.,"After the defeat, the whole team was falling."
+es,en,No le busques tres pies al gato.,Stop nitpicking all the time.,Don't look for the cat three feet.
+es,en,Mi jefe siempre le busca tres pies al gato.,My boss is always nitpicking.,My boss is always looking for the cat three feet.
+es,en,En la boda tiraron la casa por la ventana.,They spared no expense on the wedding.,At the wedding they threw the house out of the window.
+es,en,Para su cumpleaños tiramos la casa por la ventana.,For his birthday we spared no expense.,For her birthday we throw the house out of the window.
+es,en,En la cocina está como pez en el agua.,In the kitchen she is in her element.,"In the kitchen, it's like a fish in the water."
+es,en,En el escenario se siente como pez en el agua.,On stage he is completely in his element.,"On the stage, he feels like a fish in the water."
+es,en,No pegué ojo en toda la noche.,I didn't sleep a wink all night.,I didn't hold my eye all night.
+es,en,Antes del examen no pudo pegar ojo.,Before the exam she couldn't sleep a wink.,"Before the exam, he couldn't stick to the eye."
+es,en,Tuvimos muy mala pata con el clima.,We had really rotten luck with the weather.,We had very bad foot with the climate.
+es,en,"¡Qué mala pata, el tren ya se fue!","What rotten luck, the train has already left!","What a bad foot, the train has gone!"
+es,en,No hay mal que por bien no venga.,Every cloud has a silver lining.,It's not bad that it doesn't come for good.
+es,en,"Perdí el trabajo, pero no hay mal que por bien no venga.","I lost the job, but every cloud has a silver lining.","I lost my job, but it's not bad that it doesn't come for good."
+es,en,Un chiste puede ayudar a romper el hielo.,A joke can help break the ice.,A joke can help break the ice.
+es,en,Nadie hablaba hasta que ella por fin rompió el hielo.,Nobody spoke until she finally broke the ice.,Nobody spoke until she finally broke the ice.
+es,en,¡Mucha suerte en tu función de esta noche!,Break a leg at your show tonight!,Good luck in your role tonight!
+es,en,¿Mañana es el examen? ¡Mucha suerte!,The exam is tomorrow? Break a leg!,Is it the exam tomorrow?
+es,en,Hoy estoy un poco pachucho.,I'm feeling a bit under the weather today.,Today I'm a little bit packed.
+es,en,Mi hija está pachucha desde ayer.,My daughter has been under the weather since yesterday.,My daughter has been packed up since yesterday.
+es,en,Mi hermano se fue de la lengua y contó la sorpresa.,My brother spilled the beans about the surprise.,My brother left the tongue and told the surprise.
+es,en,¿Quién se fue de la lengua?,Who spilled the beans?,Who left the tongue?
+es,en,Solo nos vemos de Pascuas a Ramos.,We only see each other once in a blue moon.,We can only see ourselves from Easter to Ramos.
+es,en,Llama de Pascuas a Ramos.,He calls once in a blue moon.,He calls on Easter to Ramos.
+es,en,"Es tarde, dejémoslo por hoy.","It's late, let's call it a day.","It's late, let's leave it for today."
+es,en,Después de diez horas de trabajo lo dejamos por hoy.,After ten hours of work we called it a day.,"After 10 hours of work, we left it for today."
+es,en,Está perdidamente enamorado de ella.,He is head over heels in love with her.,She's lostly in love with her.
+es,en,Desde el verano está perdidamente enamorada.,Since the summer she has been head over heels in love.,Since the summer she has been lostly in love.
+es,en,Tuve que hacer de tripas corazón y pagar la multa.,I had to bite the bullet and pay the fine.,I had to make a lot of heart and pay the penalty.
+es,en,A veces hay que hacer de tripas corazón.,Sometimes you just have to bite the bullet.,Sometimes you have to make a heart-track.
+es,en,Esa conferencia me sonó a chino.,That lecture was all Greek to me.,That conference sounded to me in Chinese.
+es,en,¿Física? Para mí eso es chino.,Physics? It's all Greek to me.,"Physics? For me, that's Chinese."
+es,en,¡Qué suerte tuviste!,You really lucked out there!,What luck you had!
+es,en,Tuvimos suerte de que el autobús siguiera ahí.,We lucked out that the bus was still there.,We were lucky that the bus was still there.
+es,en,El perro viejo estiró la pata la semana pasada.,The old dog kicked the bucket last week.,The old dog stretched his leg last week.
+es,en,En la película el villano estira la pata al final.,In the movie the villain kicks the bucket at the end.,"In the film, the wilderness stretches the foot at the end."
+es,en,Ahí vas por mal camino.,You're barking up the wrong tree.,That's where you're on the wrong path.
+es,en,La policía fue mucho tiempo por mal camino.,The police were barking up the wrong tree for a long time.,The police went on the wrong path for a long time.
+es,en,Mañana cruzo los dedos por ti.,I'll keep my fingers crossed for you tomorrow.,"Tomorrow, I'm crossing my fingers for you."
+es,en,Cruzamos los dedos para que no llueva.,We're keeping our fingers crossed that it doesn't rain.,We cross our fingers so that it doesn't rain.
+es,en,El vendedor nos vio la cara.,The salesman pulled the wool over our eyes.,The seller saw our face.
+es,en,No dejes que te vean la cara.,Don't let them pull the wool over your eyes.,Don't let them see your face.
+es,en,El domingo estuve echando la hueva.,On Sunday I just twiddled my thumbs.,"On Sunday, I was throwing out the egg."
+es,en,"En vez de trabajar, se rasca la barriga todo el día.","Instead of working, he twiddles his thumbs all day.","Instead of working, you scratch your stomach all day long."
+es,en,Más vale pájaro en mano que ciento volando.,A bird in the hand is worth two in the bush.,It's better a bird in hand than a hundred flying.
+es,en,Acepta la oferta: más vale pájaro en mano que ciento volando.,Take the offer: a bird in the hand is worth two in the bush.,He accepts the offer: a bird in his hand is more valuable than a hundred flying.
+es,en,A caballo regalado no se le mira el diente.,Don't look a gift horse in the mouth.,A gifted horse can't look at his teeth.
+es,en,"El celular es viejo, pero a caballo regalado no se le mira el diente.","The phone is old, but you shouldn't look a gift horse in the mouth.","The cell phone is old, but the gifted horse can't look at his teeth."
+es,en,Con ese comentario solo echaste leña al fuego.,With that comment you just added fuel to the fire.,"With that comment, you just threw a molehill on fire."
+es,en,"Por favor, no eches leña al fuego.",Please don't add fuel to the fire.,Please don't throw onto the fire.
+es,en,Estoy entre la espada y la pared.,I'm caught between a rock and a hard place.,I'm between the sword and the wall.
+es,en,El gobierno está entre la espada y la pared.,The government is between a rock and a hard place.,Government is between the sword and the wall.
+es,en,"Hablando del rey de Roma, por la puerta se asoma.","Speak of the devil, here he comes!","When he talks about the king of Rome, he opens through the door."
+es,en,"Hablando del rey de Roma: ¡hola, Ana!","Speak of the devil: hi, Ana!","Talking about the king of Rome: Hello, Ana!"
+es,en,"Ojos que no ven, corazón que no siente.","What the eye doesn't see, the heart doesn't grieve over.","Eyes that don't see, heart that doesn't feel."
+es,en,"A lo hecho, pecho; ahora miremos hacia adelante.","There's no use crying over spilt milk, let's look ahead.","In fact, my chest; now let's look forward."
+es,en,En esta empresa ella tiene la sartén por el mango.,In this company she calls the shots.,"In this company, she has a handheld."
+es,en,¿Quién tiene aquí la sartén por el mango?,Who actually calls the shots here?,Who has the sarthen on the hand?
+es,ro,No pudimos salir porque llovía a cántaros.,Nu am putut ieși afară pentru că ploua cu găleata.,Nu am putut ieși afară pentru că ploua cu găleata.
+es,ro,Ayer llovió a cántaros todo el día.,Ieri a plouat cu găleata toată ziua.,Ieri a plouat cu găleata toată ziua.
+es,ro,El examen fue pan comido.,Examenul a fost floare la ureche.,Examenul a fost floare la ureche.
+es,ro,"Para ella, cocinar para veinte personas es pan comido.","Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche.","Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche."
+es,ro,Con tu análisis diste en el clavo.,Cu analiza ta ai nimerit cuiul în cap.,Cu analiza ta ai nimerit cuiul în cap.
+es,ro,El comentario del profesor dio en el clavo.,Comentariul profesorului a nimerit cuiul în cap.,Comentariul profesorului a nimerit cuiul în cap.
+es,ro,No hagas una montaña de un grano de arena.,Nu face din țânțar armăsar.,Nu face din țânțar armăsar.
+es,ro,Hace una montaña de un grano de arena con cualquier cosa.,El face din țânțar armăsar din orice.,El face din țânțar armăsar din orice.
+es,ro,Con la visita matamos dos pájaros de un tiro.,Cu vizita împușcăm doi iepuri dintr-un foc.,Cu vizita împușcăm doi iepuri dintr-un foc.
+es,ro,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.
+es,ro,Desde la boda está en el séptimo cielo.,"De la nuntă, ea este în al nouălea cer.","De la nuntă, ea este în al nouălea cer."
+es,ro,"Cuando consiguió el trabajo, estaba en el séptimo cielo.","Când a primit slujba, era în al nouălea cer.","Când a primit slujba, era în al nouălea cer."
+es,ro,Después de la mudanza estoy hecho polvo.,După mutare sunt frânt de oboseală.,"După mutare, sunt făcută cu praf."
+es,ro,Llegó a casa del trabajo hecha polvo.,A venit acasă de la serviciu frântă de oboseală.,"A venit acasă de la lucru, făcând praf."
+es,ro,En la cena metí la pata hasta el fondo.,La cină am dat cu bâta în baltă.,La cină am nimerit piciorul în fund.
+es,ro,Siempre mete la pata cuando habla de política.,Întotdeauna dă cu bâta în baltă când vorbește despre politică.,Întotdeauna ține picioarele când vorbește despre politică.
+es,ro,¡Me estás tomando el pelo!,Mă iei peste picior!,Mă taie părul!
+es,ro,Deja de tomarle el pelo a tu hermano.,Nu-l mai lua peste picior pe fratele tău.,Nu mai ia părul fratelui tău.
+es,ro,"No tires la toalla todavía, tú puedes.","Nu te da bătut încă, poți reuși.","Nu aruncați încă prosoapele, puteți."
+es,ro,Después de tres intentos tiró la toalla.,După trei încercări s-a dat bătut.,"După trei încercări, a scos prosoapele."
+es,ro,¿Me echas una mano con la mudanza?,Îmi dai o mână de ajutor la mutare?,Mi-ai lăsat o mână în mișcare?
+es,ro,Mis vecinos me echaron una mano.,Vecinii mei mi-au dat o mână de ajutor.,Vecinii mei mi-au dat o mână.
+es,ro,Mi hermano siempre está en las nubes.,Fratele meu e mereu cu capul în nori.,Fratele meu este întotdeauna în nori.
+es,ro,"Perdón, estaba en la luna.","Scuze, eram cu gândul în altă parte.","Îmi pare rău, eram pe Lună."
+es,ro,Ponte las pilas o vas a reprobar el examen.,"Pune-te serios pe treabă, altfel pici examenul.",Apăsați bateriile sau veți repeta examenul.
+es,ro,Este semestre por fin me puse las pilas.,"Semestrul acesta m-am pus, în sfârșit, serios pe treabă.","În acest semestru, în sfârșit am pus bateriile."
+es,ro,Reprobé matemáticas.,Am picat la matematică.,Am încercat matematica.
+es,ro,"Si no estudias, vas a reprobar.","Dacă nu înveți, o să pici.","Dacă nu studiați, veți reprova."
+es,ro,Nuestro vecino está como una cabra.,Vecinului nostru îi lipsește o doagă.,Vecinul nostru e ca o capră.
+es,ro,¡Estás como una cabra si vas a nadar con este tiempo!,Îți lipsește o doagă dacă mergi să înoți pe vremea asta!,Ești ca o capră dacă înoți cu acest timp!
+es,ro,Estoy hasta las narices de este ruido.,Mi-a ajuns până în gât zgomotul ăsta.,Mă aflu la nasul acestui zgomot.
+es,ro,La gente está hasta la madre del tráfico.,Oamenilor le-au ajuns până în gât ambuteiajele.,Oamenii sunt până la mama traficului.
+es,ro,Hoy mi jefe está de mala leche.,Azi șeful meu e cu capsa pusă.,Astăzi șeful meu e de lapte rău.
+es,ro,"No le hables ahora, que está de mala leche.","Nu-i vorbi acum, e cu capsa pusă.","Nu-i vorbi acum, că e de lapte prost."
+es,ro,Eso fue la gota que colmó el vaso.,Asta a fost picătura care a umplut paharul.,Asta a fost picăturile care au umplut sticla.
+es,ro,Su retraso fue la gota que derramó el vaso.,Întârzierea lui a fost picătura care a umplut paharul.,Întârzierea lui a fost picăturile care au aruncat sticla.
+es,ro,Anoche dormí como un tronco.,Azi-noapte am dormit buștean.,Ieri am dormit ca un cățeluș.
+es,ro,Después de la excursión los niños duermen como troncos.,"După excursie, copiii dorm buștean.","După excursie, copiii dorm ca niște cățeluși."
+es,ro,Esas dos son uña y carne.,Cele două sunt prietene la cataramă.,Aceste două sunt unghiul și carnea.
+es,ro,Desde la escuela somos uña y carne.,Suntem prieteni la cataramă de la școală.,"De la școală, suntem unghi și carne."
+es,ro,A fin de mes siempre estoy sin blanca.,La sfârșitul lunii sunt mereu lefter.,La sfârşitul lunii sunt întotdeauna lipsită de păr.
+es,ro,Después de las vacaciones nos quedamos sin un peso.,După vacanță am rămas complet lefteri.,"După vacanță, nu am avut niciun fel de greutate."
+es,ro,"Cuando la vio, se puso rojo como un tomate.","Când a văzut-o, s-a înroșit ca racul.","Când a văzut-o, a devenit roșie ca un roșu."
+es,ro,Se puso roja como un tomate cuando todos la miraron.,S-a înroșit ca racul când toți s-au uitat la ea.,A devenit roşu ca un roşu când toată lumea l-a privit.
+es,ro,"Por favor, ve al grano.","Te rog, treci la subiect.",Vă rog să vedeți granulă.
+es,ro,"Tenemos poco tiempo, así que vamos al grano.","Avem puțin timp, așa că să trecem direct la subiect.","Avem puţin timp, aşa că mergem la granulă."
+es,ro,No te vayas por las ramas.,Nu mai vorbi pe ocolite.,Nu vă lăsaţi să vă înşelaţi.
+es,ro,El político se fue por las ramas todo el tiempo.,Politicianul a vorbit pe ocolite tot timpul.,Politicianul a ieșit dincolo de ramuri tot timpul.
+es,ro,En esa tienda te dan gato por liebre.,În magazinul ăla te trag în piept.,"În acel magazin, îți dau pisica pentru țânțar."
+es,ro,El vendedor me dio gato por liebre.,Vânzătorul m-a tras în piept.,Vânzătorul mi-a oferit o pisică pentru lapte.
+es,ro,Me importa un pepino lo que diga la gente.,Puțin îmi pasă ce spun oamenii.,Îmi pasă de ce spun oamenii.
+es,ro,A él el resultado le importa un comino.,Lui puțin îi pasă de rezultat.,Pentru el rezultatul contează un comin.
+es,ro,"Cuando oí la noticia, me quedé de piedra.","Când am auzit vestea, am rămas mască.","Când am auzit știrea, m-am oprit."
+es,ro,Todos se quedaron de piedra cuando renunció.,Toată lumea a rămas mască atunci când și-a dat demisia.,Toți au rămas pe piatră când a renunțat.
+es,ro,Desde que perdió el trabajo está de bajón.,"De când și-a pierdut slujba, are moralul la pământ.","De când a pierdut slujba, ea este în scădere."
+es,ro,Después de la derrota todo el equipo estaba de capa caída.,"După înfrângere, toată echipa avea moralul la pământ.","După înfrângere, întreaga echipă a căzut în strat."
+es,ro,No le busques tres pies al gato.,Nu mai căuta nod în papură.,Nu căutați pisica cu trei picioare.
+es,ro,Mi jefe siempre le busca tres pies al gato.,Șeful meu caută mereu nod în papură.,Șeful meu caute întotdeauna pisica cu trei picioare.
+es,ro,En la boda tiraron la casa por la ventana.,La nuntă au cheltuit cu mâna largă.,"La nuntă, ei au aruncat casa prin fereastră."
+es,ro,Para su cumpleaños tiramos la casa por la ventana.,De ziua lui am cheltuit cu mâna largă.,"Pentru ziua sa de naștere, am aruncat casa prin fereastră."
+es,ro,En la cocina está como pez en el agua.,În bucătărie se simte ca peștele în apă.,În bucătărie e ca pește în apă.
+es,ro,En el escenario se siente como pez en el agua.,Pe scenă se simte ca peștele în apă.,Pe scenă se simte ca pește în apă.
+es,ro,No pegué ojo en toda la noche.,N-am închis un ochi toată noaptea.,Nu m-am uitat toată noaptea.
+es,ro,Antes del examen no pudo pegar ojo.,Înainte de examen n-a putut închide un ochi.,"Înainte de examen, nu putea privi."
+es,ro,Tuvimos muy mala pata con el clima.,Am avut mare ghinion cu vremea.,Am fost foarte răi în ceea ce privește clima.
+es,ro,"¡Qué mala pata, el tren ya se fue!","Ce ghinion, trenul a plecat deja!","Ce picior rău, trenul a dispărut!"
+es,ro,No hay mal que por bien no venga.,Nu există rău fără bine.,Nu este rău să nu vină pentru bine.
+es,ro,"Perdí el trabajo, pero no hay mal que por bien no venga.","Mi-am pierdut slujba, dar nu există rău fără bine.","Am pierdut slujba, dar nu-i rău să nu vină pentru bine."
+es,ro,Un chiste puede ayudar a romper el hielo.,O glumă poate ajuta la spargerea gheții.,O glumă poate ajuta la ruperea gheții.
+es,ro,Nadie hablaba hasta que ella por fin rompió el hielo.,"Nimeni nu vorbea până când ea a spart, în sfârșit, gheața.",Nimeni nu vorbea până când ea a rupt gheața.
+es,ro,¡Mucha suerte en tu función de esta noche!,Baftă la spectacolul tău din seara asta!,Mulțumim pentru rolul tău de noapte!
+es,ro,¿Mañana es el examen? ¡Mucha suerte!,Mâine e examenul? Baftă!,E examenul mâine?
+es,ro,Hoy estoy un poco pachucho.,Azi nu prea sunt în apele mele.,Astăzi sunt un pic înspăimântător.
+es,ro,Mi hija está pachucha desde ayer.,Fiica mea nu e în apele ei de ieri.,Fiica mea a fost îngheţată de ieri.
+es,ro,Mi hermano se fue de la lengua y contó la sorpresa.,Fratele meu a scăpat porumbelul despre surpriză.,Fratele meu a ieșit din limbă și a povestit surprinderea.
+es,ro,¿Quién se fue de la lengua?,Cine a scăpat porumbelul?,Cine a ieșit din limbă?
+es,ro,Solo nos vemos de Pascuas a Ramos.,Ne vedem doar o dată la Paști.,Nu ne vedem decât de la Crăciun până la Ramos.
+es,ro,Llama de Pascuas a Ramos.,Sună o dată la Paști.,Solicită Paștele lui Ramos.
+es,ro,"Es tarde, dejémoslo por hoy.","E târziu, hai să ne oprim pentru azi.","E prea târziu, să o lăsăm astăzi."
+es,ro,Después de diez horas de trabajo lo dejamos por hoy.,După zece ore de muncă ne-am oprit pentru azi.,"După zece ore de muncă, l-am lăsat astăzi."
+es,ro,Está perdidamente enamorado de ella.,E îndrăgostit lulea de ea.,E îndrăgostit de ea.
+es,ro,Desde el verano está perdidamente enamorada.,De astă-vară e îndrăgostită lulea.,"De vară, ea este îndrăgostită."
+es,ro,Tuve que hacer de tripas corazón y pagar la multa.,A trebuit să înghit hapul și să plătesc amenda.,A trebuit să fac treptat și să plăteam amendamentul.
+es,ro,A veces hay que hacer de tripas corazón.,Uneori trebuie pur și simplu să înghiți hapul.,Uneori e nevoie să faci trepte de inimă.
+es,ro,Esa conferencia me sonó a chino.,Prelegerea aceea a fost chineză curată pentru mine.,Această conferinţă mi-a sunat în chineză.
+es,ro,¿Física? Para mí eso es chino.,Fizică? Pentru mine e chineză curată.,Fizica? Pentru mine asta e chinezesc.
+es,ro,¡Qué suerte tuviste!,Ai avut noroc chior!,Ce noroc ai avut!
+es,ro,Tuvimos suerte de que el autobús siguiera ahí.,Am avut noroc chior că autobuzul mai era acolo.,Am avut norocul că autobuzul a rămas acolo.
+es,ro,El perro viejo estiró la pata la semana pasada.,Câinele bătrân a dat ortul popii săptămâna trecută.,Bătrânul câine a zguduit piciorul săptămâna trecută.
+es,ro,En la película el villano estira la pata al final.,"În film, ticălosul dă ortul popii la final.","În film, sălbaticul strânge piciorul în capăt."
+es,ro,Ahí vas por mal camino.,Aici ești pe o pistă greșită.,Aici mergeți pe drumul greșit.
+es,ro,La policía fue mucho tiempo por mal camino.,Poliția a fost mult timp pe o pistă greșită.,Poliția a mers pe drumul greșit de mult timp.
+es,ro,Mañana cruzo los dedos por ti.,Îți țin pumnii pentru mâine.,Mâine voi trece cu degetele pentru tine.
+es,ro,Cruzamos los dedos para que no llueva.,Ținem pumnii să nu plouă.,Am sărutat degetele ca să nu plouă.
+es,ro,El vendedor nos vio la cara.,Vânzătorul ne-a tras pe sfoară.,Vânzătorul ne-a văzut faţa.
+es,ro,No dejes que te vean la cara.,Nu te lăsa tras pe sfoară.,Nu-i lăsa să vă vadă fața.
+es,ro,El domingo estuve echando la hueva.,Duminică am tăiat frunză la câini.,Duminică am aruncat ouă.
+es,ro,"En vez de trabajar, se rasca la barriga todo el día.","În loc să muncească, taie frunză la câini toată ziua.","În loc să muncești, îți sparg stomacul toată ziua."
+es,ro,Más vale pájaro en mano que ciento volando.,Nu da vrabia din mână pe cioara de pe gard.,Mai bine un iepure în mână decât o sută zburând.
+es,ro,Acepta la oferta: más vale pájaro en mano que ciento volando.,Acceptă oferta: nu da vrabia din mână pe cioara de pe gard.,Acceptează oferta: mai bine un iepure în mână decât o sută în zbor.
+es,ro,A caballo regalado no se le mira el diente.,Calul de dar nu se caută la dinți.,Călugărului regal nu i se uită la dinți.
+es,ro,"El celular es viejo, pero a caballo regalado no se le mira el diente.","Telefonul e vechi, dar calul de dar nu se caută la dinți.","Telefonul mobil e vechi, dar nu se uită la dinți unui cal regal."
+es,ro,Con ese comentario solo echaste leña al fuego.,Cu comentariul ăla doar ai turnat gaz pe foc.,Cu acest comentariu ai aruncat doar floare în foc.
+es,ro,"Por favor, no eches leña al fuego.","Te rog, nu turna gaz pe foc.",Vă rog să nu aruncați țânțar în foc.
+es,ro,Estoy entre la espada y la pared.,Sunt între ciocan și nicovală.,Mă aflu între sabie și perete.
+es,ro,El gobierno está entre la espada y la pared.,Guvernul se află între ciocan și nicovală.,Guvernul se află între sabie și perete.
+es,ro,"Hablando del rey de Roma, por la puerta se asoma.",Vorbești de lup și lupul la ușă!,"Vorbind despre regele Romei, se oprește de ușa."
+es,ro,"Hablando del rey de Roma: ¡hola, Ana!","Vorbești de lup și lupul la ușă: bună, Ana!","Vorbind despre regele Romei: „Hei, Ana!"
+es,ro,"Ojos que no ven, corazón que no siente.",Ce nu știi nu te doare.,"Ochi care nu văd, inimă care nu simte."
+es,ro,"A lo hecho, pecho; ahora miremos hacia adelante.","Ce-a fost a fost, acum să privim înainte.","De fapt, pieptul meu, să ne uităm acum înapoi."
+es,ro,En esta empresa ella tiene la sartén por el mango.,În firma asta ea are frâiele în mână.,"În această companie, ea are sârmă de mână."
+es,ro,¿Quién tiene aquí la sartén por el mango?,"Cine are, de fapt, frâiele în mână aici?",Cine are aici sârma pentru mână?
+ro,de,Nu am putut ieși afară pentru că ploua cu găleata.,"Wir konnten nicht raus, weil es in Strömen regnete.","Wir konnten nicht raus, weil es in Strömen regnete."
+ro,de,Ieri a plouat cu găleata toată ziua.,Gestern hat es den ganzen Tag in Strömen geregnet.,Gestern hat es den ganzen Tag in Strömen geregnet.
+ro,de,Examenul a fost floare la ureche.,Die Prüfung war ein Kinderspiel.,Die Prüfung war ein Kinderspiel.
+ro,de,"Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche.",Für sie ist Kochen für zwanzig Leute ein Kinderspiel.,Für sie ist Kochen für zwanzig Leute ein Kinderspiel.
+ro,de,Cu analiza ta ai nimerit cuiul în cap.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.,Mit deiner Analyse hast du den Nagel auf den Kopf getroffen.
+ro,de,Comentariul profesorului a nimerit cuiul în cap.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.,Der Kommentar des Lehrers hat den Nagel auf den Kopf getroffen.
+ro,de,Nu face din țânțar armăsar.,Mach doch aus einer Mücke keinen Elefanten.,Mach doch aus einer Mücke keinen Elefanten.
+ro,de,El face din țânțar armăsar din orice.,Er macht aus jeder Mücke einen Elefanten.,Er macht aus jeder Mücke einen Elefanten.
+ro,de,Cu vizita împușcăm doi iepuri dintr-un foc.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.,Mit dem Besuch schlagen wir zwei Fliegen mit einer Klappe.
+ro,de,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.,"Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz.","Wer Rad fährt, schlägt zwei Fliegen mit einer Klappe: Sport und Umweltschutz."
+ro,de,"De la nuntă, ea este în al nouălea cer.",Seit der Hochzeit schwebt sie im siebten Himmel.,Seit der Hochzeit schwebt sie im siebten Himmel.
+ro,de,"Când a primit slujba, era în al nouălea cer.","Als er den Job bekam, war er im siebten Himmel.","Als er den Job bekam, war er im siebten Himmel."
+ro,de,După mutare sunt frânt de oboseală.,Nach dem Umzug bin ich fix und fertig.,Nach der Umstellung bin ich müde.
+ro,de,A venit acasă de la serviciu frântă de oboseală.,Sie kam fix und fertig von der Arbeit nach Hause.,"Er kam von der Arbeit nach Hause, müde."
+ro,de,La cină am dat cu bâta în baltă.,Bei dem Abendessen bin ich voll ins Fettnäpfchen getreten.,Mittagessen haben wir das Brot in den Baltikum gegangen.
+ro,de,Întotdeauna dă cu bâta în baltă când vorbește despre politică.,"Er tritt immer ins Fettnäpfchen, wenn er über Politik spricht.","Er schlägt immer mit dem Schlamm, wenn er über Politik spricht."
+ro,de,Mă iei peste picior!,Du nimmst mich doch auf den Arm!,Du wirst mich über den Fuß nehmen.
+ro,de,Nu-l mai lua peste picior pe fratele tău.,"Hör auf, deinen Bruder auf den Arm zu nehmen.",Nehmen Sie Ihren Bruder nicht mehr auf den Fuß.
+ro,de,"Nu te da bătut încă, poți reuși.","Wirf noch nicht das Handtuch, du schaffst das.","Man kann es nicht, man kann es."
+ro,de,După trei încercări s-a dat bătut.,Nach drei Versuchen hat er das Handtuch geworfen.,Nach drei Versuchen wurde er geschlagen.
+ro,de,Îmi dai o mână de ajutor la mutare?,Kannst du mir beim Umzug unter die Arme greifen?,"Können Sie mir eine Hand helfen, wenn ich umgehe?"
+ro,de,Vecinii mei mi-au dat o mână de ajutor.,Meine Nachbarn haben mir unter die Arme gegriffen.,Meine Nachbarn haben mir eine Hilfe gegeben.
+ro,de,Fratele meu e mereu cu capul în nori.,Mein Bruder ist mit dem Kopf immer in den Wolken.,Mein Bruder hat immer den Kopf in den Wolken.
+ro,de,"Scuze, eram cu gândul în altă parte.","Entschuldigung, ich war gerade mit den Gedanken woanders.","Entschuldigung, ich dachte anderswo."
+ro,de,"Pune-te serios pe treabă, altfel pici examenul.","Reiß dich am Riemen, sonst fällst du durch die Prüfung.","Nehmen Sie das ernst, sonst gehen Sie auf die Prüfung."
+ro,de,"Semestrul acesta m-am pus, în sfârșit, serios pe treabă.",Dieses Semester habe ich mich endlich am Riemen gerissen.,In diesem Halbjahr habe ich mich endlich ernst genommen.
+ro,de,Am picat la matematică.,Ich bin in Mathe durchgefallen.,Ich habe die Mathematik angefangen.
+ro,de,"Dacă nu înveți, o să pici.","Wenn du nicht lernst, fällst du durch.","Wenn man nicht lernt, dann fällt es."
+ro,de,Vecinului nostru îi lipsește o doagă.,Unser Nachbar hat doch einen Vogel.,Unser Nachbarn fehlt eine Spitze.
+ro,de,Îți lipsește o doagă dacă mergi să înoți pe vremea asta!,"Du hast wohl einen Vogel, bei diesem Wetter schwimmen zu gehen!","Man fehlt einen Schweiß, wenn man in dieser Zeit schwimmen kann."
+ro,de,Mi-a ajuns până în gât zgomotul ăsta.,Ich habe die Nase voll von diesem Lärm.,Ich habe diesen Lärm in den Hals getroffen.
+ro,de,Oamenilor le-au ajuns până în gât ambuteiajele.,Die Leute haben die Nase voll von den Staus.,Die Menschen haben ihre Schlammschlammschicht bis zum Hals getroffen.
+ro,de,Azi șeful meu e cu capsa pusă.,Heute hat mein Chef ganz schlechte Laune.,Heute ist mein Chef in der Tasche.
+ro,de,"Nu-i vorbi acum, e cu capsa pusă.","Sprich ihn jetzt nicht an, er ist schlecht gelaunt.","Sprechen Sie nicht jetzt mit ihr, sie ist in der Tasche."
+ro,de,Asta a fost picătura care a umplut paharul.,"Das war der Tropfen, der das Fass zum Überlaufen brachte.","Das war die Tropfen, die das Glas gefüllt haben."
+ro,de,Întârzierea lui a fost picătura care a umplut paharul.,"Seine Verspätung war der Tropfen, der das Fass zum Überlaufen brachte.","Seine Verzögerung war die Tropfen, die den Glas füllten."
+ro,de,Azi-noapte am dormit buștean.,Letzte Nacht habe ich wie ein Murmeltier geschlafen.,Heute Abend schlafen wir in Strömen.
+ro,de,"După excursie, copiii dorm buștean.",Nach dem Ausflug schlafen die Kinder wie Murmeltiere.,Nach der Ausfahrt schlafen die Kinder wachsam.
+ro,de,Cele două sunt prietene la cataramă.,Die beiden sind ein Herz und eine Seele.,Beide sind Katarams Freunde.
+ro,de,Suntem prieteni la cataramă de la școală.,Seit der Schule sind wir ein Herz und eine Seele.,Wir sind Freunde der Katarame in der Schule.
+ro,de,La sfârșitul lunii sunt mereu lefter.,Am Ende des Monats bin ich immer pleite.,Am Ende des Monats sind sie immer leuchtend.
+ro,de,După vacanță am rămas complet lefteri.,Nach dem Urlaub waren wir völlig pleite.,Nach den Urlaub blieben wir völlig verrückt.
+ro,de,"Când a văzut-o, s-a înroșit ca racul.","Als er sie sah, wurde er rot wie eine Tomate.","Als er sie sah, wurde sie rot wie ein Rucksack."
+ro,de,S-a înroșit ca racul când toți s-au uitat la ea.,"Sie wurde rot wie eine Tomate, als alle sie ansahen.","Sie wurde rot wie ein Rucksack, als alle sie sahen."
+ro,de,"Te rog, treci la subiect.",Komm bitte zur Sache.,Bitte gehen Sie zum Thema.
+ro,de,"Avem puțin timp, așa că să trecem direct la subiect.","Wir haben wenig Zeit, also kommen wir gleich zur Sache.","Wir haben wenig Zeit, also gehen wir direkt zum Thema."
+ro,de,Nu mai vorbi pe ocolite.,Red nicht um den heißen Brei herum.,Sprechen Sie nicht mehr überall.
+ro,de,Politicianul a vorbit pe ocolite tot timpul.,Der Politiker redete die ganze Zeit um den heißen Brei herum.,Der Politiker sprach ständig überall.
+ro,de,În magazinul ăla te trag în piept.,In diesem Laden wird man übers Ohr gehauen.,In diesem Geschäft ziehe ich dich in den Brust.
+ro,de,Vânzătorul m-a tras în piept.,Der Verkäufer hat mich übers Ohr gehauen.,Der Verkäufer hat mich in den Brust getroffen.
+ro,de,Puțin îmi pasă ce spun oamenii.,"Was die Leute sagen, ist mir Wurst.","Ich mache mir wenig Sorgen, was die Leute sagen."
+ro,de,Lui puțin îi pasă de rezultat.,Ihm ist das Ergebnis völlig Wurst.,Er kümmert sich wenig um den Erfolg.
+ro,de,"Când am auzit vestea, am rămas mască.","Als ich die Nachricht hörte, war ich wie vom Donner gerührt.","Als wir die Nachricht hörten, blieben wir in der Maske."
+ro,de,Toată lumea a rămas mască atunci când și-a dat demisia.,"Alle waren wie vom Donner gerührt, als er kündigte.","Jeder blieb als Maske auf, als er seinen Rücktritt abgegeben hatte."
+ro,de,"De când și-a pierdut slujba, are moralul la pământ.","Seit sie ihre Arbeit verloren hat, ist sie niedergeschlagen.","Seit er seinen Job verloren hat, hat er das Moral auf dem Boden."
+ro,de,"După înfrângere, toată echipa avea moralul la pământ.",Nach der Niederlage war die ganze Mannschaft niedergeschlagen.,Nach dem Niedergang hatte das gesamte Team das Moral auf dem Boden.
+ro,de,Nu mai căuta nod în papură.,Such doch nicht immer das Haar in der Suppe.,Sie suchten nicht mehr nach einem Knoten in der Papure.
+ro,de,Șeful meu caută mereu nod în papură.,Mein Chef sucht immer das Haar in der Suppe.,Mein Chef sucht immer nach einem Knoten in der Papiere.
+ro,de,La nuntă au cheltuit cu mâna largă.,Bei der Hochzeit haben sie keine Kosten gescheut.,Die Hochzeit verbrachten sie mit breiter Hand.
+ro,de,De ziua lui am cheltuit cu mâna largă.,Zu seinem Geburtstag haben wir keine Kosten gescheut.,Wir haben seinen Tag mit breiter Hand verbracht.
+ro,de,În bucătărie se simte ca peștele în apă.,In der Küche ist sie in ihrem Element.,In der Küche fühlt es sich wie ein Fisch im Wasser an.
+ro,de,Pe scenă se simte ca peștele în apă.,Auf der Bühne ist er ganz in seinem Element.,Auf der Bühne fühlt es sich wie ein Fisch im Wasser.
+ro,de,N-am închis un ochi toată noaptea.,Ich habe die ganze Nacht kein Auge zugetan.,Wir haben die ganze Nacht nicht einmal ein Augen geschlossen.
+ro,de,Înainte de examen n-a putut închide un ochi.,Vor der Prüfung konnte sie kein Auge zutun.,Vor der Prüfung konnte sie nicht ein Auge schließen.
+ro,de,Am avut mare ghinion cu vremea.,Wir hatten mit dem Wetter wirklich Pech.,Wir waren sehr wütend über das Wetter.
+ro,de,"Ce ghinion, trenul a plecat deja!","So ein Pech, der Zug ist schon weg!","Was für Schande, der Zug ist schon weg!"
+ro,de,Nu există rău fără bine.,Jedes Unglück hat auch sein Gutes.,Es gibt kein Böse ohne Gut.
+ro,de,"Mi-am pierdut slujba, dar nu există rău fără bine.","Ich habe die Stelle verloren, aber jedes Unglück hat auch sein Gutes.","Ich habe meinen Job verloren, aber es gibt kein Böse ohne Gut."
+ro,de,O glumă poate ajuta la spargerea gheții.,"Ein Witz kann helfen, das Eis zu brechen.","Ein Witz kann helfen, den Eis zu zerbrechen."
+ro,de,"Nimeni nu vorbea până când ea a spart, în sfârșit, gheața.","Niemand sprach, bis sie endlich das Eis brach.","Niemand sprach, bis sie schließlich den Eis zerbrochen hatte."
+ro,de,Baftă la spectacolul tău din seara asta!,Hals- und Beinbruch für deinen Auftritt heute Abend!,Gehen Sie heute Abend auf Ihre Show!
+ro,de,Mâine e examenul? Baftă!,Morgen ist die Prüfung? Hals- und Beinbruch!,Morgen ist die Prüfung?
+ro,de,Azi nu prea sunt în apele mele.,Ich bin heute nicht ganz auf dem Damm.,Heute bin ich nicht sehr in meinen Gewässern.
+ro,de,Fiica mea nu e în apele ei de ieri.,Seit gestern ist meine Tochter nicht auf dem Damm.,Meine Tochter ist nicht in ihren gestrigen Gewässern.
+ro,de,Fratele meu a scăpat porumbelul despre surpriză.,Mein Bruder hat sich verplappert und die Überraschung verraten.,Mein Bruder hat das Mörtel über die Überraschung weggelassen.
+ro,de,Cine a scăpat porumbelul?,Wer hat sich verplappert?,Wer hat den Maul weggefahren?
+ro,de,Ne vedem doar o dată la Paști.,Wir sehen uns nur alle Jubeljahre.,Wir sehen uns nur einmal am Weihnachtsfest.
+ro,de,Sună o dată la Paști.,Er ruft nur alle Jubeljahre an.,Es klingt einmal zum Weihnachtsfeier.
+ro,de,"E târziu, hai să ne oprim pentru azi.","Es ist spät, lass uns Feierabend machen.","Es ist zu spät, lassen Sie uns für heute aufhören."
+ro,de,După zece ore de muncă ne-am oprit pentru azi.,Nach zehn Stunden Arbeit haben wir Feierabend gemacht.,Nach zehn Stunden Arbeit haben wir uns für heute aufgehoben.
+ro,de,E îndrăgostit lulea de ea.,Er ist bis über beide Ohren in sie verliebt.,Die Blume ist verliebt.
+ro,de,De astă-vară e îndrăgostită lulea.,Seit dem Sommer ist sie bis über beide Ohren verliebt.,Seit diesem Sommer verliebt sie sich.
+ro,de,A trebuit să înghit hapul și să plătesc amenda.,Ich musste in den sauren Apfel beißen und die Strafe zahlen.,Ich musste die Schuppen schmelzen und die Geldstrafe zahlen.
+ro,de,Uneori trebuie pur și simplu să înghiți hapul.,Manchmal muss man einfach in den sauren Apfel beißen.,Manchmal muss man einfach die Hose schlucken.
+ro,de,Prelegerea aceea a fost chineză curată pentru mine.,Bei diesem Vortrag habe ich nur Bahnhof verstanden.,Diese Vorstellung war für mich ein sauberes Chineses.
+ro,de,Fizică? Pentru mine e chineză curată.,Physik? Da verstehe ich nur Bahnhof.,Physik? Für mich ist sie sauber chinesisch.
+ro,de,Ai avut noroc chior!,Da hast du aber Schwein gehabt!,Du hast Glück gehabt.
+ro,de,Am avut noroc chior că autobuzul mai era acolo.,"Wir hatten Schwein, dass der Bus noch da war.","Wir hatten Glück, dass der Bus noch da war."
+ro,de,Câinele bătrân a dat ortul popii săptămâna trecută.,Der alte Hund hat letzte Woche ins Gras gebissen.,Der alte Hund hat letzte Woche den Vogel auf den Kopf getroffen.
+ro,de,"În film, ticălosul dă ortul popii la final.",Im Film beißt der Bösewicht am Ende ins Gras.,In dem Film schlägt der Schlamm die Spitze des Pops am Ende.
+ro,de,Aici ești pe o pistă greșită.,Da bist du auf dem Holzweg.,Hier sind Sie auf der falschen Strecke.
+ro,de,Poliția a fost mult timp pe o pistă greșită.,Die Polizei war lange auf dem Holzweg.,Die Polizei war lange auf der falschen Strecke.
+ro,de,Îți țin pumnii pentru mâine.,Ich drücke dir für morgen die Daumen.,Ich halte deine Banden für morgen.
+ro,de,Ținem pumnii să nu plouă.,"Wir drücken die Daumen, dass es nicht regnet.","Wir behalten die Blasen, damit es nicht regnet."
+ro,de,Vânzătorul ne-a tras pe sfoară.,Der Verkäufer hat uns hinters Licht geführt.,Der Verkäufer hat uns auf den Boden getroffen.
+ro,de,Nu te lăsa tras pe sfoară.,Lass dich nicht hinters Licht führen.,Lassen Sie sich nicht auf den Boden schlagen.
+ro,de,Duminică am tăiat frunză la câini.,Am Sonntag habe ich nur Däumchen gedreht.,Am Sonntag schneiden wir Blätter auf Hunde.
+ro,de,"În loc să muncească, taie frunză la câini toată ziua.","Statt zu arbeiten, dreht er den ganzen Tag Däumchen.","Statt arbeiten, schneiden sie den ganzen Tag mit Blättern an den Hunden."
+ro,de,Nu da vrabia din mână pe cioara de pe gard.,Besser den Spatz in der Hand als die Taube auf dem Dach.,Nehmen Sie den Rind nicht aus der Hand auf den Hütte auf den Garten.
+ro,de,Acceptă oferta: nu da vrabia din mână pe cioara de pe gard.,Nimm das Angebot an: besser den Spatz in der Hand als die Taube auf dem Dach.,Er akzeptiert das Angebot: Nehmen Sie den Schlamm nicht aus der Hand auf den Hut.
+ro,de,Calul de dar nu se caută la dinți.,Einem geschenkten Gaul schaut man nicht ins Maul.,Das Spitzenhaus sucht nicht nach Zähnen.
+ro,de,"Telefonul e vechi, dar calul de dar nu se caută la dinți.","Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.","Das Telefon ist alt, aber der Spendehals sucht nicht nach Zähnen."
+ro,de,Cu comentariul ăla doar ai turnat gaz pe foc.,Mit diesem Kommentar hast du nur Öl ins Feuer gegossen.,Mit diesem Kommentar hast du nur Gas auf den Feuer getroffen.
+ro,de,"Te rog, nu turna gaz pe foc.",Gieß bitte kein Öl ins Feuer.,Bitte schieben Sie das Gas nicht auf den Feuer.
+ro,de,Sunt între ciocan și nicovală.,Ich stehe zwischen Hammer und Amboss.,Sie sind zwischen Schlamm und Nicowalla.
+ro,de,Guvernul se află între ciocan și nicovală.,Die Regierung steht zwischen Hammer und Amboss.,Die Regierung liegt zwischen Schlamm und Nicowalla.
+ro,de,Vorbești de lup și lupul la ușă!,"Wenn man vom Teufel spricht, da kommt er ja!",Man spricht von Wölfen und Wölfe an der Tür.
+ro,de,"Vorbești de lup și lupul la ușă: bună, Ana!","Wenn man vom Teufel spricht: Hallo, Ana!","Man spricht von Wölfe und Wölfen an der Tür: Okay, Anna!"
+ro,de,Ce nu știi nu te doare.,"Was ich nicht weiß, macht mich nicht heiß.","Was Sie nicht wissen, tut Ihnen keine Schmerzen."
+ro,de,"Ce-a fost a fost, acum să privim înainte.","Geschehen ist geschehen, jetzt schauen wir nach vorn.","Was es war, schauen wir uns jetzt voran."
+ro,de,În firma asta ea are frâiele în mână.,In dieser Firma hält sie die Fäden in der Hand.,In dieser Firma hat sie die Schrauben in der Hand.
+ro,de,"Cine are, de fapt, frâiele în mână aici?",Wer hält hier eigentlich die Fäden in der Hand?,Wer hat eigentlich die Schlampe hier in der Hand?
+ro,en,Nu am putut ieși afară pentru că ploua cu găleata.,We couldn't go out because it was raining cats and dogs.,We couldn't go out because it was raining cats and dogs.
+ro,en,Ieri a plouat cu găleata toată ziua.,Yesterday it poured all day long.,Yesterday it poured all day long.
+ro,en,Examenul a fost floare la ureche.,The exam was a piece of cake.,The exam was a piece of cake.
+ro,en,"Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche.","For her, cooking for twenty people is a piece of cake.","For her, cooking for twenty people is a piece of cake."
+ro,en,Cu analiza ta ai nimerit cuiul în cap.,With your analysis you hit the nail on the head.,With your analysis you hit the nail on the head.
+ro,en,Comentariul profesorului a nimerit cuiul în cap.,The teacher's comment hit the nail on the head.,The teacher's comment hit the nail on the head.
+ro,en,Nu face din țânțar armăsar.,Don't make a mountain out of a molehill.,Don't make a mountain out of a molehill.
+ro,en,El face din țânțar armăsar din orice.,He makes a mountain out of every molehill.,He makes a mountain out of every molehill.
+ro,en,Cu vizita împușcăm doi iepuri dintr-un foc.,With the visit we kill two birds with one stone.,With the visit we kill two birds with one stone.
+ro,en,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.,Cycling kills two birds with one stone: exercise and protecting the environment.,Cycling kills two birds with one stone: exercise and protecting the environment.
+ro,en,"De la nuntă, ea este în al nouălea cer.",Since the wedding she has been on cloud nine.,Since the wedding she has been on cloud nine.
+ro,en,"Când a primit slujba, era în al nouălea cer.","When he got the job, he was on cloud nine.","When he got the job, he was on cloud nine."
+ro,en,După mutare sunt frânt de oboseală.,After the move I'm completely wiped out.,"After moving, I'm a bit of fatigue."
+ro,en,A venit acasă de la serviciu frântă de oboseală.,She came home from work completely worn out.,He came home from a bit of fatigue.
+ro,en,La cină am dat cu bâta în baltă.,I really put my foot in it at the dinner.,"And at dinner, we went to the balcony."
+ro,en,Întotdeauna dă cu bâta în baltă când vorbește despre politică.,He always puts his foot in it when he talks about politics.,He always squeezes in the balloon when he talks about politics.
+ro,en,Mă iei peste picior!,You're pulling my leg!,You take me over the foot!
+ro,en,Nu-l mai lua peste picior pe fratele tău.,Stop pulling your brother's leg.,Don't take your brother over your leg anymore.
+ro,en,"Nu te da bătut încă, poți reuși.","Don't throw in the towel yet, you can do it.","You don't get hit yet, you can succeed."
+ro,en,După trei încercări s-a dat bătut.,After three attempts he threw in the towel.,"After three trials, it was beat."
+ro,en,Îmi dai o mână de ajutor la mutare?,Can you give me a hand with the move?,Can you help me move?
+ro,en,Vecinii mei mi-au dat o mână de ajutor.,My neighbors gave me a hand.,My neighbours gave me a hand to help.
+ro,en,Fratele meu e mereu cu capul în nori.,My brother always has his head in the clouds.,My brother is always headed in the clouds.
+ro,en,"Scuze, eram cu gândul în altă parte.","Sorry, I was miles away.","Sorry, I was thinking elsewhere."
+ro,en,"Pune-te serios pe treabă, altfel pici examenul.",Pull your socks up or you'll fail the exam.,"Take the job seriously, otherwise you take the exam."
+ro,en,"Semestrul acesta m-am pus, în sfârșit, serios pe treabă.",This semester I finally got my act together.,And this semester I finally got seriously on the job.
+ro,en,Am picat la matematică.,I failed math.,I got to math.
+ro,en,"Dacă nu înveți, o să pici.","If you don't study, you'll fail.","If you don't learn, you're going to walk."
+ro,en,Vecinului nostru îi lipsește o doagă.,Our neighbor is completely nuts.,Our neighbor lacks a gift.
+ro,en,Îți lipsește o doagă dacă mergi să înoți pe vremea asta!,You must be nuts to go swimming in this weather!,You miss a dude if you go to swim in this weather!
+ro,en,Mi-a ajuns până în gât zgomotul ăsta.,I'm fed up with this noise.,And I got that noise into my neck.
+ro,en,Oamenilor le-au ajuns până în gât ambuteiajele.,People are fed up with the traffic jams.,People have gotten their cats and dogs into their neck.
+ro,en,Azi șeful meu e cu capsa pusă.,My boss is in a foul mood today.,"Today, my boss is in the cage."
+ro,en,"Nu-i vorbi acum, e cu capsa pusă.","Don't talk to him now, he's in a foul mood.","Don't talk to them now, they're in the cage."
+ro,en,Asta a fost picătura care a umplut paharul.,That was the last straw.,This was the drop that filled the glass.
+ro,en,Întârzierea lui a fost picătura care a umplut paharul.,His being late was the last straw.,His delay was the drop that filled the glass.
+ro,en,Azi-noapte am dormit buștean.,Last night I slept like a log.,I slept a little bit of a night.
+ro,en,"După excursie, copiii dorm buștean.",After the trip the children are sleeping like logs.,"After the excursion, the kids sleep awake."
+ro,en,Cele două sunt prietene la cataramă.,Those two are thick as thieves.,They're both friends of the cataram.
+ro,en,Suntem prieteni la cataramă de la școală.,We have been thick as thieves since school.,We're friends of the school catarams.
+ro,en,La sfârșitul lunii sunt mereu lefter.,At the end of the month I'm always broke.,"At the end of the month, they're always lightweight."
+ro,en,După vacanță am rămas complet lefteri.,After the vacation we were completely broke.,"After the holidays, we stayed completely alive."
+ro,en,"Când a văzut-o, s-a înroșit ca racul.","When he saw her, he turned as red as a beetroot.","When he saw it, it was red like a rack."
+ro,en,S-a înroșit ca racul când toți s-au uitat la ea.,She turned as red as a beetroot when everyone looked at her.,She was red like a rack when everybody looked at her.
+ro,en,"Te rog, treci la subiect.",Please get to the point.,Please go to the subject.
+ro,en,"Avem puțin timp, așa că să trecem direct la subiect.","We don't have much time, so let's get straight to the point.","We have a little time, so let's go straight to the subject."
+ro,en,Nu mai vorbi pe ocolite.,Don't beat around the bush.,Don't speak out of the way.
+ro,en,Politicianul a vorbit pe ocolite tot timpul.,The politician beat around the bush the whole time.,The politician spoke around all the time.
+ro,en,În magazinul ăla te trag în piept.,In that shop they rip you off.,"And in that store, I'm shocking you in your chest."
+ro,en,Vânzătorul m-a tras în piept.,The seller ripped me off.,The seller hit me in my chest.
+ro,en,Puțin îmi pasă ce spun oamenii.,I couldn't care less what people say.,I don't care what people say.
+ro,en,Lui puțin îi pasă de rezultat.,He couldn't care less about the result.,He's a little bit worried about the outcome.
+ro,en,"Când am auzit vestea, am rămas mască.","When I heard the news, I was dumbstruck.","When I heard the news, I remained the mask."
+ro,en,Toată lumea a rămas mască atunci când și-a dat demisia.,Everyone was dumbstruck when he quit.,Everybody left the mask when he gave up.
+ro,en,"De când și-a pierdut slujba, are moralul la pământ.","Since she lost her job, she's been down in the dumps.","Since he has lost his job, he has morality on the ground."
+ro,en,"După înfrângere, toată echipa avea moralul la pământ.",After the defeat the whole team was down in the dumps.,"After defeat, the whole team had morality on the ground."
+ro,en,Nu mai căuta nod în papură.,Stop nitpicking all the time.,He didn't look for a nod in the papure anymore.
+ro,en,Șeful meu caută mereu nod în papură.,My boss is always nitpicking.,My boss is always looking for a nod in the papour.
+ro,en,La nuntă au cheltuit cu mâna largă.,They spared no expense on the wedding.,They spent the wedding with their wide-hand.
+ro,en,De ziua lui am cheltuit cu mâna largă.,For his birthday we spared no expense.,We spent his day with the broad hand.
+ro,en,În bucătărie se simte ca peștele în apă.,In the kitchen she is in her element.,"In the kitchen, it feels like a fish in the water."
+ro,en,Pe scenă se simte ca peștele în apă.,On stage he is completely in his element.,"On the stage, it feels like a fish in the water."
+ro,en,N-am închis un ochi toată noaptea.,I didn't sleep a wink all night.,I didn't close an eye all night.
+ro,en,Înainte de examen n-a putut închide un ochi.,Before the exam she couldn't sleep a wink.,"Before the exam, she couldn't close an eye."
+ro,en,Am avut mare ghinion cu vremea.,We had really rotten luck with the weather.,We were very embarrassed about the weather.
+ro,en,"Ce ghinion, trenul a plecat deja!","What rotten luck, the train has already left!","What a shame, the train has already gone!"
+ro,en,Nu există rău fără bine.,Every cloud has a silver lining.,There is no evil without good.
+ro,en,"Mi-am pierdut slujba, dar nu există rău fără bine.","I lost the job, but every cloud has a silver lining.","I lost my job, but there is no evil without good."
+ro,en,O glumă poate ajuta la spargerea gheții.,A joke can help break the ice.,A joke can help break the ice.
+ro,en,"Nimeni nu vorbea până când ea a spart, în sfârșit, gheața.",Nobody spoke until she finally broke the ice.,Nobody talked until she finally broke the ice.
+ro,en,Baftă la spectacolul tău din seara asta!,Break a leg at your show tonight!,Go to your show tonight!
+ro,en,Mâine e examenul? Baftă!,The exam is tomorrow? Break a leg!,Tomorrow is the exam?
+ro,en,Azi nu prea sunt în apele mele.,I'm feeling a bit under the weather today.,"Today, I'm not really in my waters."
+ro,en,Fiica mea nu e în apele ei de ieri.,My daughter has been under the weather since yesterday.,My daughter isn't in her water yesterday.
+ro,en,Fratele meu a scăpat porumbelul despre surpriză.,My brother spilled the beans about the surprise.,My brother saved out the potato about the surprise.
+ro,en,Cine a scăpat porumbelul?,Who spilled the beans?,Who escaped the corn?
+ro,en,Ne vedem doar o dată la Paști.,We only see each other once in a blue moon.,We only see ourselves once on Easter.
+ro,en,Sună o dată la Paști.,He calls once in a blue moon.,It's called once on Easter.
+ro,en,"E târziu, hai să ne oprim pentru azi.","It's late, let's call it a day.","It's late, let's stop for today."
+ro,en,După zece ore de muncă ne-am oprit pentru azi.,After ten hours of work we called it a day.,"After 10 hours of work, we stopped for today."
+ro,en,E îndrăgostit lulea de ea.,He is head over heels in love with her.,She's in love with her.
+ro,en,De astă-vară e îndrăgostită lulea.,Since the summer she has been head over heels in love.,This summer she's in love with the flower.
+ro,en,A trebuit să înghit hapul și să plătesc amenda.,I had to bite the bullet and pay the fine.,I had to swallow the shell and pay the penalty.
+ro,en,Uneori trebuie pur și simplu să înghiți hapul.,Sometimes you just have to bite the bullet.,Sometimes you just have to swell the shell.
+ro,en,Prelegerea aceea a fost chineză curată pentru mine.,That lecture was all Greek to me.,That pick was pure Chinese for me.
+ro,en,Fizică? Pentru mine e chineză curată.,Physics? It's all Greek to me.,"Physics? For me, it's pure Chinese."
+ro,en,Ai avut noroc chior!,You really lucked out there!,You've been lucky.
+ro,en,Am avut noroc chior că autobuzul mai era acolo.,We lucked out that the bus was still there.,I was lucky enough that the bus was still there.
+ro,en,Câinele bătrân a dat ortul popii săptămâna trecută.,The old dog kicked the bucket last week.,The old dog gave the hole to the pop last week.
+ro,en,"În film, ticălosul dă ortul popii la final.",In the movie the villain kicks the bucket at the end.,"In the film, the blind brings the pop to the end."
+ro,en,Aici ești pe o pistă greșită.,You're barking up the wrong tree.,Here you're on the wrong track.
+ro,en,Poliția a fost mult timp pe o pistă greșită.,The police were barking up the wrong tree for a long time.,The police have been on the wrong track for a long time.
+ro,en,Îți țin pumnii pentru mâine.,I'll keep my fingers crossed for you tomorrow.,I'm keeping your pups for tomorrow.
+ro,en,Ținem pumnii să nu plouă.,We're keeping our fingers crossed that it doesn't rain.,Let's keep the dogs not raining.
+ro,en,Vânzătorul ne-a tras pe sfoară.,The salesman pulled the wool over our eyes.,The seller threw us off.
+ro,en,Nu te lăsa tras pe sfoară.,Don't let them pull the wool over your eyes.,Don't let you be shot off.
+ro,en,Duminică am tăiat frunză la câini.,On Sunday I just twiddled my thumbs.,"On Sunday, we cut a leaf on dogs."
+ro,en,"În loc să muncească, taie frunză la câini toată ziua.","Instead of working, he twiddles his thumbs all day.","Instead of working, she cuts sheets on dogs all day long."
+ro,en,Nu da vrabia din mână pe cioara de pe gard.,A bird in the hand is worth two in the bush.,Don't put the cow out of the hand on the cage on the yard.
+ro,en,Acceptă oferta: nu da vrabia din mână pe cioara de pe gard.,Take the offer: a bird in the hand is worth two in the bush.,He accepts the offer: Don't give the wool out of his hand on the cage on the ceiling.
+ro,en,Calul de dar nu se caută la dinți.,Don't look a gift horse in the mouth.,The dog doesn't look for the teeth.
+ro,en,"Telefonul e vechi, dar calul de dar nu se caută la dinți.","The phone is old, but you shouldn't look a gift horse in the mouth.","The phone is old, but the gift horse doesn't look for teeth."
+ro,en,Cu comentariul ăla doar ai turnat gaz pe foc.,With that comment you just added fuel to the fire.,"With that comment, you just turned gas on fire."
+ro,en,"Te rog, nu turna gaz pe foc.",Please don't add fuel to the fire.,Please don't turn gas on fire.
+ro,en,Sunt între ciocan și nicovală.,I'm caught between a rock and a hard place.,They're between the chicken and the nicovale.
+ro,en,Guvernul se află între ciocan și nicovală.,The government is between a rock and a hard place.,The government lies between the chickens and the nicovals.
+ro,en,Vorbești de lup și lupul la ușă!,"Speak of the devil, here he comes!",You're talking about the wolf and the Wolf at the door.
+ro,en,"Vorbești de lup și lupul la ușă: bună, Ana!","Speak of the devil: hi, Ana!","You're talking about the wolf and the Wolf at the door: OK, Ana!"
+ro,en,Ce nu știi nu te doare.,"What the eye doesn't see, the heart doesn't grieve over.",What you don't know doesn't hurt you.
+ro,en,"Ce-a fost a fost, acum să privim înainte.","There's no use crying over spilt milk, let's look ahead.","What it was, now let's look forward."
+ro,en,În firma asta ea are frâiele în mână.,In this company she calls the shots.,"In this company, she has her brains in her hand."
+ro,en,"Cine are, de fapt, frâiele în mână aici?",Who actually calls the shots here?,Who actually has the brains in his hand here?
+ro,es,Nu am putut ieși afară pentru că ploua cu găleata.,No pudimos salir porque llovía a cántaros.,No pudimos salir porque llovía a cántaros.
+ro,es,Ieri a plouat cu găleata toată ziua.,Ayer llovió a cántaros todo el día.,Ayer llovió a cántaros todo el día.
+ro,es,Examenul a fost floare la ureche.,El examen fue pan comido.,El examen fue pan comido.
+ro,es,"Pentru ea, să gătească pentru douăzeci de persoane este floare la ureche.","Para ella, cocinar para veinte personas es pan comido.","Para ella, cocinar para veinte personas es pan comido."
+ro,es,Cu analiza ta ai nimerit cuiul în cap.,Con tu análisis diste en el clavo.,Con tu análisis diste en el clavo.
+ro,es,Comentariul profesorului a nimerit cuiul în cap.,El comentario del profesor dio en el clavo.,El comentario del profesor dio en el clavo.
+ro,es,Nu face din țânțar armăsar.,No hagas una montaña de un grano de arena.,No hagas una montaña de un grano de arena
+ro,es,El face din țânțar armăsar din orice.,Hace una montaña de un grano de arena con cualquier cosa.,Hace una montaña de un grano de arena con cualquier cosa.
+ro,es,Cu vizita împușcăm doi iepuri dintr-un foc.,Con la visita matamos dos pájaros de un tiro.,Con la visita matamos dos pájaros de un tiro.
+ro,es,Mersul cu bicicleta împușcă doi iepuri dintr-un foc: sport și protecția mediului.,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.,Ir en bicicleta mata dos pájaros de un tiro: ejercicio y cuidado del medio ambiente.
+ro,es,"De la nuntă, ea este în al nouălea cer.",Desde la boda está en el séptimo cielo.,Desde la boda está en el séptimo cielo.
+ro,es,"Când a primit slujba, era în al nouălea cer.","Cuando consiguió el trabajo, estaba en el séptimo cielo.","Cuando consiguió el trabajo, estaba en el séptimo cielo."
+ro,es,După mutare sunt frânt de oboseală.,Después de la mudanza estoy hecho polvo.,"Después de moverse, estoy muy cansado."
+ro,es,A venit acasă de la serviciu frântă de oboseală.,Llegó a casa del trabajo hecha polvo.,Vino a casa de un trabajo entorpecido.
+ro,es,La cină am dat cu bâta în baltă.,En la cena metí la pata hasta el fondo.,"En la cena, dejamos la bañera en la bahía."
+ro,es,Întotdeauna dă cu bâta în baltă când vorbește despre politică.,Siempre mete la pata cuando habla de política.,Siempre se mueve en la pelota cuando habla de política.
+ro,es,Mă iei peste picior!,¡Me estás tomando el pelo!,¡Me estás tomando sobre el pie!
+ro,es,Nu-l mai lua peste picior pe fratele tău.,Deja de tomarle el pelo a tu hermano.,No tomes más a tu hermano sobre el pie.
+ro,es,"Nu te da bătut încă, poți reuși.","No tires la toalla todavía, tú puedes.","No se está golpeando todavía, puede lograrlo."
+ro,es,După trei încercări s-a dat bătut.,Después de tres intentos tiró la toalla.,"Después de tres intentos, se dio a la vuelta."
+ro,es,Îmi dai o mână de ajutor la mutare?,¿Me echas una mano con la mudanza?,¿Me dan una mano de ayuda en el traslado?
+ro,es,Vecinii mei mi-au dat o mână de ajutor.,Mis vecinos me echaron una mano.,Mis vecinos me dieron una mano de ayuda.
+ro,es,Fratele meu e mereu cu capul în nori.,Mi hermano siempre está en las nubes.,Mi hermano está siempre con la cabeza en las nubes.
+ro,es,"Scuze, eram cu gândul în altă parte.","Perdón, estaba en la luna.","Lo siento, estaba pensando en otro lugar."
+ro,es,"Pune-te serios pe treabă, altfel pici examenul.",Ponte las pilas o vas a reprobar el examen.,"Tomen el trabajo en serio, de lo contrario, pasen el examen."
+ro,es,"Semestrul acesta m-am pus, în sfârșit, serios pe treabă.",Este semestre por fin me puse las pilas.,"Por último, este semestre me puse en serio."
+ro,es,Am picat la matematică.,Reprobé matemáticas.,Yo empecé a estudiar matemáticas.
+ro,es,"Dacă nu înveți, o să pici.","Si no estudias, vas a reprobar.","Si no aprendes, te vas a dar un paso."
+ro,es,Vecinului nostru îi lipsește o doagă.,Nuestro vecino está como una cabra.,Nuestro vecino carece de una dotación.
+ro,es,Îți lipsește o doagă dacă mergi să înoți pe vremea asta!,¡Estás como una cabra si vas a nadar con este tiempo!,¡No tienes una dotación si vas a nadar en este tiempo!
+ro,es,Mi-a ajuns până în gât zgomotul ăsta.,Estoy hasta las narices de este ruido.,Y ese sonido me llegó hasta el cuello.
+ro,es,Oamenilor le-au ajuns până în gât ambuteiajele.,La gente está hasta la madre del tráfico.,La gente ha llegado a la garganta de los agujeros.
+ro,es,Azi șeful meu e cu capsa pusă.,Hoy mi jefe está de mala leche.,"Hoy, mi jefe está en la caja."
+ro,es,"Nu-i vorbi acum, e cu capsa pusă.","No le hables ahora, que está de mala leche.","No les hable ahora, está en la caja."
+ro,es,Asta a fost picătura care a umplut paharul.,Eso fue la gota que colmó el vaso.,Esta fue la gota que llenó el vaso.
+ro,es,Întârzierea lui a fost picătura care a umplut paharul.,Su retraso fue la gota que derramó el vaso.,Su retraso fue la gota que llenó el vaso.
+ro,es,Azi-noapte am dormit buștean.,Anoche dormí como un tronco.,Esta noche dormimos en la cama.
+ro,es,"După excursie, copiii dorm buștean.",Después de la excursión los niños duermen como troncos.,"Después de la excursión, los niños duermen de pie."
+ro,es,Cele două sunt prietene la cataramă.,Esas dos son uña y carne.,Ambos son amigos de la catarata.
+ro,es,Suntem prieteni la cataramă de la școală.,Desde la escuela somos uña y carne.,Somos amigos de la catarama de la escuela.
+ro,es,La sfârșitul lunii sunt mereu lefter.,A fin de mes siempre estoy sin blanca.,"Al final del mes, siempre hay leche."
+ro,es,După vacanță am rămas complet lefteri.,Después de las vacaciones nos quedamos sin un peso.,"Después de las vacaciones, nos quedamos completamente atrapados."
+ro,es,"Când a văzut-o, s-a înroșit ca racul.","Cuando la vio, se puso rojo como un tomate.","Cuando la vio, se rojo como un rayo."
+ro,es,S-a înroșit ca racul când toți s-au uitat la ea.,Se puso roja como un tomate cuando todos la miraron.,Se rojo como un rayo cuando todo el mundo lo miró.
+ro,es,"Te rog, treci la subiect.","Por favor, ve al grano.","Por favor, vaya al tema."
+ro,es,"Avem puțin timp, așa că să trecem direct la subiect.","Tenemos poco tiempo, así que vamos al grano.","Tenemos un poco de tiempo, así que vamos directamente al tema."
+ro,es,Nu mai vorbi pe ocolite.,No te vayas por las ramas.,Ya no hablas en el otro lado.
+ro,es,Politicianul a vorbit pe ocolite tot timpul.,El político se fue por las ramas todo el tiempo.,El político ha hablado en el círculo todo el tiempo.
+ro,es,În magazinul ăla te trag în piept.,En esa tienda te dan gato por liebre.,"En esa tienda, te quedo en el pecho."
+ro,es,Vânzătorul m-a tras în piept.,El vendedor me dio gato por liebre.,El vendedor me dio en el pecho.
+ro,es,Puțin îmi pasă ce spun oamenii.,Me importa un pepino lo que diga la gente.,No me importa mucho lo que dicen las personas.
+ro,es,Lui puțin îi pasă de rezultat.,A él el resultado le importa un comino.,A él le importa un poco el resultado.
+ro,es,"Când am auzit vestea, am rămas mască.","Cuando oí la noticia, me quedé de piedra.","Cuando escuchamos la noticia, nos quedamos con una máscara."
+ro,es,Toată lumea a rămas mască atunci când și-a dat demisia.,Todos se quedaron de piedra cuando renunció.,Todo el mundo se quedó en la máscara cuando se dimitió.
+ro,es,"De când și-a pierdut slujba, are moralul la pământ.",Desde que perdió el trabajo está de bajón.,"Desde que ha perdido su trabajo, tiene la moral en la tierra."
+ro,es,"După înfrângere, toată echipa avea moralul la pământ.",Después de la derrota todo el equipo estaba de capa caída.,"Después de la derrota, todo el equipo tenía la moral en el suelo."
+ro,es,Nu mai căuta nod în papură.,No le busques tres pies al gato.,Ya no buscaba nodos en la papura.
+ro,es,Șeful meu caută mereu nod în papură.,Mi jefe siempre le busca tres pies al gato.,Mi jefe siempre está buscando un nodo en el papú.
+ro,es,La nuntă au cheltuit cu mâna largă.,En la boda tiraron la casa por la ventana.,En la boda pasaron con la mano abierta.
+ro,es,De ziua lui am cheltuit cu mâna largă.,Para su cumpleaños tiramos la casa por la ventana.,"Durante su día, pasamos con la mano abierta."
+ro,es,În bucătărie se simte ca peștele în apă.,En la cocina está como pez en el agua.,En la cocina se siente como un pez en el agua.
+ro,es,Pe scenă se simte ca peștele în apă.,En el escenario se siente como pez en el agua.,En el escenario se siente como un pez en el agua.
+ro,es,N-am închis un ochi toată noaptea.,No pegué ojo en toda la noche.,No cerramos un ojo toda la noche.
+ro,es,Înainte de examen n-a putut închide un ochi.,Antes del examen no pudo pegar ojo.,Antes del examen no podía cerrar los ojos.
+ro,es,Am avut mare ghinion cu vremea.,Tuvimos muy mala pata con el clima.,Teníamos una gran angustia con el tiempo.
+ro,es,"Ce ghinion, trenul a plecat deja!","¡Qué mala pata, el tren ya se fue!","¡Qué vergüenza, el tren ya se ha ido!"
+ro,es,Nu există rău fără bine.,No hay mal que por bien no venga.,No hay mal sin bien.
+ro,es,"Mi-am pierdut slujba, dar nu există rău fără bine.","Perdí el trabajo, pero no hay mal que por bien no venga.","Perdí mi trabajo, pero no hay mal sin bien."
+ro,es,O glumă poate ajuta la spargerea gheții.,Un chiste puede ayudar a romper el hielo.,Una broma puede ayudar a romper el hielo.
+ro,es,"Nimeni nu vorbea până când ea a spart, în sfârșit, gheața.",Nadie hablaba hasta que ella por fin rompió el hielo.,Nadie habló hasta que finalmente rompió el hielo.
+ro,es,Baftă la spectacolul tău din seara asta!,¡Mucha suerte en tu función de esta noche!,¡Basta con tu espectáculo esta tarde!
+ro,es,Mâine e examenul? Baftă!,¿Mañana es el examen? ¡Mucha suerte!,¿Mañana es el examen?
+ro,es,Azi nu prea sunt în apele mele.,Hoy estoy un poco pachucho.,Hoy no estoy en mis aguas.
+ro,es,Fiica mea nu e în apele ei de ieri.,Mi hija está pachucha desde ayer.,Mi hija no está en sus aguas de ayer.
+ro,es,Fratele meu a scăpat porumbelul despre surpriză.,Mi hermano se fue de la lengua y contó la sorpresa.,Mi hermano escapó el grano de la sorpresa.
+ro,es,Cine a scăpat porumbelul?,¿Quién se fue de la lengua?,¿Quién escapó el grano de arena?
+ro,es,Ne vedem doar o dată la Paști.,Solo nos vemos de Pascuas a Ramos.,Sólo nos vemos una vez en Pascua.
+ro,es,Sună o dată la Paști.,Llama de Pascuas a Ramos.,Suena una vez en la Pascua.
+ro,es,"E târziu, hai să ne oprim pentru azi.","Es tarde, dejémoslo por hoy.","Es tarde, dejemos de hacerlo hoy."
+ro,es,După zece ore de muncă ne-am oprit pentru azi.,Después de diez horas de trabajo lo dejamos por hoy.,"Después de 10 horas de trabajo, nos detuvimos para hoy."
+ro,es,E îndrăgostit lulea de ea.,Está perdidamente enamorado de ella.,La flor está enamorada de ella.
+ro,es,De astă-vară e îndrăgostită lulea.,Desde el verano está perdidamente enamorada.,Desde este verano está enamorada de la flor.
+ro,es,A trebuit să înghit hapul și să plătesc amenda.,Tuve que hacer de tripas corazón y pagar la multa.,Tuvimos que derramar el salmón y pagar la multa.
+ro,es,Uneori trebuie pur și simplu să înghiți hapul.,A veces hay que hacer de tripas corazón.,A veces simplemente tienes que ingerrar el ácido.
+ro,es,Prelegerea aceea a fost chineză curată pentru mine.,Esa conferencia me sonó a chino.,Esa charla era pura china para mí.
+ro,es,Fizică? Pentru mine e chineză curată.,¿Física? Para mí eso es chino.,"¿Física? Para mí, es pura china."
+ro,es,Ai avut noroc chior!,¡Qué suerte tuviste!,¡Habéis tenido suerte!
+ro,es,Am avut noroc chior că autobuzul mai era acolo.,Tuvimos suerte de que el autobús siguiera ahí.,Tuvimos la suerte de que el autobús estuviera allí.
+ro,es,Câinele bătrân a dat ortul popii săptămâna trecută.,El perro viejo estiró la pata la semana pasada.,El perro viejo dio la espalda la semana pasada.
+ro,es,"În film, ticălosul dă ortul popii la final.",En la película el villano estira la pata al final.,"En la película, el maldito da la espalda al final."
+ro,es,Aici ești pe o pistă greșită.,Ahí vas por mal camino.,Aquí estás en la pista equivocada.
+ro,es,Poliția a fost mult timp pe o pistă greșită.,La policía fue mucho tiempo por mal camino.,La policía ha estado en el camino equivocado durante mucho tiempo.
+ro,es,Îți țin pumnii pentru mâine.,Mañana cruzo los dedos por ti.,Tengo tus pulgares para mañana.
+ro,es,Ținem pumnii să nu plouă.,Cruzamos los dedos para que no llueva.,Mantengamos los mosquitos para que no llueva.
+ro,es,Vânzătorul ne-a tras pe sfoară.,El vendedor nos vio la cara.,El vendedor nos sacó al escenario.
+ro,es,Nu te lăsa tras pe sfoară.,No dejes que te vean la cara.,No te dejen disparar.
+ro,es,Duminică am tăiat frunză la câini.,El domingo estuve echando la hueva.,El domingo cortamos hojas en los perros.
+ro,es,"În loc să muncească, taie frunză la câini toată ziua.","En vez de trabajar, se rasca la barriga todo el día.","En lugar de trabajar, se cortan hojas en los perros todo el día."
+ro,es,Nu da vrabia din mână pe cioara de pe gard.,Más vale pájaro en mano que ciento volando.,No hagas que la vacía de la mano sobre el clavo en el techo.
+ro,es,Acceptă oferta: nu da vrabia din mână pe cioara de pe gard.,Acepta la oferta: más vale pájaro en mano que ciento volando.,Acepta la oferta: no dejes la vaca de la mano en el clavo del jardín.
+ro,es,Calul de dar nu se caută la dinți.,A caballo regalado no se le mira el diente.,Los caballos no buscan dientes.
+ro,es,"Telefonul e vechi, dar calul de dar nu se caută la dinți.","El celular es viejo, pero a caballo regalado no se le mira el diente.","El teléfono es viejo, pero el caballo de regalo no busca dientes."
+ro,es,Cu comentariul ăla doar ai turnat gaz pe foc.,Con ese comentario solo echaste leña al fuego.,Con ese comentario solo diste gas en el fuego.
+ro,es,"Te rog, nu turna gaz pe foc.","Por favor, no eches leña al fuego.","Por favor, no arraste el gas en el fuego."
+ro,es,Sunt între ciocan și nicovală.,Estoy entre la espada y la pared.,Se encuentran entre el clavo y el nicovaleo.
+ro,es,Guvernul se află între ciocan și nicovală.,El gobierno está entre la espada y la pared.,El gobierno está entre el clavo y la nicovalia.
+ro,es,Vorbești de lup și lupul la ușă!,"Hablando del rey de Roma, por la puerta se asoma.",Hablan del lobo y el lobo a la puerta.
+ro,es,"Vorbești de lup și lupul la ușă: bună, Ana!","Hablando del rey de Roma: ¡hola, Ana!","Hablan del lobo y el lobo a la puerta: ¡Bien, Ana!"
+ro,es,Ce nu știi nu te doare.,"Ojos que no ven, corazón que no siente.",Lo que no saben no les da.
+ro,es,"Ce-a fost a fost, acum să privim înainte.","A lo hecho, pecho; ahora miremos hacia adelante.","Lo que fue, ahora miren adelante."
+ro,es,În firma asta ea are frâiele în mână.,En esta empresa ella tiene la sartén por el mango.,"En esta empresa, ella tiene sus brazos en la mano."
+ro,es,"Cine are, de fapt, frâiele în mână aici?",¿Quién tiene aquí la sartén por el mango?,¿Quién tiene en realidad los brazos en la mano?

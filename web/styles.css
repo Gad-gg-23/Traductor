@@ -1039,3 +1039,13 @@ select:hover { box-shadow: var(--shadow-sm); }
 }
 .step-warning strong { color: #ffe39a; }
 .summary-flag { color: var(--yellow); margin-left: 6px; font-size: 12px; }
+.idiom-note {
+  margin: 0 0 16px; padding: 10px 14px;
+  border-left: 3px solid var(--teal); border-radius: 0 8px 8px 0;
+  background: rgba(0, 140, 130, .12);
+  font-size: 12.5px; line-height: 1.5;
+  animation: rise .5s var(--ease-out) both;
+}
+.idiom-note p { margin: 0 0 4px; }
+.idiom-note ul { margin: 0; padding-left: 18px; }
+.idiom-note li { overflow-wrap: anywhere; }

@@ -39,7 +39,7 @@ def expandir_pares_entrenamiento(filas: list[dict], repeticiones: int) -> pd.Dat
 
     El factor de repetición es una perilla, no una verdad revelada: con muy
     pocas repeticiones el modelo casi no ve estos ejemplos: con demasiadas,
-    puede sobreajustarse a estas 12 oraciones exactas en vez de generalizar.
+    puede sobreajustarse a estas oraciones exactas en vez de generalizar.
     Vale la pena probar un par de valores (config.REPETICIONES_MODISMOS) y
     comparar salidas/modismos_revision_despues.csv entre corridas.
     """
