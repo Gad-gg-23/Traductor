@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "descripcion": "Glosario de modismos para inferencia: cada regla detecta un modismo (con sus conjugaciones y concordancias) y lo sustituye por su SENTIDO en el mismo idioma antes de traducir. Así el modelo traduce lo que la frase quiere decir y no las palabras sueltas. 'patron' es una expresión regular de Python (sin distinguir mayúsculas; los límites de palabra se agregan solos). En 'reemplazo', {nombre} inserta lo que capturó el grupo (?P<nombre>...) y, si existe 'mapas.nombre', lo convierte con esa tabla. 'casos' son pares [entrada, salida esperada] que las pruebas verifican. Los modismos que ya están en modismos.tsv (pan comido, dar en el clavo, llover a cántaros, montaña de un grano de arena, dos pájaros de un tiro, séptimo cielo) NO van aquí: el modelo afinado ya los traduce por su equivalente real.",
+  "descripcion": "Glosario de modismos para inferencia: cada regla detecta un modismo (con sus conjugaciones y concordancias) y lo sustituye por su SENTIDO en el mismo idioma antes de traducir. Así el modelo traduce lo que la frase quiere decir y no las palabras sueltas. 'patron' es una expresión regular de Python (sin distinguir mayúsculas; los límites de palabra se agregan solos). En 'reemplazo', {nombre} inserta lo que capturó el grupo (?P<nombre>...) y, si existe 'mapas.nombre', lo convierte con esa tabla. 'casos' son pares [entrada, salida esperada] que las pruebas verifican. Los modismos que ya están en modismos.tsv (pan comido, dar en el clavo, llover a cántaros, montaña de un grano de arena, dos pájaros de un tiro, séptimo cielo) NO van aquí: el modelo afinado ya los traduce por su equivalente real. Una regla con \"activa\": false sigue probada pero no se aplica: se usa cuando el modelo afinado ya traduce ese modismo por su equivalente real.",
   "reglas": [
     {
       "id": "es_hecho_polvo",
@@ -42,6 +42,8 @@
     },
     {
       "id": "es_tomar_el_pelo",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "engañar a alguien en broma",
       "patron": "tom(?P<s>aremos|arías|arían|amos|aste|aron|abas|aban|emos|ando|arás|arán|aría|aba|ado|aré|ará|ar|as|an|es|en|o|a|é|ó|e) el pelo",
@@ -97,6 +99,8 @@
     },
     {
       "id": "es_en_las_nubes",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "estar distraído",
       "patron": "(?P<v>est(?:ar|oy|ás|á|amos|áis|án|aba|abas|ábamos|aban|uve|uviste|uvo|uvimos|uvieron|é|és|én|ado|ando|aré|ará|arás|aremos|arán)) (?P<a>siempre |todo el día |muy )?en (?:las nubes|la luna|babia|otro planeta)",
@@ -114,6 +118,8 @@
     },
     {
       "id": "es_ponerse_las_pilas",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "esforzarse, trabajar más duro",
       "patron": "(?P<v>nos pondremos|nos pongamos|nos ponemos|nos pusimos|se pusieron|te pusiste|te pondrás|se pondrán|te pongas|se pongan|me pondré|se pondrá|pónganse|ponernos|me pongo|te pones|se ponen|me ponga|se ponga|póngase|ponerse|ponerte|ponerme|se pone|me puse|se puso|poneos|ponte|pónte)(?: (?:ya|bien))? las pilas",
@@ -181,6 +187,8 @@
     },
     {
       "id": "es_tirar_la_toalla",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "rendirse",
       "patron": "(?:tir|arroj)(?P<s>aremos|amos|aste|aron|abas|aban|emos|ando|arás|arán|aría|aba|ado|aré|ará|ar|as|an|es|en|o|a|é|ó|e) la toalla",
@@ -202,6 +210,8 @@
     },
     {
       "id": "es_echar_una_mano",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "ayudar",
       "patron": "ech(?P<s>ar|arme|arte|arle|arnos|arles|o|as|a|amos|áis|an|é|aste|ó|aron|aba|abas|aban|e|es|emos|en|ando|ado|aré|arás|ará|aremos|arán|aría|arías|arían) (?:la|una) mano",
@@ -232,6 +242,8 @@
     },
     {
       "id": "es_hasta_las_narices_de",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "estar harto de algo",
       "patron": "(?P<v>estuvieron|estábamos|estuvimos|estamos|estabas|estaban|estaba|estuve|estuvo|estoy|estás|están|está) hasta (?:las narices|la coronilla|el gorro|el copete|el moño|la madre|el cuello|el tope) de",
@@ -268,7 +280,7 @@
       "id": "es_hasta_las_narices",
       "idioma": "es",
       "significado": "estar harto",
-      "patron": "(?P<v>estuvieron|estábamos|estuvimos|estamos|estabas|estaban|estaba|estuve|estuvo|estoy|estás|están|está) hasta (?:las narices|la coronilla|el gorro|el copete|el moño|la madre|el cuello|el tope)",
+      "patron": "(?P<v>estuvieron|estábamos|estuvimos|estamos|estabas|estaban|estaba|estuve|estuvo|estoy|estás|están|está) hasta (?:las narices|la coronilla|el gorro|el copete|el moño|la madre|el cuello|el tope)(?! de\\b)",
       "reemplazo": "no {v} más la situación",
       "mapas": {
         "v": {
@@ -322,6 +334,8 @@
     },
     {
       "id": "es_mala_leche",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "estar de mal humor",
       "patron": "de mala (?:leche|uva|gana)",
@@ -335,6 +349,8 @@
     },
     {
       "id": "es_que_mala_pata_tuvimos",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "tener muy mala suerte",
       "patron": "qué mala pata (?P<r>tuvimos|tuve|tuviste|tuvo|tuvieron|tenemos|tengo|tienes|tiene|tienen)",
@@ -348,6 +364,8 @@
     },
     {
       "id": "es_que_mala_pata",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "qué mala suerte",
       "patron": "qué mala pata",
@@ -361,6 +379,8 @@
     },
     {
       "id": "es_mala_pata",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "mala suerte (se usa 'mala fortuna': el modelo confunde 'mala suerte' con 'suerte' entre alemán y rumano)",
       "patron": "mala pata",
@@ -374,6 +394,8 @@
     },
     {
       "id": "es_gota_que_colma",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "lo último que ya no se pudo tolerar",
       "patron": "la (?:gota|última gota) que (?:colm|derram|rebas)(?:a|ó|aba|ará) el vaso",
@@ -387,6 +409,8 @@
     },
     {
       "id": "es_dormir_como_un_tronco",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "dormir profundamente",
       "patron": "(?P<v>(?:dorm|durm)(?:ir|o|ió|í|imos|ieron|ía|ías|ían|iendo|ido|es|e|en|ió)) como (?:un tronco|un lirón|una piedra|un bebé)",
@@ -400,6 +424,8 @@
     },
     {
       "id": "es_una_y_carne",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "ser inseparables",
       "patron": "(?:uña y carne|uña y mugre)",
@@ -426,6 +452,8 @@
     },
     {
       "id": "es_ponerse_rojo_como_tomate",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "sentirse muy avergonzado",
       "patron": "(?P<v>nos pusimos|se pusieron|te pusiste|me pongo|te pones|se ponen|se puso|me puse|se pone) roj(?P<g>o|a|os|as) como (?:un tomate|un jitomate|una grana)",
@@ -458,6 +486,8 @@
     },
     {
       "id": "es_rojo_como_tomate",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "muy avergonzado",
       "patron": "roj(?P<g>o|a|os|as) como (?:un tomate|un jitomate|una grana)",
@@ -479,6 +509,8 @@
     },
     {
       "id": "es_ir_al_grano",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "hablar directamente de lo importante",
       "patron": "(?P<v>vayamos|fuiste|fueron|vamos|vayan|vaya|ibas|iban|voy|vas|van|fue|fui|iba|ve|id|ir|va) al grano",
@@ -514,6 +546,8 @@
     },
     {
       "id": "es_irse_por_las_ramas",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "desviarse del tema",
       "patron": "(?P<v>irse|irte|irme|vete|váyase|(?:me|te|se|nos) (?:voy|vas|va|vamos|van|vaya|vayas|vayan|fui|fuiste|fue|fuimos|fueron|iba|ibas|iban))(?: (?P<a>siempre|mucho))? por las ramas",
@@ -527,6 +561,8 @@
     },
     {
       "id": "es_gato_por_liebre",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "engañar vendiendo algo falso o de menor calidad",
       "patron": "(?P<v>dieron|daban|darán|daba|dará|dan|dio|dar|den|das|da|dé|di) gato por liebre",
@@ -557,6 +593,8 @@
     },
     {
       "id": "es_importar_un_pepino",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "no importar nada",
       "patron": "(?:(?P<c>me|te|le|nos|les) )?(?P<v>importa|importan|importaba|importaban|importó|importaron) (?:un pepino|un comino|un bledo|un rábano|un pimiento|un cacahuate|un carajo)",
@@ -591,6 +629,8 @@
     },
     {
       "id": "es_quedarse_de_piedra",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "quedarse muy sorprendido",
       "patron": "(?P<v>qued(?:ar|arse|arme|o|as|a|amos|an|é|aste|ó|aron|aba|aban|e|en)) (?:de piedra|helad[oa]s?|boquiabiert[oa]s?|con la boca abierta)",
@@ -604,6 +644,8 @@
     },
     {
       "id": "es_de_bajon",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "estar desanimado",
       "patron": "(?:de bajón|de capa caída|con el ánimo por los suelos)",
@@ -617,6 +659,8 @@
     },
     {
       "id": "es_tres_pies_al_gato",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "buscar problemas donde no los hay",
       "patron": "(?:los |el )?(?:tres|cinco) pies al gato",
@@ -643,6 +687,8 @@
     },
     {
       "id": "es_pez_en_el_agua",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "sentirse muy cómodo",
       "patron": "como (?:un )?pez en el agua",
@@ -656,6 +702,8 @@
     },
     {
       "id": "es_no_pegar_ojo",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "no poder dormir",
       "patron": "no (?:(?P<h>he|has|ha|hemos|han) )?(?P<v>pegué|pegaste|pegó|pegamos|pegaron|pego|pegas|pega|pegan|pegar|pegado|pegaba|pegaban) (?:el |un |ni un )?ojo(?: en toda la noche)?",
@@ -690,6 +738,8 @@
     },
     {
       "id": "es_echar_la_hueva",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "descansar sin hacer nada (México)",
       "patron": "ech(?P<s>ar|o|as|a|amos|an|é|aste|ó|aron|aba|aban|ando|ado|aré|ará) (?:la )?hueva",
@@ -763,6 +813,8 @@
     },
     {
       "id": "es_no_hay_mal",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "de algo malo puede salir algo bueno",
       "patron": "no hay mal que por bien no venga",
@@ -776,6 +828,8 @@
     },
     {
       "id": "es_reprobar_perifrasis",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "no aprobar (México)",
       "patron": "(?P<a>voy a|vas a|va a|vamos a|van a|puedo|puedes|puede|pueden|quiero|quieres|quiere) reprobar",
@@ -789,6 +843,8 @@
     },
     {
       "id": "es_reprobar",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "es",
       "significado": "no aprobar un examen o materia (México)",
       "patron": "(?:reprob(?P<s>aremos|aste|amos|aron|abas|aban|ados|adas|arás|arán|aba|ado|ada|aré|ará|ar|é|ó)|(?P<p>repruebo|repruebas|reprueba|reprueban|repruebe|repruebes|reprueben))",
@@ -855,6 +911,8 @@
     },
     {
       "id": "en_break_a_leg_inicio",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "en",
       "significado": "good luck (as a wish)",
       "patron": "(?:^|(?<=[.!?] ))break a leg",
@@ -870,7 +928,7 @@
       "id": "en_break_a_leg",
       "idioma": "en",
       "significado": "good luck",
-      "patron": "(?P<t>to )?break a leg",
+      "patron": "(?<=\\w )(?P<t>to )?break a leg",
       "reemplazo": "good luck",
       "casos": [
         [
@@ -936,6 +994,8 @@
     },
     {
       "id": "en_youre_pulling_my_leg",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "en",
       "significado": "you are not serious, you are joking",
       "patron": "(?P<s>you're|you are|you were|he's|he is|she's|she is|they're|they are) (?:just )?pulling (?:my|our) leg",
@@ -949,6 +1009,8 @@
     },
     {
       "id": "en_pulling_my_leg",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "en",
       "significado": "joking with someone",
       "patron": "(?P<v>pull|pulls|pulled|pulling) (?P<p>my|your|his|her|our|their) leg",
@@ -983,6 +1045,8 @@
     },
     {
       "id": "en_last_straw",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "en",
       "significado": "the last problem that cannot be tolerated",
       "patron": "the (?:last|final) straw",
@@ -1037,6 +1101,8 @@
     },
     {
       "id": "en_head_over_heels",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "en",
       "significado": "completely in love",
       "patron": "head over heels(?: in love)?",
@@ -1050,6 +1116,8 @@
     },
     {
       "id": "en_bite_the_bullet",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "en",
       "significado": "accept something difficult",
       "patron": "(?P<v>bite|bites|bit|biting) the bullet",
@@ -1114,6 +1182,8 @@
     },
     {
       "id": "de_fettnaepfchen_perfekt",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "de",
       "significado": "einen peinlichen Fehler machen",
       "patron": "(?P<s>bin|bist|ist|sind|seid)(?P<m>(?: [\\wäöüÄÖÜß]+){0,4}?) (?:voll |mal wieder |wieder )?ins Fettnäpfchen getreten",
@@ -1204,6 +1274,8 @@
     },
     {
       "id": "de_hals_und_beinbruch_inicio",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "de",
       "significado": "viel Glück (als Wunsch)",
       "patron": "(?:^|(?<=[.!?] ))Hals- und Beinbruch",
@@ -1219,7 +1291,7 @@
       "id": "de_hals_und_beinbruch",
       "idioma": "de",
       "significado": "viel Glück",
-      "patron": "Hals- und Beinbruch",
+      "patron": "(?<=\\w )Hals- und Beinbruch",
       "reemplazo": "viel Glück",
       "casos": [
         [
@@ -1230,6 +1302,8 @@
     },
     {
       "id": "de_nase_voll",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "de",
       "significado": "von etwas genervt sein",
       "patron": "(?P<s>hatten|haben|hatte|habe|hast|habt|hat) (?P<x>(?:ich|du|er|sie|wir|ihr|es) )?die Nase (?:gestrichen |so was von |echt )?voll",
@@ -1267,6 +1341,8 @@
     },
     {
       "id": "de_schwein_gehabt",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "de",
       "significado": "Glück gehabt",
       "patron": "Schwein (?P<v>gehabt|haben)",
@@ -1302,6 +1378,8 @@
     },
     {
       "id": "de_holzweg",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "de",
       "significado": "sich irren",
       "patron": "auf dem Holzweg",
@@ -1381,6 +1459,8 @@
     },
     {
       "id": "ro_bata_in_balta",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "ro",
       "significado": "a face o greșeală",
       "patron": "(?P<v>dat|dau|dai|dă|dăm|dați|dea) cu bâta în baltă",
@@ -1405,6 +1485,8 @@
     },
     {
       "id": "ro_capul_in_nori",
+      "activa": false,
+      "nota": "Desactivada: el modelo c3da6b0 ya traduce este modismo por su equivalente real en las 6 rutas (evaluar-modismos, revisión 2026-12).",
       "idioma": "ro",
       "significado": "a fi distras",
       "patron": "(?P<v>sunteți|suntem|este|ești|sunt|eram|erai|erau|era|e) (?P<a>mereu |tot timpul |iar |din nou )?cu (?:capul în nori|gândul la stele|mintea în altă parte)",

@@ -63,14 +63,30 @@ El proyecto calcula BLEU y chrF sobre 2,000 oraciones multi-paralelas para las
 publicarse junto con cada versión validada.
 
 Promedio de BLEU/chrF por idioma de inicio sobre las 24 cadenas de cuatro
-saltos (round-trip):
+saltos (round-trip). La revisión actual es `c3da6b0`, afinada con 112 oraciones
+de modismos; la anterior era `45c9f9e`, con 12:
 
-| Idioma de inicio | BLEU | chrF |
-|---|---|---|
-| de | 28.62 | 55.85 |
-| en | 33.90 | 57.72 |
-| es | 32.42 | 57.99 |
-| ro | 24.68 | 52.84 |
+| Idioma de inicio | BLEU `45c9f9e` | BLEU `c3da6b0` | chrF `45c9f9e` | chrF `c3da6b0` |
+|---|---|---|---|---|
+| de | 28.62 | 27.49 | 55.85 | 55.02 |
+| en | 33.90 | 34.29 | 57.72 | 57.80 |
+| es | 32.42 | 33.50 | 57.99 | 58.53 |
+| ro | 24.68 | 24.31 | 52.84 | 52.72 |
+| **Promedio** | **29.91** | **29.90** | **56.10** | **56.02** |
+
+Agregar más modismos no degradó la traducción general: las diferencias por
+idioma (±1 punto) están dentro del ruido de 100 oraciones por cadena.
+
+Traducción directa de `c3da6b0` (2,000 oraciones por dirección):
+
+| Origen | → de | → en | → es | → ro |
+|---|---|---|---|---|
+| de | — | 31.86 / 55.56 | 24.42 / 50.70 | 18.41 / 45.44 |
+| en | 24.99 / 53.68 | — | 36.82 / 62.19 | 25.16 / 53.67 |
+| es | 21.01 / 49.36 | 40.10 / 62.27 | — | 21.76 / 49.86 |
+| ro | 20.50 / 48.45 | 34.64 / 58.10 | 28.32 / 54.18 | — |
+
+(BLEU / chrF.)
 
 El rumano rinde más bajo de forma consistente, esperable por tener menos datos
 en OPUS para ese idioma. El detalle completo por dirección y por cadena está en
@@ -95,29 +111,39 @@ los 4 idiomas, repetidas 30 veces durante el afinamiento. Resultado:
   palabra por palabra (p. ej. "un ojo de la cara" -> inglés literal "one eye on
   his face" en vez de "an arm and a leg").
 
-**Próximo afinamiento (pendiente de entrenar).** El conjunto creció a 112
-oraciones (57 modismos) con 8 repeticiones (~5.6 % del afinamiento), y el
-held-out a 7 modismos. `salidas/modismos_directos_antes.csv` ya contiene la
-línea base de `45c9f9e` sobre esas 112 oraciones (BLEU 24–33 por dirección,
-porque los 100 renglones nuevos se traducen literal). Los equivalentes en
-alemán y rumano los redactó el equipo con apoyo de IA. Conviene que una
-persona nativa los revise antes de entrenar.
+**Revisión `c3da6b0` (actual).** El conjunto creció a 112 oraciones (57
+modismos) con 8 repeticiones (~5.6 % del afinamiento), y el held-out a 7
+modismos. Los equivalentes en alemán y rumano los redactó el equipo con apoyo
+de IA; conviene que una persona nativa los revise.
+
+- **Modismos entrenados:** BLEU subió de 24–33 (línea base `45c9f9e`, en
+  `salidas/modismos_directos_antes.csv`) a **95–99** en las 12 direcciones.
+- **Generalizan a frases nuevas.** Con las oraciones del glosario, que son
+  distintas a las de entrenamiento, 41 modismos regresan intactos en las 6
+  rutas y con el equivalente real en cada salto. Por ejemplo: "Ponte las
+  pilas" -> "Reiß dich am Riemen" -> "Pull your socks up" -> "Pune-te serios
+  pe treabă" -> "Ponte las pilas".
+- **Confusiones nuevas:** el modelo mezcla "agotado" con "sin dinero" ("wiped
+  out" -> "pleite" / "sin blanca") y "loco" con "de mal humor" ("einen Vogel
+  haben" -> "cu capsa pusă"). Para esos modismos el glosario sigue activo.
+- **Modismos held-out:** BLEU 17–35. La generalización a modismos nunca vistos
+  sigue siendo parcial.
 
 ### Glosario de inferencia
 
-Además del afinamiento, el sistema aplica `data/modismos/glosario.json` (81
-reglas en los 4 idiomas) antes de cada traducción. Cada modismo conocido se
-sustituye por su sentido literal, para que el modelo traduzca el significado.
-Esto no cambia los pesos del modelo, y las métricas BLEU/chrF de TED2020 no se
-alteran: las pruebas verifican que ninguna regla toca las oraciones de
-validación y prueba.
+Además del afinamiento, el sistema aplica `data/modismos/glosario.json` antes de
+cada traducción. Cada modismo conocido se sustituye por su sentido literal, para
+que el modelo traduzca el significado. Esto no cambia los pesos del modelo, y
+las métricas BLEU/chrF de TED2020 no se alteran: las pruebas verifican que
+ninguna regla toca las oraciones de validación y prueba.
 
-En `evaluar-modismos`, sin glosario prácticamente todas las reglas perdían el
-sentido en la ida y vuelta. Con glosario, la gran mayoría lo conserva. Por
-ejemplo, "Estoy hecho polvo" regresaba como "Son polvo" y ahora regresa como
-"Estoy muy cansada". Los fallos residuales vienen del propio modelo en algún
-salto intermedio (por ejemplo, "Stop pulling my leg" o "reprobar", que se
-confunde con "approve").
+De las 81 reglas, **40 están activas con `c3da6b0`**: son los modismos que el
+modelo todavía no traduce bien en las 6 rutas ("hecho polvo", "meter la pata",
+"como una cabra", "fix und fertig", los held-out...). Las otras **41 están
+desactivadas** (`"activa": false`) porque el modelo ya las traduce por su
+equivalente real; ahí el sentido literal estorbaba, e incluso invertía frases
+("Ponte las pilas o vas a reprobar" -> "...no vas a reprobar"). Las reglas
+desactivadas siguen probadas por si se cambia de modelo.
 
 ## Limitaciones
 

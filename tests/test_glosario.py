@@ -26,6 +26,19 @@ class PruebasGlosario(unittest.TestCase):
                     obtenido, _ = todas.normalizar(entrada, regla.idioma)
                     self.assertEqual(obtenido, esperado)
 
+    def test_reglas_vecinas_no_atrapan_lo_desactivado(self):
+        # Modismos que el modelo actual ya traduce bien deben llegarle intactos,
+        # aunque haya otra regla activa parecida.
+        intactos = {
+            "es": ["Estoy hasta las narices de este ruido.", "Ponte las pilas o vas a reprobar."],
+            "en": ["Break a leg tonight!"],
+            "de": ["Hals- und Beinbruch für die Prüfung!"],
+        }
+        for idioma, frases in intactos.items():
+            for frase in frases:
+                with self.subTest(frase=frase):
+                    self.assertEqual(self.glosario.normalizar(frase, idioma), (frase, []))
+
     def test_regla_desactivada_no_se_aplica(self):
         datos = {"id": "x", "idioma": "es", "patron": "hecho polvo", "reemplazo": "cansado"}
         self.assertEqual(Glosario([Regla(datos)]).normalizar("Estoy hecho polvo.", "es")[0], "Estoy cansado.")

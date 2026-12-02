@@ -257,8 +257,9 @@ Es la técnica que la literatura recomienda para modelos pequeños: traducir el
 significado y no las palabras (Li et al., *Translate Meanings, Not Just Words:
 IdiomKB*, AAAI 2024).
 
-- Hay 81 reglas: español (incluye mexicanismos como "me vale", "chido" y
-  "reprobar"), inglés, alemán y rumano.
+- Hay 81 reglas en español (incluye mexicanismos como "me vale", "chido" y
+  "reprobar"), inglés, alemán y rumano. Con el modelo `c3da6b0` hay 40 activas;
+  las demás están desactivadas porque el modelo ya las traduce bien.
 - Las reglas reconocen conjugaciones y concordancias ("hecha polvo",
   "metiste la pata", "Échame una mano") y respetan los usos literales ("Pon
   las pilas en el control remoto").
